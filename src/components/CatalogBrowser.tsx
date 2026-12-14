@@ -1,24 +1,43 @@
 "use client";
 
 import React, { useMemo, useState } from "react";
-import { useSearchParams } from "next/navigation";
+import { useRouter, useSearchParams } from "next/navigation";
 import { Search, SlidersHorizontal, X } from "lucide-react";
 import { CATALOG } from "@/lib/catalog";
 import { ProductCard } from "./ProductCard";
 
-export function CatalogBrowser() {
-  const searchParams = useSearchParams();
-  const initialCat = searchParams.get("category") || "all";
-  const initialSort = (searchParams.get("sort") as "newest" | "price_asc" | "price_desc" | "popular" | "sale") || "newest";
+type SortMode = "newest" | "price_asc" | "price_desc" | "popular" | "sale";
+
+function CatalogBrowserInner({
+  initialCat,
+  initialSort,
+}: {
+  initialCat: string;
+  initialSort: SortMode;
+}) {
+  const router = useRouter();
   const initialCatInfo = CATALOG.categories.find((c) => c.slug === initialCat);
   const initialInStock = initialCatInfo ? initialCatInfo.inStockCount > 0 : true;
 
   const [category, setCategory] = useState<string>(initialCat);
   const [priceRange, setPriceRange] = useState<string>("all");
-  const [sortBy, setSortBy] = useState<"newest" | "price_asc" | "price_desc" | "popular" | "sale">(initialSort);
+  const [sortBy, setSortBy] = useState<SortMode>(initialSort);
   const [onlyInStock, setOnlyInStock] = useState<boolean>(initialInStock);
   const [onlySale, setOnlySale] = useState<boolean>(initialSort === "sale");
   const [query, setQuery] = useState<string>("");
+
+  const handleCategoryChange = (nextCat: string) => {
+    setCategory(nextCat);
+    const catInfo = CATALOG.categories.find((c) => c.slug === nextCat);
+    if (catInfo && catInfo.inStockCount === 0) {
+      setOnlyInStock(false);
+    }
+    const params = new URLSearchParams();
+    if (nextCat !== "all") params.set("category", nextCat);
+    if (sortBy !== "newest") params.set("sort", sortBy);
+    const qs = params.toString();
+    router.replace(qs ? `/products?${qs}` : "/products", { scroll: false });
+  };
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -55,6 +74,7 @@ export function CatalogBrowser() {
     setSortBy("newest");
     setOnlySale(false);
     setQuery("");
+    router.replace("/products", { scroll: false });
   };
 
   return (
@@ -83,11 +103,11 @@ export function CatalogBrowser() {
             <label htmlFor="ww-cat" style={{ fontSize: 11, fontWeight: 700, letterSpacing: "0.08em", textTransform: "uppercase", color: "var(--ink-muted)" }}>
               Ангилал
             </label>
-            <select id="ww-cat" className="ww-select" value={category} onChange={(e) => setCategory(e.target.value)}>
+            <select id="ww-cat" className="ww-select" value={category} onChange={(e) => handleCategoryChange(e.target.value)}>
               <option value="all">Бүх ангилал</option>
               {CATALOG.categories.map((c) => (
                 <option key={c.slug} value={c.slug}>
-                  {c.mnName} ({c.inStockCount})
+                  {c.mnName} ({c.inStockCount > 0 ? `${c.inStockCount} бэлэн` : `${c.totalCount} загвар`})
                 </option>
               ))}
             </select>
@@ -176,5 +196,26 @@ export function CatalogBrowser() {
         </div>
       )}
     </div>
+  );
+}
+
+export function CatalogBrowser() {
+  const searchParams = useSearchParams();
+  const urlCat = searchParams.get("category") || "all";
+  const rawSort = searchParams.get("sort") || "newest";
+  const urlSort: SortMode =
+    rawSort === "price_asc" ||
+    rawSort === "price_desc" ||
+    rawSort === "popular" ||
+    rawSort === "sale"
+      ? rawSort
+      : "newest";
+
+  return (
+    <CatalogBrowserInner
+      key={`${urlCat}:${urlSort}`}
+      initialCat={urlCat}
+      initialSort={urlSort}
+    />
   );
 }

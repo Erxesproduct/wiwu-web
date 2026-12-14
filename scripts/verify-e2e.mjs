@@ -352,7 +352,18 @@ async function runBrowserTests(cdp, catalog) {
     return true;
   })()`);
   if (!clickedAdd1) throw new Error(`Add to cart button not found on /products/${p1.id}`);
-  await sleep(450);
+  await sleep(350);
+
+  // Verify compact toast with "Захиалга хийх" appears instead of full-screen auto-opening cart drawer
+  const toastSnap = await cdp.evalJs(`({
+    hasToast: Boolean(document.querySelector('[data-testid="cart-toast"]')),
+    hasCheckoutBtn: Boolean(document.querySelector('[data-testid="cart-toast-checkout"]')),
+    drawerOpen: Boolean(document.querySelector('[aria-label="Сагс хаах"]')),
+  })`);
+  if (!toastSnap.hasToast || !toastSnap.hasCheckoutBtn || toastSnap.drawerOpen) {
+    throw new Error(`Compact cart toast check failed: ${JSON.stringify(toastSnap)}`);
+  }
+  console.log("[PASS] Compact add-to-cart toast with 'Захиалга хийх' verified (full-screen drawer stays closed).");
 
   // Navigate to /cart and verify initial < 199,000 delivery = 9,000
   await cdp.navigate(`${BASE_URL}/cart`);
@@ -509,31 +520,91 @@ async function runBrowserTests(cdp, catalog) {
   }
   console.log(`[PASS] TEST 7: All ${routes.length} routes passed at 375, 390, 768, 1366, 1440px (0 horizontal overflow, 0 broken images).`);
 
-  // Verify scroll-collapsing header behavior
+  // Verify header keeps main bar visible while collapsing ONLY the category ribbon on scroll down
+  await cdp.send("Emulation.setDeviceMetricsOverride", {
+    width: 1440,
+    height: 900,
+    deviceScaleFactor: 1,
+    mobile: false,
+  });
   await cdp.navigate(`${BASE_URL}/`);
   const scrollCheck = await cdp.evalJs(`(async () => {
     const h = document.querySelector('header.ww-header');
-    const waitFrame = () => new Promise(r => setTimeout(r, 120));
+    const bar = document.querySelector('.ww-cat-bar');
+    const waitFrame = () => new Promise(r => setTimeout(r, 320));
     window.scrollTo(0, 0);
     await waitFrame();
-    const atTop = { scrolled: h.dataset.scrolled, hidden: h.dataset.hidden };
-    window.scrollTo(0, 320);
+    const atTop = { scrolled: h.dataset.scrolled, barHeight: bar.getBoundingClientRect().height, headerTop: h.getBoundingClientRect().top };
+    window.scrollTo(0, 360);
     await waitFrame();
-    const afterDown = { scrolled: h.dataset.scrolled, hidden: h.dataset.hidden };
-    window.scrollTo(0, 180);
-    await waitFrame();
-    const afterUp = { scrolled: h.dataset.scrolled, hidden: h.dataset.hidden };
-    return { atTop, afterDown, afterUp };
+    const afterDown = { scrolled: h.dataset.scrolled, barHeight: bar.getBoundingClientRect().height, headerTop: h.getBoundingClientRect().top };
+    return { atTop, afterDown };
   })()`);
   if (
     scrollCheck.atTop.scrolled !== "false" ||
+    scrollCheck.atTop.barHeight < 30 ||
     scrollCheck.afterDown.scrolled !== "true" ||
-    scrollCheck.afterDown.hidden !== "true" ||
-    scrollCheck.afterUp.hidden !== "false"
+    scrollCheck.afterDown.barHeight > 2 ||
+    scrollCheck.afterDown.headerTop < -2
   ) {
-    throw new Error(`Header scroll-collapse check failed: ${JSON.stringify(scrollCheck)}`);
+    throw new Error(`Header category-bar collapse check failed: ${JSON.stringify(scrollCheck)}`);
   }
-  console.log("[PASS] Header scroll-collapse verified: top(expanded) -> scrollDown(hidden/compact) -> scrollUp(revealed).");
+  console.log("[PASS] Header collapse verified: main bar stays sticky while category ribbon smoothly collapses on scroll.");
+
+  // Verify clicking category ribbon links while already on /products switches category live
+  await cdp.navigate(`${BASE_URL}/products?category=bag`);
+  await cdp.waitForSelector("#ww-cat");
+  const initialCatVal = await cdp.evalJs(`document.querySelector('#ww-cat')?.value`);
+  await cdp.evalJs(`(() => {
+    const link = Array.from(document.querySelectorAll('.ww-cat-bar-link')).find(a => a.getAttribute('href')?.includes('category=case'));
+    if (link) link.click();
+  })()`);
+  await sleep(450);
+  const afterCaseVal = await cdp.evalJs(`({
+    val: document.querySelector('#ww-cat')?.value,
+    cards: document.querySelectorAll('.ww-product-card').length,
+  })`);
+  await cdp.evalJs(`(() => {
+    const link = Array.from(document.querySelectorAll('.ww-cat-bar-link')).find(a => a.getAttribute('href')?.includes('category=audio'));
+    if (link) link.click();
+  })()`);
+  await sleep(450);
+  const afterAudioVal = await cdp.evalJs(`({
+    val: document.querySelector('#ww-cat')?.value,
+    cards: document.querySelectorAll('.ww-product-card').length,
+  })`);
+  if (initialCatVal !== "bag" || afterCaseVal.val !== "case" || afterCaseVal.cards === 0 || afterAudioVal.val !== "audio" || afterAudioVal.cards === 0) {
+    throw new Error(`Category ribbon navigation failed: ${JSON.stringify({ initialCatVal, afterCaseVal, afterAudioVal })}`);
+  }
+  console.log(`[PASS] Category ribbon clicks verified live on /products: bag -> case (${afterCaseVal.cards} items) -> audio (${afterAudioVal.cards} items).`);
+
+  // Verify category tiles have zero image/text overlap on 375px mobile
+  await cdp.send("Emulation.setDeviceMetricsOverride", {
+    width: 375,
+    height: 812,
+    deviceScaleFactor: 1,
+    mobile: true,
+  });
+  await cdp.navigate(`${BASE_URL}/`);
+  const catOverlap = await cdp.evalJs(`(() => {
+    const tiles = Array.from(document.querySelectorAll('.ww-cat-tile'));
+    const overlaps = [];
+    for (const tile of tiles) {
+      const m = tile.querySelector('.ww-cat-tile-media')?.getBoundingClientRect();
+      const b = tile.querySelector('.ww-cat-tile-body')?.getBoundingClientRect();
+      if (!m || !b) continue;
+      const xOverlap = Math.min(m.right, b.right) - Math.max(m.left, b.left);
+      const yOverlap = Math.min(m.bottom, b.bottom) - Math.max(m.top, b.top);
+      if (xOverlap > 1 && yOverlap > 1) {
+        overlaps.push({ title: tile.querySelector('.ww-cat-tile-title')?.textContent, xOverlap, yOverlap });
+      }
+    }
+    return { count: tiles.length, overlaps };
+  })()`);
+  if (catOverlap.count !== 9 || catOverlap.overlaps.length > 0) {
+    throw new Error(`Mobile category tile overlap detected: ${JSON.stringify(catOverlap)}`);
+  }
+  console.log("[PASS] Mobile 375px category tiles verified: 9 tiles, 0 image/text overlap.");
 
   const errs = cdp.getPageErrors();
   if (errs.length > 0) {

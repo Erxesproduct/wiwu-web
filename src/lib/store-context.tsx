@@ -1,7 +1,20 @@
 "use client";
 
-import React, { createContext, useCallback, useContext, useEffect, useMemo, useState } from "react";
+import React, { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
 import type { CartItem, DeliverySettings, OrderStatusKey, Product, ProductVariant, WiwuOrder } from "./types";
+
+export interface ToastNoticeState {
+  id: number;
+  message: string;
+  subtext?: string;
+  showOrderAction?: boolean;
+}
+
+interface ShowToastOptions {
+  subtext?: string;
+  showOrderAction?: boolean;
+  durationMs?: number;
+}
 
 interface StoreContextValue {
   cart: CartItem[];
@@ -14,6 +27,7 @@ interface StoreContextValue {
   isSearchOpen: boolean;
   quickViewProduct: Product | null;
   toastMessage: string | null;
+  toast: ToastNoticeState | null;
   openCart: () => void;
   closeCart: () => void;
   openSearch: () => void;
@@ -29,7 +43,8 @@ interface StoreContextValue {
   saveOrder: (order: WiwuOrder) => void;
   updateOrderStatus: (orderNumber: string, status: OrderStatusKey, note: string) => void;
   refreshDeliverySettings: () => Promise<void>;
-  showToast: (msg: string) => void;
+  showToast: (msg: string, options?: ShowToastOptions) => void;
+  dismissToast: () => void;
 }
 
 const StoreContext = createContext<StoreContextValue | null>(null);
@@ -67,7 +82,9 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
   const [isCartOpen, setIsCartOpen] = useState(false);
   const [isSearchOpen, setIsSearchOpen] = useState(false);
   const [quickViewProduct, setQuickViewProduct] = useState<Product | null>(null);
-  const [toastMessage, setToastMessage] = useState<string | null>(null);
+  const [toast, setToast] = useState<ToastNoticeState | null>(null);
+  const toastTimerRef = useRef<number | null>(null);
+  const toastIdRef = useRef(0);
 
   const refreshDeliverySettings = useCallback(async () => {
     try {
@@ -134,11 +151,31 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
     }
   }, [orders, hydrated]);
 
-  const showToast = useCallback((msg: string) => {
-    setToastMessage(msg);
-    window.setTimeout(() => {
-      setToastMessage((prev) => (prev === msg ? null : prev));
-    }, 3000);
+  const dismissToast = useCallback(() => {
+    if (toastTimerRef.current !== null) {
+      window.clearTimeout(toastTimerRef.current);
+      toastTimerRef.current = null;
+    }
+    setToast(null);
+  }, []);
+
+  const showToast = useCallback((msg: string, options?: ShowToastOptions) => {
+    if (toastTimerRef.current !== null) {
+      window.clearTimeout(toastTimerRef.current);
+    }
+    toastIdRef.current += 1;
+    const id = toastIdRef.current;
+    setToast({
+      id,
+      message: msg,
+      subtext: options?.subtext,
+      showOrderAction: options?.showOrderAction,
+    });
+    const duration = options?.durationMs ?? (options?.showOrderAction ? 4200 : 3000);
+    toastTimerRef.current = window.setTimeout(() => {
+      setToast((prev) => (prev?.id === id ? null : prev));
+      toastTimerRef.current = null;
+    }, duration);
   }, []);
 
   const addToCart = useCallback(
@@ -193,13 +230,14 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
         ];
       });
 
-      if (capped) {
-        showToast(`Нөөцийн дээд хязгаар (${maxStock} ширхэг)-аар тохирууллаа.`);
-      } else {
-        showToast(`Сагсанд нэмлээ: ${product.name}`);
-      }
+      showToast("Сагслагдлаа", {
+        subtext: capped
+          ? `${product.name} · Нөөцийн дээд хязгаар (${maxStock} ш)`
+          : product.name,
+        showOrderAction: true,
+        durationMs: 4200,
+      });
       setQuickViewProduct(null);
-      setIsCartOpen(true);
       return true;
     },
     [showToast]
@@ -290,7 +328,8 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
       isCartOpen,
       isSearchOpen,
       quickViewProduct,
-      toastMessage,
+      toastMessage: toast?.message ?? null,
+      toast,
       openCart: () => setIsCartOpen(true),
       closeCart: () => setIsCartOpen(false),
       openSearch: () => setIsSearchOpen(true),
@@ -307,6 +346,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
       updateOrderStatus,
       refreshDeliverySettings,
       showToast,
+      dismissToast,
     }),
     [
       cart,
@@ -318,7 +358,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
       isCartOpen,
       isSearchOpen,
       quickViewProduct,
-      toastMessage,
+      toast,
       addToCart,
       updateCartQty,
       removeFromCart,
@@ -329,6 +369,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
       updateOrderStatus,
       refreshDeliverySettings,
       showToast,
+      dismissToast,
     ]
   );
 

@@ -1,31 +1,50 @@
 "use client";
 
-import React, { useEffect, useRef, useState } from "react";
+import React, { Suspense, useEffect, useState } from "react";
 import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { usePathname, useSearchParams } from "next/navigation";
 import { ArrowRight, Heart, Menu, Search, ShoppingBag, User, X } from "lucide-react";
 import { useStore } from "@/lib/store-context";
 import { CATALOG } from "@/lib/catalog";
 
 const CATEGORY_LINKS = [
-  { href: "/products?category=bag", label: "Цүнх" },
-  { href: "/products?category=case", label: "Кейс" },
-  { href: "/products?category=power-cables", label: "Цэнэглэгч, кабель" },
-  { href: "/products?category=audio", label: "Аудио" },
-  { href: "/products?category=mouse-keyboards", label: "Mouse, Keyboard" },
-  { href: "/products?category=content-creativity", label: "Бүтээлч хэрэгсэл" },
-  { href: "/products?category=protector", label: "Хамгаалалт" },
-  { href: "/products?category=in-car", label: "Автомашины хэрэгсэл" },
-  { href: "/products?category=smart-watch", label: "Smart Watch" },
+  { slug: "bag", href: "/products?category=bag", label: "Цүнх" },
+  { slug: "case", href: "/products?category=case", label: "Кейс" },
+  { slug: "power-cables", href: "/products?category=power-cables", label: "Цэнэглэгч, кабель" },
+  { slug: "audio", href: "/products?category=audio", label: "Аудио" },
+  { slug: "mouse-keyboards", href: "/products?category=mouse-keyboards", label: "Mouse, Keyboard" },
+  { slug: "content-creativity", href: "/products?category=content-creativity", label: "Бүтээлч хэрэгсэл" },
+  { slug: "protector", href: "/products?category=protector", label: "Хамгаалалт" },
+  { slug: "in-car", href: "/products?category=in-car", label: "Автомашины хэрэгсэл" },
+  { slug: "smart-watch", href: "/products?category=smart-watch", label: "Smart Watch" },
 ];
+
+function CategoryRibbonInner() {
+  const pathname = usePathname();
+  const searchParams = useSearchParams();
+  const activeCat = pathname === "/products" ? searchParams.get("category") || "" : "";
+
+  return (
+    <div className="ww-container ww-cat-bar-inner">
+      {CATEGORY_LINKS.map((item) => (
+        <Link
+          key={item.slug}
+          href={item.href}
+          className="ww-cat-bar-link"
+          data-active={activeCat === item.slug ? "true" : "false"}
+        >
+          {item.label}
+        </Link>
+      ))}
+    </div>
+  );
+}
 
 export function Header() {
   const pathname = usePathname();
   const { cartCount, wishlist, openCart, openSearch } = useStore();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
-  const [isHidden, setIsHidden] = useState(false);
-  const lastScrollY = useRef(0);
 
   useEffect(() => {
     let ticking = false;
@@ -34,36 +53,21 @@ export function Header() {
       ticking = true;
       window.requestAnimationFrame(() => {
         const y = Math.max(0, window.scrollY || 0);
-        const delta = y - lastScrollY.current;
-
         setIsScrolled(y > 36);
-
-        if (y <= 110) {
-          setIsHidden(false);
-        } else if (delta > 8) {
-          setIsHidden(true);
-        } else if (delta < -8) {
-          setIsHidden(false);
-        }
-
-        lastScrollY.current = y;
         ticking = false;
       });
     };
 
-    lastScrollY.current = Math.max(0, window.scrollY || 0);
+    onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
-
-  const headerHidden = isHidden && !mobileOpen;
 
   return (
     <>
       <header
         className="ww-header"
         data-scrolled={isScrolled ? "true" : "false"}
-        data-hidden={headerHidden ? "true" : "false"}
       >
         <div className="ww-container ww-header-inner">
           <Link href="/" className="ww-logo" onClick={() => setMobileOpen(false)}>
@@ -94,7 +98,7 @@ export function Header() {
               <Search size={17} />
             </button>
 
-            <Link href="/wishlist" className="ww-icon-btn" aria-label="Хадгалсан бүтээгдэхүүн" style={{ position: "relative" }}>
+            <Link href="/wishlist" className="ww-icon-btn ww-hide-mobile" aria-label="Хадгалсан бүтээгдэхүүн" style={{ position: "relative" }}>
               <Heart size={17} />
               {wishlist.length > 0 && (
                 <span
@@ -120,7 +124,7 @@ export function Header() {
               )}
             </Link>
 
-            <Link href="/orders" className="ww-icon-btn" aria-label="Захиалгууд ба бүртгэл">
+            <Link href="/orders" className="ww-icon-btn ww-hide-mobile" aria-label="Захиалгууд ба бүртгэл">
               <User size={17} />
             </Link>
 
@@ -150,15 +154,21 @@ export function Header() {
           </div>
         </div>
 
-        {/* Category Quick Ribbon */}
+        {/* Category Quick Ribbon (collapses cleanly on scroll down) */}
         <div className="ww-cat-bar">
-          <div className="ww-container ww-cat-bar-inner">
-            {CATEGORY_LINKS.map((item) => (
-              <Link key={item.href} href={item.href} className="ww-cat-bar-link">
-                {item.label}
-              </Link>
-            ))}
-          </div>
+          <Suspense
+            fallback={
+              <div className="ww-container ww-cat-bar-inner">
+                {CATEGORY_LINKS.map((item) => (
+                  <Link key={item.slug} href={item.href} className="ww-cat-bar-link">
+                    {item.label}
+                  </Link>
+                ))}
+              </div>
+            }
+          >
+            <CategoryRibbonInner />
+          </Suspense>
         </div>
       </header>
 
@@ -184,6 +194,7 @@ export function Header() {
               { href: "/delivery", label: "Хүргэлт ба 6 сарын баталгаа" },
               { href: "/faq", label: "Түгээмэл асуулт (FAQ)" },
               { href: "/about", label: "Бидний тухай & 3 салбар" },
+              { href: "/wishlist", label: `Хадгалсан бүтээгдэхүүн${wishlist.length > 0 ? ` (${wishlist.length})` : ""}` },
               { href: "/orders", label: "Миний захиалгууд" },
               { href: "/admin", label: "Админ удирдлага" },
             ].map((item) => (

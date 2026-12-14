@@ -1,6 +1,6 @@
 import React from "react";
 import Link from "next/link";
-import { ArrowRight, Clock, MapPin, ShieldCheck, Truck } from "lucide-react";
+import { ArrowRight, Clock, ExternalLink, MapPin, Phone, ShieldCheck, Truck } from "lucide-react";
 import { CATALOG, formatMnt } from "@/lib/catalog";
 import { getDeliverySettings, UB_DISTRICTS } from "@/lib/order-engine";
 
@@ -86,6 +86,21 @@ export default function DeliveryPage() {
                   </div>
                 </div>
               ))}
+            </div>
+            <div style={{ marginTop: 16, paddingTop: 14, borderTop: "1px solid var(--border-subtle)", display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 10 }}>
+              <a href={`tel:${CATALOG.shop.phone}`} style={{ display: "inline-flex", alignItems: "center", gap: 6, fontSize: 13.5, fontWeight: 700, color: "var(--deep-graphite)" }}>
+                <Phone size={14} style={{ color: "var(--electric-blue)" }} /> Лавлах: {CATALOG.shop.phone}
+              </a>
+              {CATALOG.shop.location && (
+                <a
+                  href={CATALOG.shop.location.mapUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{ display: "inline-flex", alignItems: "center", gap: 5, fontSize: 13, fontWeight: 700, color: "var(--electric-blue)" }}
+                >
+                  Google Maps <ExternalLink size={13} />
+                </a>
+              )}
             </div>
           </div>
         </div>

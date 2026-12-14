@@ -1,6 +1,6 @@
 import React from "react";
 import Link from "next/link";
-import { ArrowRight, Mail, MapPin, Phone, ShieldCheck } from "lucide-react";
+import { ArrowRight, ExternalLink, Mail, MapPin, Phone, ShieldCheck } from "lucide-react";
 import { CATALOG } from "@/lib/catalog";
 
 export default function AboutPage() {
@@ -116,6 +116,45 @@ export default function AboutPage() {
               </div>
             ))}
           </div>
+
+          {CATALOG.shop.location && (
+            <div className="ww-card" style={{ marginTop: 24, overflow: "hidden" }}>
+              <div
+                style={{
+                  padding: "18px 22px",
+                  display: "flex",
+                  justifyContent: "space-between",
+                  alignItems: "center",
+                  flexWrap: "wrap",
+                  gap: 12,
+                  borderBottom: "1px solid var(--border-subtle)",
+                }}
+              >
+                <div>
+                  <div style={{ fontWeight: 700, fontSize: 16 }}>Байршил газрын зураг дээр</div>
+                  <div style={{ fontSize: 13, color: "var(--ink-muted)", marginTop: 2 }}>
+                    Координат: {CATALOG.shop.location.lat.toFixed(6)}, {CATALOG.shop.location.lng.toFixed(6)}
+                  </div>
+                </div>
+                <a
+                  href={CATALOG.shop.location.mapUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="ww-btn ww-btn-outline"
+                  style={{ minHeight: 38, padding: "8px 14px", fontSize: 12.5 }}
+                >
+                  Google Maps дээр нээх <ExternalLink size={13} />
+                </a>
+              </div>
+              <iframe
+                title="WiWU Mongolia дэлгүүрийн байршил"
+                src={CATALOG.shop.location.embedUrl}
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                style={{ width: "100%", height: 360, border: 0, display: "block" }}
+              />
+            </div>
+          )}
         </div>
 
         <div style={{ marginTop: 40, display: "flex", gap: 12, flexWrap: "wrap" }}>

@@ -101,44 +101,26 @@ export default function HomePage() {
               <Link
                 key={cat.slug}
                 href={`/products?category=${cat.slug}`}
-                className="ww-card"
-                style={{
-                  display: "grid",
-                  gridTemplateColumns: "minmax(0, 1fr) 110px",
-                  gap: 14,
-                  padding: 18,
-                  alignItems: "center",
-                }}
+                className="ww-card ww-cat-tile"
               >
-                <div style={{ minWidth: 0 }}>
-                  <div style={{ fontSize: 11, fontWeight: 700, color: "var(--electric-blue)", letterSpacing: "0.08em", textTransform: "uppercase" }}>
-                    {cat.enName}
-                  </div>
-                  <h3 style={{ margin: "4px 0 6px", fontSize: 17, fontWeight: 700 }}>{cat.mnName}</h3>
-                  <p style={{ margin: "0 0 10px", fontSize: 12.5, color: "var(--ink-muted)", lineHeight: 1.5 }}>
-                    {cat.description}
-                  </p>
-                  <span style={{ fontSize: 12, fontWeight: 700, color: "var(--graphite)" }}>
-                    {cat.inStockCount} бэлэн →
-                  </span>
-                </div>
-                <div
-                  style={{
-                    width: 110,
-                    height: 110,
-                    borderRadius: 12,
-                    background: "var(--soft-white)",
-                    padding: 10,
-                    display: "flex",
-                    alignItems: "center",
-                    justifyContent: "center",
-                  }}
-                >
+                <div className="ww-cat-tile-media">
                   <img
                     src={cat.representativeImage}
                     alt={cat.mnName}
                     style={{ width: "100%", height: "100%", objectFit: "contain" }}
                   />
+                </div>
+                <div className="ww-cat-tile-body">
+                  <div className="ww-cat-tile-eyebrow">
+                    {cat.enName}
+                  </div>
+                  <h3 className="ww-cat-tile-title">{cat.mnName}</h3>
+                  <p className="ww-cat-tile-desc">
+                    {cat.description}
+                  </p>
+                  <span className="ww-cat-tile-meta">
+                    {cat.inStockCount > 0 ? `${cat.inStockCount} бэлэн →` : `${cat.totalCount} загвар →`}
+                  </span>
                 </div>
               </Link>
             ))}

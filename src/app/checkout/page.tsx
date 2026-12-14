@@ -440,7 +440,7 @@ export default function CheckoutPage() {
                       className="ww-input"
                       value={customerPhone}
                       onChange={(e) => setCustomerPhone(e.target.value)}
-                      placeholder="88005802"
+                      placeholder="99990031"
                     />
                   </div>
 

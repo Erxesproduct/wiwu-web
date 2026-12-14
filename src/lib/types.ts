@@ -98,6 +98,12 @@ export interface CatalogData {
     logo: string;
     about: string;
     aboutImage: string;
+    location?: {
+      lat: number;
+      lng: number;
+      mapUrl: string;
+      embedUrl: string;
+    };
     branches: BranchInfo[];
     deliveryRule: string;
     paymentRule: string;

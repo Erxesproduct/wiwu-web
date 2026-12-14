@@ -100,35 +100,97 @@ export function QuickViewModal() {
 }
 
 export function ToastNotice() {
-  const { toastMessage } = useStore();
-  if (!toastMessage) return null;
+  const { toast, cartCount, cartSubtotal, dismissToast } = useStore();
+  if (!toast) return null;
+
+  if (toast.showOrderAction) {
+    return (
+      <div
+        role="status"
+        aria-live="polite"
+        data-testid="cart-toast"
+        className="ww-cart-toast"
+      >
+        <div style={{ display: "flex", alignItems: "center", gap: 10, minWidth: 0, flex: 1 }}>
+          <CheckCircle2 size={18} style={{ color: "var(--emerald)", flexShrink: 0 }} />
+          <div style={{ minWidth: 0 }}>
+            <div style={{ fontSize: 13.5, fontWeight: 700, color: "#ffffff", lineHeight: 1.25 }}>
+              {toast.message}
+              {cartCount > 0 && (
+                <span style={{ color: "var(--titanium)", fontWeight: 600, marginLeft: 6, fontSize: 12 }}>
+                  ({cartCount} ш · {formatMnt(cartSubtotal)})
+                </span>
+              )}
+            </div>
+            {toast.subtext && (
+              <div
+                style={{
+                  fontSize: 12,
+                  color: "var(--titanium)",
+                  overflow: "hidden",
+                  textOverflow: "ellipsis",
+                  whiteSpace: "nowrap",
+                  marginTop: 2,
+                }}
+              >
+                {toast.subtext}
+              </div>
+            )}
+          </div>
+        </div>
+
+        <div style={{ display: "flex", alignItems: "center", gap: 6, flexShrink: 0 }}>
+          <Link
+            href="/checkout"
+            data-testid="cart-toast-checkout"
+            onClick={dismissToast}
+            style={{
+              display: "inline-flex",
+              alignItems: "center",
+              gap: 5,
+              padding: "8px 13px",
+              borderRadius: 999,
+              background: "var(--electric-blue)",
+              color: "#ffffff",
+              fontSize: 12.5,
+              fontWeight: 700,
+              whiteSpace: "nowrap",
+            }}
+          >
+            Захиалга хийх <ArrowRight size={13} />
+          </Link>
+          <button
+            type="button"
+            onClick={dismissToast}
+            aria-label="Мэдэгдэл хаах"
+            style={{
+              width: 28,
+              height: 28,
+              borderRadius: 999,
+              border: "none",
+              background: "rgba(255,255,255,0.08)",
+              color: "var(--titanium)",
+              cursor: "pointer",
+              display: "inline-flex",
+              alignItems: "center",
+              justifyContent: "center",
+            }}
+          >
+            <X size={14} />
+          </button>
+        </div>
+      </div>
+    );
+  }
 
   return (
     <div
       role="status"
       aria-live="polite"
-      style={{
-        position: "fixed",
-        bottom: 24,
-        left: "50%",
-        transform: "translateX(-50%)",
-        zIndex: 100,
-        background: "var(--obsidian)",
-        color: "#ffffff",
-        border: "1px solid rgba(255,255,255,0.14)",
-        padding: "12px 20px",
-        borderRadius: 999,
-        boxShadow: "0 18px 40px rgba(0,0,0,0.34)",
-        display: "inline-flex",
-        alignItems: "center",
-        gap: 10,
-        fontSize: 13.5,
-        fontWeight: 600,
-        maxWidth: "calc(100vw - 32px)",
-      }}
+      className="ww-simple-toast"
     >
       <CheckCircle2 size={16} style={{ color: "var(--emerald)", flexShrink: 0 }} />
-      <span>{toastMessage}</span>
+      <span>{toast.message}</span>
     </div>
   );
 }

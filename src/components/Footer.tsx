@@ -80,7 +80,7 @@ export function Footer() {
               3 Салбар & Холбоо барих
             </div>
             <div style={{ display: "flex", flexDirection: "column", gap: 10, fontSize: 13, color: "var(--titanium)" }}>
-              <a href="tel:88005802" style={{ display: "flex", alignItems: "center", gap: 9, color: "#ffffff", fontWeight: 700 }}>
+              <a href={`tel:${CATALOG.shop.phone}`} style={{ display: "flex", alignItems: "center", gap: 9, color: "#ffffff", fontWeight: 700 }}>
                 <Phone size={14} style={{ color: "var(--electric-blue)" }} />
                 <span>{CATALOG.shop.phone}</span>
               </a>
@@ -94,6 +94,25 @@ export function Footer() {
                   <span>{br.address}</span>
                 </div>
               ))}
+              {CATALOG.shop.location && (
+                <a
+                  href={CATALOG.shop.location.mapUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{
+                    marginTop: 4,
+                    display: "inline-flex",
+                    alignItems: "center",
+                    gap: 6,
+                    color: "#93c5fd",
+                    fontWeight: 600,
+                    fontSize: 12.5,
+                  }}
+                >
+                  <MapPin size={13} />
+                  <span>Google Maps дээр байршил харах →</span>
+                </a>
+              )}
             </div>
           </div>
         </div>
