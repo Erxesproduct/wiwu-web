@@ -92,11 +92,20 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
       setOrders(safeRead<WiwuOrder[]>(ORDERS_KEY, []));
       setHydrated(true);
     });
-    void refreshDeliverySettings();
+    fetch("/api/admin/settings")
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data: { ok?: boolean; settings?: DeliverySettings } | null) => {
+        if (!cancelled && data?.ok && data.settings) {
+          setDeliverySettings(data.settings);
+        }
+      })
+      .catch(() => {
+        // keep default verified rules
+      });
     return () => {
       cancelled = true;
     };
-  }, [refreshDeliverySettings]);
+  }, []);
 
   useEffect(() => {
     if (!hydrated) return;

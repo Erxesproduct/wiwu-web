@@ -1,16 +1,20 @@
 :root {
   --graphite: #17191d;
+  --deep-graphite: #17191d;
   --obsidian: #0e1014;
   --titanium: #b9c0c8;
   --soft-white: #f7f8fa;
   --cool-gray: #e9edf1;
   --navy: #152438;
+  --midnight-navy: #152438;
   --electric-blue: #3979e8;
   --electric-blue-dark: #2560c7;
   --emerald: #19b66c;
+  --danger: #dc2626;
   --ink: #17191d;
   --ink-muted: #5a6370;
   --border-subtle: rgba(23, 25, 29, 0.1);
+  --border-strong: rgba(23, 25, 29, 0.2);
   --border-dark: rgba(255, 255, 255, 0.12);
   --shadow-card: 0 18px 42px rgba(21, 36, 56, 0.08);
 }
@@ -255,15 +259,73 @@ textarea {
   color: var(--graphite);
 }
 
-.ww-btn-outline-dark {
+.ww-btn-outline-dark,
+.ww-btn-outline {
   background: #ffffff;
   color: var(--graphite);
   border-color: rgba(23, 25, 29, 0.22);
 }
 
-.ww-btn-outline-dark:hover {
+.ww-btn-outline-dark:hover,
+.ww-btn-outline:hover {
   border-color: var(--electric-blue);
   color: var(--electric-blue);
+}
+
+.ww-btn-accent {
+  background: var(--emerald);
+  color: #ffffff;
+  border-color: var(--emerald);
+}
+
+.ww-btn-accent:hover {
+  background: #14995a;
+  border-color: #14995a;
+}
+
+.ww-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.ww-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.ww-badge-blue {
+  background: rgba(57, 121, 232, 0.12);
+  color: var(--electric-blue);
+}
+
+.ww-badge-dark {
+  background: var(--cool-gray);
+  color: var(--graphite);
+}
+
+.ww-checkout-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(320px, 0.95fr);
+  gap: 28px;
+  align-items: start;
+}
+
+.ww-sticky-summary {
+  position: sticky;
+  top: 86px;
+}
+
+.ww-mobile-summary {
+  display: none;
+}
+
+.ww-desktop-summary {
+  display: block;
 }
 
 /* Hero */
@@ -562,9 +624,19 @@ textarea {
     display: inline-flex;
   }
   .ww-grid-asymmetric,
-  .ww-grid-2 {
+  .ww-grid-2,
+  .ww-checkout-grid {
     grid-template-columns: minmax(0, 1fr);
     gap: 22px;
+  }
+  .ww-sticky-summary {
+    position: static;
+  }
+  .ww-mobile-summary {
+    display: block;
+  }
+  .ww-desktop-summary {
+    display: none;
   }
   .ww-cat-grid,
   .ww-grid-3 {
