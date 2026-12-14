@@ -239,6 +239,7 @@ textarea {
   justify-content: center;
   gap: 8px;
   min-height: 44px;
+  max-width: 100%;
   padding: 10px 22px;
   border-radius: 10px;
   font-size: 13px;
@@ -349,6 +350,82 @@ textarea {
 
 .ww-desktop-summary {
   display: block;
+}
+
+/* Checkout Stepper & Responsive Actions */
+.ww-checkout-steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.ww-checkout-step-btn {
+  padding: 11px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--border-subtle);
+  background: #ffffff;
+  color: var(--deep-graphite);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.25;
+  text-align: left;
+  min-width: 0;
+}
+
+.ww-checkout-step-btn[data-active="true"] {
+  border: 1.5px solid var(--electric-blue);
+  background: rgba(57, 121, 232, 0.08);
+}
+
+.ww-checkout-step-btn[data-done="true"] {
+  background: var(--deep-graphite);
+  border-color: var(--deep-graphite);
+  color: #ffffff;
+}
+
+.ww-checkout-step-num {
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  background: var(--cool-gray);
+  color: var(--ink-muted);
+  display: inline-grid;
+  place-items: center;
+  font-size: 11.5px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.ww-checkout-step-btn[data-active="true"] .ww-checkout-step-num {
+  background: var(--electric-blue);
+  color: #ffffff;
+}
+
+.ww-checkout-step-btn[data-done="true"] .ww-checkout-step-num {
+  background: var(--emerald);
+  color: #ffffff;
+}
+
+.ww-checkout-step-label {
+  white-space: nowrap;
+}
+
+.ww-checkout-card {
+  padding: 26px;
+}
+
+.ww-checkout-actions {
+  margin-top: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
 }
 
 /* Hero */
@@ -906,6 +983,28 @@ textarea {
   }
   .ww-filter-search {
     grid-column: 1 / -1;
+  }
+  .ww-checkout-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .ww-checkout-step-btn {
+    justify-content: flex-start;
+    padding: 10px 12px;
+    font-size: 12.5px;
+  }
+  .ww-checkout-card {
+    padding: 16px;
+  }
+  .ww-checkout-actions {
+    flex-direction: column-reverse;
+    align-items: stretch;
+    gap: 10px;
+  }
+  .ww-checkout-actions .ww-btn {
+    width: 100%;
+    white-space: normal;
+    text-align: center;
   }
   .ww-footer-grid {
     grid-template-columns: minmax(0, 1fr);

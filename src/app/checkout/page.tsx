@@ -312,14 +312,7 @@ export default function CheckoutPage() {
         </div>
 
         {/* Step Indicator */}
-        <div
-          style={{
-            display: "grid",
-            gridTemplateColumns: "repeat(4, minmax(0, 1fr))",
-            gap: 8,
-            marginBottom: 24,
-          }}
-        >
+        <div className="ww-checkout-steps" data-testid="checkout-steps">
           {STEPS.map((s) => {
             const done = step > s.id;
             const active = step === s.id;
@@ -327,52 +320,20 @@ export default function CheckoutPage() {
               <button
                 key={s.id}
                 type="button"
+                className="ww-checkout-step-btn"
+                data-active={active ? "true" : "false"}
+                data-done={done ? "true" : "false"}
                 onClick={() => {
                   if (s.id < step) setStep(s.id);
                 }}
                 style={{
-                  padding: "11px 10px",
-                  borderRadius: 12,
-                  border: active
-                    ? "1.5px solid var(--electric-blue)"
-                    : "1px solid var(--border-subtle)",
-                  background: done
-                    ? "var(--deep-graphite)"
-                    : active
-                    ? "rgba(57, 121, 232, 0.08)"
-                    : "#ffffff",
-                  color: done ? "#ffffff" : "var(--deep-graphite)",
-                  display: "flex",
-                  alignItems: "center",
-                  justifyContent: "center",
-                  gap: 6,
-                  fontSize: 12.5,
-                  fontWeight: 700,
                   cursor: s.id < step ? "pointer" : "default",
                 }}
               >
-                <span
-                  style={{
-                    width: 20,
-                    height: 20,
-                    borderRadius: 999,
-                    background: done
-                      ? "var(--emerald)"
-                      : active
-                      ? "var(--electric-blue)"
-                      : "var(--cool-gray)",
-                    color: done || active ? "#ffffff" : "var(--ink-muted)",
-                    display: "inline-grid",
-                    placeItems: "center",
-                    fontSize: 11,
-                    flexShrink: 0,
-                  }}
-                >
+                <span className="ww-checkout-step-num">
                   {done ? <Check size={12} /> : s.id}
                 </span>
-                <span style={{ overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>
-                  {s.title}
-                </span>
+                <span className="ww-checkout-step-label">{s.title}</span>
               </button>
             );
           })}
@@ -401,7 +362,7 @@ export default function CheckoutPage() {
         )}
 
         <div className="ww-checkout-grid">
-          <div className="ww-card" style={{ padding: 26 }}>
+          <div className="ww-card ww-checkout-card" data-testid="checkout-form-card">
             {/* STEP 1 */}
             {step === 1 && (
               <div>
@@ -460,7 +421,7 @@ export default function CheckoutPage() {
                   </div>
                 </div>
 
-                <div style={{ marginTop: 24, display: "flex", justifyContent: "space-between", alignItems: "center", gap: 12 }}>
+                <div className="ww-checkout-actions">
                   <Link href="/cart" className="ww-btn ww-btn-outline">
                     <ArrowLeft size={15} /> Сагс руу буцах
                   </Link>
@@ -637,7 +598,7 @@ export default function CheckoutPage() {
                   </div>
                 )}
 
-                <div style={{ marginTop: 24, display: "flex", justifyContent: "space-between", gap: 12 }}>
+                <div className="ww-checkout-actions">
                   <button type="button" className="ww-btn ww-btn-outline" onClick={() => setStep(1)}>
                     <ArrowLeft size={15} /> Буцах
                   </button>
@@ -742,7 +703,7 @@ export default function CheckoutPage() {
                   onChangeOrgName={setOrganizationName}
                 />
 
-                <div style={{ marginTop: 24, display: "flex", justifyContent: "space-between", gap: 12 }}>
+                <div className="ww-checkout-actions">
                   <button type="button" className="ww-btn ww-btn-outline" onClick={() => setStep(2)}>
                     <ArrowLeft size={15} /> Буцах
                   </button>
@@ -813,7 +774,7 @@ export default function CheckoutPage() {
                   </div>
                 </div>
 
-                <div style={{ marginTop: 24, display: "flex", justifyContent: "space-between", gap: 12, flexWrap: "wrap" }}>
+                <div className="ww-checkout-actions">
                   <button type="button" className="ww-btn ww-btn-outline" onClick={() => setStep(3)}>
                     <ArrowLeft size={15} /> Буцах
                   </button>

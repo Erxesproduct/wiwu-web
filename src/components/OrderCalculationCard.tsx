@@ -73,9 +73,19 @@ export function OrderCalculationCard({
         )}
       </div>
 
-      {/* Line items */}
+      {/* Line items (scrollable when many items so card never overflows viewport) */}
       {items.length > 0 && (
-        <div style={{ display: "flex", flexDirection: "column", gap: 10, marginBottom: 14 }}>
+        <div
+          style={{
+            display: "flex",
+            flexDirection: "column",
+            gap: 10,
+            marginBottom: 14,
+            maxHeight: 220,
+            overflowY: "auto",
+            paddingRight: 4,
+          }}
+        >
           {items.map((item) => (
             <div
               key={item.key}

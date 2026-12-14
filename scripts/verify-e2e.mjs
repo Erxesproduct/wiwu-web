@@ -606,6 +606,78 @@ async function runBrowserTests(cdp, catalog) {
   }
   console.log("[PASS] Mobile 375px category tiles verified: 9 tiles, 0 image/text overlap.");
 
+  // Verify 375px mobile checkout stepper & action buttons have ZERO clipped text or clipped buttons
+  await cdp.navigate(`${BASE_URL}/products/${p1.id}`);
+  await cdp.evalJs(`(() => {
+    const btn = Array.from(document.querySelectorAll('button')).find(b => (b.textContent || '').toLowerCase().includes('сагсанд нэмэх'));
+    if (btn) btn.click();
+  })()`);
+  await sleep(300);
+  await cdp.navigate(`${BASE_URL}/checkout`);
+  await cdp.waitForSelector(`[data-testid="checkout-steps"]`);
+  const mobileChk = await cdp.evalJs(`(() => {
+    const vw = window.innerWidth;
+    const card = document.querySelector('[data-testid="checkout-form-card"]');
+    const cr = card.getBoundingClientRect();
+    const stepLabels = Array.from(document.querySelectorAll('.ww-checkout-step-label'));
+    const clippedSteps = stepLabels.filter((el) => el.scrollWidth > el.clientWidth + 2).map((el) => el.textContent);
+    const btns = Array.from(card.querySelectorAll('.ww-btn'));
+    const clippedBtns = btns.filter((b) => {
+      const r = b.getBoundingClientRect();
+      return r.right > cr.right + 1 || r.right > vw + 1 || b.scrollWidth > b.clientWidth + 2;
+    }).map((b) => (b.textContent || '').trim());
+    return { stepCount: stepLabels.length, clippedSteps, clippedBtns };
+  })()`);
+  if (mobileChk.stepCount !== 4 || mobileChk.clippedSteps.length > 0 || mobileChk.clippedBtns.length > 0) {
+    throw new Error(`Mobile 375px checkout clipping detected: ${JSON.stringify(mobileChk)}`);
+  }
+  console.log("[PASS] Mobile 375px checkout verified: 4 full step labels + 0 clipped action buttons.");
+
+  // Verify CartDrawer scrolls cleanly on 375px mobile even with 7 items and keeps Checkout button visible inside viewport
+  const sevenProducts = catalog.products.filter((p) => p.inStock).slice(0, 7);
+  await cdp.evalJs(`(() => {
+    const items = ${JSON.stringify(
+      sevenProducts.map((p) => ({
+        productId: p.id,
+        name: p.name,
+        price: p.price,
+        compareAtPrice: p.compareAtPrice,
+        image: p.thumbnail,
+        quantity: 1,
+        maxStock: Math.max(1, p.stock || 5),
+        sku: p.sku,
+        categoryLabel: p.categoryLabel,
+      }))
+    )};
+    localStorage.setItem('wiwu_cart_v1', JSON.stringify(items));
+  })()`);
+  await cdp.navigate(`${BASE_URL}/`);
+  await cdp.clickSelector(`[aria-label="Сагс нээх"]`);
+  await cdp.waitForSelector(`[data-testid="cart-drawer-scroll"]`);
+  const drawerCheck = await cdp.evalJs(`(() => {
+    const vh = window.innerHeight;
+    const scroller = document.querySelector('[data-testid="cart-drawer-scroll"]');
+    const checkoutBtn = document.querySelector('[data-testid="cart-drawer-checkout"]');
+    const sr = scroller.getBoundingClientRect();
+    const br = checkoutBtn.getBoundingClientRect();
+    scroller.scrollTop = 300;
+    return {
+      scrollerHeight: Math.round(sr.height),
+      scrollHeight: scroller.scrollHeight,
+      scrolledTo: scroller.scrollTop,
+      btnBottom: Math.round(br.bottom),
+      vh,
+    };
+  })()`);
+  if (
+    drawerCheck.scrollerHeight < 200 ||
+    drawerCheck.scrolledTo <= 0 ||
+    drawerCheck.btnBottom > drawerCheck.vh + 2
+  ) {
+    throw new Error(`Mobile 375px CartDrawer scroll/footer check failed: ${JSON.stringify(drawerCheck)}`);
+  }
+  console.log(`[PASS] Mobile 375px CartDrawer with 7 items scrolls smoothly (scroller=${drawerCheck.scrollerHeight}px, scrolledTo=${drawerCheck.scrolledTo}px, CTA bottom=${drawerCheck.btnBottom}/${drawerCheck.vh}px).`);
+
   const errs = cdp.getPageErrors();
   if (errs.length > 0) {
     throw new Error(`Browser runtime exceptions detected: ${errs.join(" | ")}`);

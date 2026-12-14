@@ -1,6 +1,6 @@
 "use client";
 
-import React from "react";
+import React, { useEffect } from "react";
 import Link from "next/link";
 import { ArrowRight, Minus, Plus, ShoppingBag, Trash2, X } from "lucide-react";
 import { useStore } from "@/lib/store-context";
@@ -10,12 +10,22 @@ import { OrderCalculationCard } from "./OrderCalculationCard";
 export function CartDrawer() {
   const { cart, cartSubtotal, deliverySettings, isCartOpen, closeCart, updateCartQty, removeFromCart } = useStore();
 
+  useEffect(() => {
+    if (!isCartOpen) return;
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    return () => {
+      document.body.style.overflow = prev;
+    };
+  }, [isCartOpen]);
+
   if (!isCartOpen) return null;
 
   const deliveryFee =
     cartSubtotal === 0 || cartSubtotal >= deliverySettings.freeThreshold
       ? 0
       : deliverySettings.standardFee;
+  const totalPayable = cartSubtotal + deliveryFee;
 
   return (
     <div
@@ -31,19 +41,23 @@ export function CartDrawer() {
     >
       <aside
         aria-label="Худалдан авалтын сагс"
+        data-testid="cart-drawer"
         onClick={(e) => e.stopPropagation()}
         style={{
           width: "min(460px, 100vw)",
-          height: "100%",
+          height: "100dvh",
+          maxHeight: "100dvh",
           background: "var(--soft-white)",
           display: "flex",
           flexDirection: "column",
+          overflow: "hidden",
           boxShadow: "-20px 0 50px rgba(0, 0, 0, 0.3)",
         }}
       >
         <div
           style={{
-            padding: "18px 20px",
+            flexShrink: 0,
+            padding: "16px 18px",
             background: "var(--graphite)",
             color: "#ffffff",
             display: "flex",
@@ -53,7 +67,7 @@ export function CartDrawer() {
         >
           <div>
             <div className="ww-eyebrow" style={{ color: "var(--electric-blue)" }}>WiWU Сагс</div>
-            <h2 className="ww-display" style={{ margin: "2px 0 0", fontSize: 22 }}>
+            <h2 className="ww-display" style={{ margin: "2px 0 0", fontSize: 20 }}>
               Сонгосон бүтээгдэхүүн ({cart.reduce((s, i) => s + i.quantity, 0)})
             </h2>
           </div>
@@ -62,7 +76,17 @@ export function CartDrawer() {
           </button>
         </div>
 
-        <div style={{ flex: 1, overflowY: "auto", padding: "16px 20px" }}>
+        <div
+          data-testid="cart-drawer-scroll"
+          style={{
+            flex: 1,
+            minHeight: 0,
+            overflowY: "auto",
+            overscrollBehavior: "contain",
+            WebkitOverflowScrolling: "touch",
+            padding: "16px 16px 20px",
+          }}
+        >
           {cart.length === 0 ? (
             <div style={{ textAlign: "center", paddingBlock: 52 }}>
               <ShoppingBag size={38} style={{ color: "var(--titanium)", margin: "0 auto 12px" }} />
@@ -75,13 +99,13 @@ export function CartDrawer() {
               </Link>
             </div>
           ) : (
-            <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>
+            <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
               {cart.map((item) => (
                 <div
                   key={`${item.productId}-${item.variantId || ""}`}
                   style={{
                     display: "grid",
-                    gridTemplateColumns: "72px minmax(0, 1fr)",
+                    gridTemplateColumns: "68px minmax(0, 1fr)",
                     gap: 12,
                     padding: 12,
                     borderRadius: 12,
@@ -93,8 +117,8 @@ export function CartDrawer() {
                     href={`/products/${item.productId}`}
                     onClick={closeCart}
                     style={{
-                      width: 72,
-                      height: 72,
+                      width: 68,
+                      height: 68,
                       borderRadius: 8,
                       background: "var(--soft-white)",
                       padding: 6,
@@ -164,34 +188,59 @@ export function CartDrawer() {
                   </div>
                 </div>
               ))}
+
+              {/* Order Calculation inside scrollable area so it never locks screen height */}
+              <div style={{ marginTop: 4 }}>
+                <OrderCalculationCard
+                  title="Захиалгын тооцоо"
+                  items={[]}
+                  subtotal={cartSubtotal}
+                  deliveryFee={deliveryFee}
+                  freeThreshold={deliverySettings.freeThreshold}
+                />
+              </div>
             </div>
           )}
         </div>
 
         {cart.length > 0 && (
-          <div style={{ padding: 16, borderTop: "1px solid var(--border-subtle)", background: "#ffffff" }}>
-            <OrderCalculationCard
-              title="Захиалгын тооцоо"
-              items={cart.map((c) => ({
-                key: `${c.productId}-${c.variantId || ""}`,
-                name: c.name,
-                unitPrice: c.price,
-                quantity: c.quantity,
-              }))}
-              subtotal={cartSubtotal}
-              deliveryFee={deliveryFee}
-              freeThreshold={deliverySettings.freeThreshold}
-              footerSlot={
-                <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
-                  <Link href="/checkout" className="ww-btn ww-btn-primary" style={{ width: "100%" }} onClick={closeCart}>
-                    Захиалга хийх <ArrowRight size={15} />
-                  </Link>
-                  <Link href="/cart" className="ww-btn ww-btn-outline-light" style={{ width: "100%" }} onClick={closeCart}>
-                    Сагс дэлгэрэнгүй
-                  </Link>
-                </div>
-              }
-            />
+          <div
+            data-testid="cart-drawer-footer"
+            style={{
+              flexShrink: 0,
+              padding: "12px 16px calc(14px + env(safe-area-inset-bottom, 0px))",
+              borderTop: "1px solid var(--border-subtle)",
+              background: "#ffffff",
+              boxShadow: "0 -8px 24px rgba(14, 16, 20, 0.08)",
+            }}
+          >
+            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", marginBottom: 10, gap: 10 }}>
+              <span style={{ fontSize: 13, color: "var(--ink-muted)", fontWeight: 600 }}>
+                Нийт төлөх ({deliveryFee === 0 ? "Хүргэлт үнэгүй" : `Хүргэлт ${formatMnt(deliveryFee)}`})
+              </span>
+              <strong className="ww-display" style={{ fontSize: 20, color: "var(--deep-graphite)" }}>
+                {formatMnt(totalPayable)}
+              </strong>
+            </div>
+            <div style={{ display: "grid", gridTemplateColumns: "1fr 1.35fr", gap: 8 }}>
+              <Link
+                href="/cart"
+                className="ww-btn ww-btn-outline"
+                style={{ width: "100%", paddingInline: 10, fontSize: 12.5 }}
+                onClick={closeCart}
+              >
+                Сагс үзэх
+              </Link>
+              <Link
+                href="/checkout"
+                data-testid="cart-drawer-checkout"
+                className="ww-btn ww-btn-primary"
+                style={{ width: "100%", paddingInline: 12, fontSize: 13 }}
+                onClick={closeCart}
+              >
+                Захиалга хийх <ArrowRight size={15} />
+              </Link>
+            </div>
           </div>
         )}
       </aside>
