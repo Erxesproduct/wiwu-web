@@ -1,0 +1,4320 @@
+{
+  "generatedAt": "2026-12-14T04:20:16.430Z",
+  "source": "https://wiwu.mn",
+  "shop": {
+    "id": 18763,
+    "name": "WiWU Mongolia",
+    "distributor": "\"Алимны хальс\" дэлгүүр — Бэст Бизнес ХХК",
+    "phone": "88005802",
+    "email": "alimniihalis@gmail.com",
+    "facebook": "https://www.facebook.com/Mongolianwiwu",
+    "instagram": "https://www.instagram.com/wiwu_mongolia/",
+    "logo": "/images/brands/wiwu-logo.webp",
+    "about": "WiWU брэнд нь 2011 онд үүсгэн байгуулагдсан MacBook, iPad, Гар утасны дагалдах хэрэгсэл, техник хангамж үйлдвэрлэдэг Хонг Конгийн брэнд юм. Япон, Дубай, Турк, Тайланд, Вьетнам, Сингапур, Дубай зэрэг дэлхийн 9-н оронд албан ёсны дэлгүүр болон гэрээт салбаруудтай. Монгол дахь албан ёсны борлуулагч нь Алимны хальс дэлгүүр буюу \"Бэст Бизнес\" ХХК юм.",
+    "aboutImage": "/images/brands/wiwu-store.webp",
+    "branches": [
+      {
+        "id": "branch-1",
+        "name": "Салбар 1 — Компьютер Ланд",
+        "address": "Компьютер ланд төв, 1 давхар, 110 тоот"
+      },
+      {
+        "id": "branch-2",
+        "name": "Салбар 2 — Тэди төв",
+        "address": "Тэди төв, 3 давхар, 36 тоот"
+      },
+      {
+        "id": "branch-3",
+        "name": "Салбар 3 — Мишээл Venice Mall",
+        "address": "Мишээл төв, Venice Mall, G42 тоот"
+      }
+    ],
+    "deliveryRule": "Хүргэлтийн систем оройн 21:00 цагт хаагдаж, өглөө 11:00 цагаас гарч эхэлдэг тул хүргэлт гарч эхэлснээс хойш 24-48 цагт таны хүргэлт очих болно. Манай хүргэлтийг Монгол шуудан ХХК хийдэг тул тухайн өдрийн хэдэн цагт очих тодорхой цаг байдаггүй шүү.\nХүргэлтийн талаар лавлах зүйлийг 88005802 дугаараас асууна уу.",
+    "paymentRule": "Төлбөрийг бүрэн төлснөөр захиалга баталгаажна. Хүргэлт очсоны дараа цуцлах бол хүргэлтийн 9000₮ буцаагдахгүй. 199.000₮-с дээш худалдан авалтад хүргэлт үнэгүй. \nТөлбөр 100% төлөгдөж худалдан авалт баталгаажиж хүргэлт гарч эхэлснаас хойш 24-48 цагийн дотор хүргэлт очих болно. (Баяр ёслол, амралтын өдөр, замын ачааллаас шалтгаалж зарим тохиолдолд хойшлох магадлалтай) Хүргэлтийг Монгол шуудан ХХК хийдэг тул тодорхой цаг байдаггүй."
+  },
+  "stats": {
+    "totalProducts": 103,
+    "inStockProducts": 52,
+    "soldOutProducts": 51,
+    "onSaleProducts": 10,
+    "faqCount": 6
+  },
+  "categories": [
+    {
+      "slug": "bag",
+      "enName": "Bag",
+      "mnName": "Цүнх",
+      "description": "Зөөврийн компьютерын цүнх, үүргэвч, хэтэвч, хавтас ба аяллын уут",
+      "sceneImage": "/images/scenes/scene-bag-sleeve.webp",
+      "representativeImage": "/images/products/7bb938b6f0e0c5.webp",
+      "totalCount": 23,
+      "inStockCount": 9
+    },
+    {
+      "slug": "case",
+      "enName": "Case",
+      "mnName": "Кейс",
+      "description": "iPhone, iPad, MacBook болон AirPods-д зориулсан хамгаалалтын гэр",
+      "sceneImage": "/images/scenes/scene-workspace.webp",
+      "representativeImage": "/images/products/fe3fd5916dbfea.webp",
+      "totalCount": 16,
+      "inStockCount": 0
+    },
+    {
+      "slug": "power-cables",
+      "enName": "Power and Cables",
+      "mnName": "Цэнэглэгч, кабель",
+      "description": "GaN цэнэглэгч, powerbank, хурдан цэнэглэгч кабель, Type-C Hub",
+      "sceneImage": "/images/scenes/hero-wiwu-desktop.webp",
+      "representativeImage": "/images/products/f0438415455ca1.webp",
+      "totalCount": 24,
+      "inStockCount": 19
+    },
+    {
+      "slug": "audio",
+      "enName": "Audio",
+      "mnName": "Аудио",
+      "description": "Утасгүй чихэвч, чанга яригч ба контент бичлэгийн микрофон",
+      "sceneImage": "/images/scenes/scene-audio-dark.webp",
+      "representativeImage": "/images/products/1ce577f5f81493.webp",
+      "totalCount": 13,
+      "inStockCount": 11
+    },
+    {
+      "slug": "mouse-keyboards",
+      "enName": "Mouse and Keyboards",
+      "mnName": "Mouse, Keyboard",
+      "description": "Утасгүй гар, чимээгүй хулгана ба iPad keyboard кейс",
+      "sceneImage": "/images/scenes/scene-workspace.webp",
+      "representativeImage": "/images/products/47b51cd4bb9119.webp",
+      "totalCount": 5,
+      "inStockCount": 3
+    },
+    {
+      "slug": "content-creativity",
+      "enName": "Content and Creativity",
+      "mnName": "Бүтээлч хэрэгсэл",
+      "description": "Тавиур, Stylus үзэг, гэрэлтүүлэг ба ажлын ширээний шийдэл",
+      "sceneImage": "/images/scenes/scene-workspace.webp",
+      "representativeImage": "/images/products/deb7b89f461604.webp",
+      "totalCount": 9,
+      "inStockCount": 7
+    },
+    {
+      "slug": "protector",
+      "enName": "Protector",
+      "mnName": "Хамгаалалт",
+      "description": "iPhone, iPad, MacBook, Apple Watch дэлгэц болон камерын хамгаалалт",
+      "sceneImage": "/images/scenes/scene-bag-sleeve.webp",
+      "representativeImage": "/images/products/766ff2376fa636.webp",
+      "totalCount": 6,
+      "inStockCount": 0
+    },
+    {
+      "slug": "in-car",
+      "enName": "In Car",
+      "mnName": "Автомашины хэрэгсэл",
+      "description": "Автомашины утас тогтоогч, MagSafe цэнэглэгч ба дагалдах хэрэгсэл",
+      "sceneImage": "/images/scenes/scene-travel-pack.webp",
+      "representativeImage": "/images/products/0505ee6b51d574.webp",
+      "totalCount": 1,
+      "inStockCount": 1
+    },
+    {
+      "slug": "smart-watch",
+      "enName": "Smart Watch and Bands",
+      "mnName": "Smart Watch",
+      "description": "Ухаалаг цаг, Apple Watch оосор ба хамгаалалтын хэрэгсэл",
+      "sceneImage": "/images/scenes/scene-travel-pack.webp",
+      "representativeImage": "/images/products/156f2c020e01ba.webp",
+      "totalCount": 6,
+      "inStockCount": 2
+    }
+  ],
+  "faqs": [
+    {
+      "id": 3414,
+      "question": "Танай бүтээгдэхүүнийг бөөний болон үйлдвэрийн үнээр авах боломжтой юу?",
+      "answer": "Мэдээж боломжтой. Манай гэрээт салбарыг нээж хамтарч ажиллах хүсэлтэй хүмүүс хэзээд Welcome 😉"
+    },
+    {
+      "id": 3413,
+      "question": "Танай бүтээгдэхүүн баталгаат хугацаатай юу?",
+      "answer": "Манайх албан ёсны борлуулагч учираас 6 сарын баталгаа өгдөг."
+    },
+    {
+      "id": 3412,
+      "question": "Танай хаяг хаана вэ?",
+      "answer": "Манай хаяг: Салбар 1: TEDY төвийн 3 давхарт 15 тоот, Ажлын өдөр 10:00-18:00, амралтын өдөр 11:00-17:00 цагийн хооронд ажиллана Салбар 2: Компьютер Ланд 1 давхарт 110 тоот 10:00-19:00 цагийн хооронд ажиллана Бүтэн сайн өдөр амарна.😊 Салбар 3: Мишээл экспо худалдааны төвийн зүүн талд Little Venice shopping mall G42 тоот өдөр бүр 10:00-19:00 цагийн хооронд ажиллана Салбар 4: Дунд гол зам дагуу Парко Ривиера хотхон өдөр бүр 10:00-19:00 цагийн хооронд ажиллаж байна."
+    },
+    {
+      "id": 3411,
+      "question": "Танайд ямар нэгэн зээлийн аппликейшн ашиглаж болох уу?",
+      "answer": "Болноо. Манай бүх барааг Storepay, Lend, TUS, OMNI, Pocket, Sono зэрэг апп-р салбар дэлгүүр дээрээс болон онлайнаар авах боломжтой."
+    },
+    {
+      "id": 3410,
+      "question": "Онлайн захиалга байгаа юу?",
+      "answer": "Байгаа. Манай бараа бүтээгдэхүүнүүд Wiwu.mn, Alimniihalis.mn, bananamall.mn, shoppy.mn зэрэг онлайн сувгуудаар худалдаалагдаж байгаа."
+    },
+    {
+      "id": 3409,
+      "question": "Танайх хүргэлттэй юу?",
+      "answer": "Хүргэлттэй. Манай хүргэлтийг Монгол Шуудан ХХК болон онлайн захиалгыг Bananamall.mn, Shoppy.mn болон Pick Pack хүртгэлтийн компани хийдэг."
+    }
+  ],
+  "products": [
+    {
+      "id": 996743,
+      "sku": "WW-996743",
+      "modelNumber": "WW-996743",
+      "name": "Thunder Portable Wireless Speaker",
+      "categorySlug": "audio",
+      "categoryLabel": "Аудио",
+      "categoryEnLabel": "Audio",
+      "subCategoryLabel": "Чанга яригч",
+      "price": 350000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 1,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2026-11-10T12:34:50.285Z",
+      "compatibleDevices": [
+        "other"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/1ce577f5f81493.webp",
+      "images": [
+        "/images/products/1ce577f5f81493.webp",
+        "/images/products/044ea3142773e3.webp",
+        "/images/products/b45601f04554dc.webp"
+      ],
+      "description": "Speaker System: 1.1-channel\n Bluetooth Chipset: BP1532B1\n Bluetooth Version: V5.3\n Effective Bluetooth Range: ≥12 meters\n Battery Capacity: 3 × 18650 cells, 5400 mAh (11.1 V / 1800 mAh; 3 in series, 1 in parallel)\n Operating Time: Approx. 6 hours (at 50% volume)\n Charging Port: Type-C\n Charging Time: ≤3 hours",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136592/996743"
+    },
+    {
+      "id": 996740,
+      "sku": "WW-996740",
+      "modelNumber": "WW-996740",
+      "name": "Terrace backpack",
+      "categorySlug": "bag",
+      "categoryLabel": "Цүнх",
+      "categoryEnLabel": "Bag",
+      "subCategoryLabel": "Үүргэвч (Backpack)",
+      "price": 110000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 2,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2026-11-10T12:25:05.510Z",
+      "compatibleDevices": [
+        "other"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/7bb938b6f0e0c5.webp",
+      "images": [
+        "/images/products/7bb938b6f0e0c5.webp",
+        "/images/products/3e3462b9051f7a.webp",
+        "/images/products/ec8005591f5951.webp",
+        "/images/products/6d1fd5482fb2cf.webp",
+        "/images/products/1935e14e7b5221.webp"
+      ],
+      "description": "Material: Nylon++washed cotton fabric\n 14\" хүртлэх хэмжээтэй компьютерт таарна",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136596/996740"
+    },
+    {
+      "id": 970315,
+      "sku": "WW-970315",
+      "modelNumber": "SW07",
+      "name": "Smart watch SW07",
+      "categorySlug": "smart-watch",
+      "categoryLabel": "Smart Watch",
+      "categoryEnLabel": "Smart Watch and Bands",
+      "subCategoryLabel": "Smart Watch",
+      "price": 120000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 1,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2026-09-30T12:43:28.163Z",
+      "compatibleDevices": [
+        "apple-watch"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/156f2c020e01ba.webp",
+      "images": [
+        "/images/products/156f2c020e01ba.webp",
+        "/images/products/35c624b6c33dd1.webp",
+        "/images/products/91a187e5b32997.webp"
+      ],
+      "description": "Main Features:\n 1.32\" AMOLED display.\n Single chipset BT call.\n Voice assistant.\n Dynamic HR\n 100+ watch face.\n Sport Modes\n Smart Watch Dimension (mm): 41.5mm diameter*11mm\n Watch weight: watch head net weight 56g\n Waterproof: IP68\n Material: Middle frame: Zinc alloy; Plastic backcover\n Chipset No.RTL8763E\n Flash: 128Mb\n Screen type: AMOLED\n Resolution: 390*390\n Screen Size: 1.32\" AMOLED\n Touch Panel: Full touch screen\n Version : BT5.2\n Battery Type: Li-ion\n Battery Capacity : 250mAh\n Compability: support IOS 8.0+ and Android 4.4+\n Charge way: Magnetic charger\n APP name for IOS: Gloryfit\n Standby Time: 25days",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136567/970315"
+    },
+    {
+      "id": 970312,
+      "sku": "WW-970312",
+      "modelNumber": "SW06",
+      "name": "Smart watch SW06",
+      "categorySlug": "smart-watch",
+      "categoryLabel": "Smart Watch",
+      "categoryEnLabel": "Smart Watch and Bands",
+      "subCategoryLabel": "Smart Watch",
+      "price": 110000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 1,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2026-09-30T12:40:09.586Z",
+      "compatibleDevices": [
+        "apple-watch"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/d7d85b2ea7fb27.webp",
+      "images": [
+        "/images/products/d7d85b2ea7fb27.webp",
+        "/images/products/30cfe3d5ef5e9e.webp",
+        "/images/products/2a87dfa24db12c.webp",
+        "/images/products/9b2f99a3ec85b4.webp",
+        "/images/products/7f58865ec522ba.webp"
+      ],
+      "description": "Waterproof rating: IP68\n Material: CNC zinc alloy frame + plastic bottom case\n Chipset: RTL8763WEW\n Memory: 128Mb\n Display: 1.72\" HD TFT\n Resolution: 360×360\n Touch: Full touch screen\n Sensor: VC30FS heart rate sensor\n Bluetooth: 5.2\n Battery type: Li-ion\n Battery capacity: 230mAh\n Compatibility: iOS & Android 10.0+\n Charging: Magnetic charging\n Dimensions: 39.32 × 40.8 × 11 mm\n Weight: 32g (watch body), 49g (with silicone strap)\n Standby time: up to 15 days",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136567/970312"
+    },
+    {
+      "id": 970307,
+      "sku": "WW-970307",
+      "modelNumber": "WW-970307",
+      "name": "Ultra thin Airpods Max case",
+      "categorySlug": "bag",
+      "categoryLabel": "Цүнх",
+      "categoryEnLabel": "Bag",
+      "subCategoryLabel": "Хэрэгслийн уут (Pouch)",
+      "price": 77000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 2,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2026-09-30T12:28:45.034Z",
+      "compatibleDevices": [
+        "airpods"
+      ],
+      "compatibleModels": [
+        "Airpods Max",
+        "airpods max"
+      ],
+      "variants": [],
+      "thumbnail": "/images/products/69e0024d9b811f.webp",
+      "images": [
+        "/images/products/69e0024d9b811f.webp",
+        "/images/products/c65f6b91e3d7de.webp",
+        "/images/products/e190fd7b19e170.webp",
+        "/images/products/85be9993ea8913.webp",
+        "/images/products/6d1365836e0fe8.webp",
+        "/images/products/15203646b0c5bc.webp"
+      ],
+      "description": "Magnetic leather butterfly sleep model design, smart hibernation module can be placed flat and fitted with airpods max with original sleeve, ultra-thin package body close to the machine, anti crush and anti drop, portable carrying handle, durable YKK zipper, 360 degree velvet lining protective",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136596/970307"
+    },
+    {
+      "id": 969837,
+      "sku": "WW-969837",
+      "modelNumber": "WW-969837",
+      "name": "Terrace Tote",
+      "categorySlug": "bag",
+      "categoryLabel": "Цүнх",
+      "categoryEnLabel": "Bag",
+      "subCategoryLabel": "Гар цүнх (Hand bag)",
+      "price": 99000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 5,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2026-09-30T00:55:48.196Z",
+      "compatibleDevices": [
+        "other"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/cf5567f4cc8ed8.webp",
+      "images": [
+        "/images/products/cf5567f4cc8ed8.webp",
+        "/images/products/b6fa068b2e1df2.webp",
+        "/images/products/0b1c5f2e65d598.webp"
+      ],
+      "description": "Material: Nylon++washed cotton fabric",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136596/969837"
+    },
+    {
+      "id": 969834,
+      "sku": "WW-969834",
+      "modelNumber": "WW-969834",
+      "name": "Foldable stand",
+      "categorySlug": "content-creativity",
+      "categoryLabel": "Бүтээлч хэрэгсэл",
+      "categoryEnLabel": "Content and Creativity",
+      "subCategoryLabel": "Тавиур & тогтоогч",
+      "price": 35000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 2,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2026-09-30T00:50:03.865Z",
+      "compatibleDevices": [
+        "other"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/deb7b89f461604.webp",
+      "images": [
+        "/images/products/deb7b89f461604.webp",
+        "/images/products/a48f881af0d878.webp",
+        "/images/products/a42510eb298ef3.webp"
+      ],
+      "description": "Zinc Alloy + Carbon Steel + Silicone",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136580/969834"
+    },
+    {
+      "id": 969833,
+      "sku": "WW-969833",
+      "modelNumber": "WW-969833",
+      "name": "Powerbank 10000mAh",
+      "categorySlug": "power-cables",
+      "categoryLabel": "Цэнэглэгч, кабель",
+      "categoryEnLabel": "Power and Cables",
+      "subCategoryLabel": "Powerbank",
+      "price": 110000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 2,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2026-09-30T00:46:29.856Z",
+      "compatibleDevices": [
+        "other"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/f0438415455ca1.webp",
+      "images": [
+        "/images/products/f0438415455ca1.webp",
+        "/images/products/1bc5ffb74cfabc.webp",
+        "/images/products/48171606fa8bed.webp",
+        "/images/products/01a8ed97d362d4.webp",
+        "/images/products/7dba55215dd541.webp",
+        "/images/products/8a96cbef1900f2.webp"
+      ],
+      "description": "Material: ABS + PC\n Battery: 10000mAh (38.5Wh)\n Model: Tuoyuan 1376074\n Type-C Input: 5V-3A, 9V-3A, 12V-1.5A (18W)\n Type-C Output: 5V-3A, 9V-2.2A, 10V-2.25A, 12V-0.67A (22.5W)\n Type-C Cable Output: 5V-3A, 9V-2.2A, 10V-2.25A, 12V-1.67A (22.5W)\n Wireless Output: 5W, 7.5W, 10W, 15W (Max)\n Weight: 230g\n Wireless Charging Output: 15W (Max)\n Conversion Efficiency: 65%",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136581/969833"
+    },
+    {
+      "id": 969830,
+      "sku": "WW-969830",
+      "modelNumber": "WW-969830",
+      "name": "Powerbank 50000mAh",
+      "categorySlug": "power-cables",
+      "categoryLabel": "Цэнэглэгч, кабель",
+      "categoryEnLabel": "Power and Cables",
+      "subCategoryLabel": "Powerbank",
+      "price": 330000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 1,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": true,
+      "createdAt": "2026-09-30T00:43:29.722Z",
+      "compatibleDevices": [
+        "other"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/344d39561eee56.webp",
+      "images": [
+        "/images/products/344d39561eee56.webp",
+        "/images/products/63171123e816fb.webp",
+        "/images/products/0518f300dc69b7.webp",
+        "/images/products/1ebe844f2c6cd7.webp",
+        "/images/products/4f36bf130201a6.webp",
+        "/images/products/31aaac2aae00e7.webp"
+      ],
+      "description": "Battery Capacity: 50,000mAh / 27,000mAh (5V/3A)\n Battery Cell Configuration: 126280 × 5 cells in series\n PCBA Solution: SW6306 (Injoinic)\n Fast Charging Protocols: Supports PD 2.0 / PD 3.0\n Type-C Input:\n 5V/3A, 9V/3A, 12V/3A, 15V/3A, 20V/5A (Max 100W)\n Type-C Cable Input:\n 5V/3A, 9V/3A, 12V/3A, 15V/3A, 20V/3A (Max 60W)\n Type-C Output:\n 5V/3A, 9V/3A, 12V/3A, 15V/3A, 20V/5A (Max 100W)\n Type-C Cable Output:\n 5V/3A, 9V/3A, 12V/3A, 15V/3A, 20V/3A (Max 60W)\n USB-A1 Output:\n 5V/3A, 9V/2A, 10V/2.25A, 12V/1.5A (Max 22.5W)\n USB-A2 Output:\n 5V/3A (Max)\n Wireless Charging Output:\n 5W / 7.5W / 10W / 15W",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136581/969830"
+    },
+    {
+      "id": 969828,
+      "sku": "WW-969828",
+      "modelNumber": "WW-969828",
+      "name": "Airbuds 5 ENC",
+      "categorySlug": "audio",
+      "categoryLabel": "Аудио",
+      "categoryEnLabel": "Audio",
+      "subCategoryLabel": "Чихэвч",
+      "price": 77000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 1,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": true,
+      "createdAt": "2026-09-30T00:39:55.607Z",
+      "compatibleDevices": [
+        "other"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/87678351ca63b5.webp",
+      "images": [
+        "/images/products/87678351ca63b5.webp",
+        "/images/products/fbc86a66416b95.webp",
+        "/images/products/a0ec46c82de2fa.webp",
+        "/images/products/2c4c77518f43bf.webp",
+        "/images/products/51c84f5f20d71b.webp",
+        "/images/products/d5bae93572591a.webp"
+      ],
+      "description": "Battery Capacity: 250mAh case; 30mAh earphone\n JL chipset; V5.4 Bluetooth;\n Transmission Distance: About 10 meters\n Charge 1.5H, about 4.5H music, about 3.5H calling\n 50H Standby Time\n Type-C port charging\n Package: 10.3*10.3*3.4 cm\n Feature:\n Bluetooth 5.4, stable connection.\n 13mm driver unit, full low-end, transparent mid and high frequencies.\n In-ear design, fuller sound quality.",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136592/969828"
+    },
+    {
+      "id": 969777,
+      "sku": "WW-969777",
+      "modelNumber": "WW-969777",
+      "name": "Type-C to HDMI",
+      "categorySlug": "power-cables",
+      "categoryLabel": "Цэнэглэгч, кабель",
+      "categoryEnLabel": "Power and Cables",
+      "subCategoryLabel": "Type-C Hub",
+      "price": 55000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 4,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2026-09-29T13:40:56.024Z",
+      "compatibleDevices": [
+        "macbook"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/62d08d3b9d700c.webp",
+      "images": [
+        "/images/products/62d08d3b9d700c.webp",
+        "/images/products/ce58993c40c2db.webp",
+        "/images/products/a02b5c73ec529e.webp",
+        "/images/products/6c24b31243f662.webp",
+        "/images/products/d9ec729d4f1cf5.webp",
+        "/images/products/18bae14748e47a.webp"
+      ],
+      "description": "Material :ABS+PVC+ woven\n Port:TYPE-C+HDMI(4K60HZ)+PD(100W)\n Package size (mm) : 168*100*30mm\n Product weight (g) : 51g\n Cable length: 1.8m\n Selling Points:\n 1.4K/60HZ\n 2.PD100W play while charging, lasting battery life\n 3.Office meeting, easy to connect the large screen\n 4.Support Apple 15 series mobile phones\n 5.Certification: CE, FCC, ROHS",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136581/969777"
+    },
+    {
+      "id": 914890,
+      "sku": "WW-914890",
+      "modelNumber": "WW-914890",
+      "name": "Warriors Tote bag",
+      "categorySlug": "bag",
+      "categoryLabel": "Цүнх",
+      "categoryEnLabel": "Bag",
+      "subCategoryLabel": "Гар цүнх (Hand bag)",
+      "price": 150000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 1,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": true,
+      "createdAt": "2026-07-21T11:41:29.729Z",
+      "compatibleDevices": [
+        "other"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/1e963392056488.webp",
+      "images": [
+        "/images/products/1e963392056488.webp",
+        "/images/products/8ea56f1e03163a.webp"
+      ],
+      "description": "Size：16''\n Material: CORDURA 1000D Nylon, fabric from DuPont\n Equipped with Duraflex® buckles from Duraflex\n Features YKK® zippers from YKK for smooth and durable performance\n Built-in quick-access retractable charging cable",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136596/914890"
+    },
+    {
+      "id": 914885,
+      "sku": "WW-914885",
+      "modelNumber": "HB005",
+      "name": "5in1 Hub HB005",
+      "categorySlug": "power-cables",
+      "categoryLabel": "Цэнэглэгч, кабель",
+      "categoryEnLabel": "Power and Cables",
+      "subCategoryLabel": "Type-C Hub",
+      "price": 110000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 3,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2026-07-21T11:33:04.241Z",
+      "compatibleDevices": [
+        "macbook"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/1aa55eed014354.webp",
+      "images": [
+        "/images/products/1aa55eed014354.webp",
+        "/images/products/1d0cb495acf8c1.webp",
+        "/images/products/75e4e3f09e1a9c.webp",
+        "/images/products/22cb868383e084.webp"
+      ],
+      "description": "Dual USB-A 3.1, Dual Type-C 100W PD\n Internet LAN, covering office and entertainment needs.\n Aluminum alloy + braided cable,\n Multi-functional docking station that can connect to multiple devices\n One-key screen-off switch.\n High-efficiency and practical: Data transfer + fast charging PD100W + HD screen casting,\n enhancing mobile usage efficiency.",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136581/914885"
+    },
+    {
+      "id": 914882,
+      "sku": "WW-914882",
+      "modelNumber": "WW-914882",
+      "name": "Powerbank 60000mAh",
+      "categorySlug": "power-cables",
+      "categoryLabel": "Цэнэглэгч, кабель",
+      "categoryEnLabel": "Power and Cables",
+      "subCategoryLabel": "Powerbank",
+      "price": 350000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 1,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2026-07-21T11:24:20.338Z",
+      "compatibleDevices": [
+        "other"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/f26e3da4a355ee.webp",
+      "images": [
+        "/images/products/f26e3da4a355ee.webp"
+      ],
+      "description": "Material: ABS + PC\n Battery Cells:\n Jiatuo cells: 134651 × 2 pcs / 3.85V / 38.5Wh\n Lithium polymer cells: 126280 × 6 pcs (series connection)\n Total capacity: 60,000mAh / 3.85V / 231Wh\n Type-C1 / Type-C2 Input:\n 5V/3A, 9V/3A, 12V/3A, 15V/3A, 20V/5A (Max 100W)\n Type-C Cable Input:\n 5V/3A, 9V/3A, 12V/3A, 15V/3A, 20V/3A (Max 60W)",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136581/914882"
+    },
+    {
+      "id": 914878,
+      "sku": "WW-914878",
+      "modelNumber": "WW-914878",
+      "name": "C to C cable 240W",
+      "categorySlug": "power-cables",
+      "categoryLabel": "Цэнэглэгч, кабель",
+      "categoryEnLabel": "Power and Cables",
+      "subCategoryLabel": "Кабель",
+      "price": 39000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 10,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2026-07-21T11:13:02.062Z",
+      "compatibleDevices": [
+        "other"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/22203b825431ca.webp",
+      "images": [
+        "/images/products/22203b825431ca.webp",
+        "/images/products/d606dd8bd1f74e.webp"
+      ],
+      "description": "Power: 240W\n Material: Aluminum alloy+Nylon braided\n Length: 150cm\n Standard:Q/RMM018-2017",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136581/914878"
+    },
+    {
+      "id": 914874,
+      "sku": "WW-914874",
+      "modelNumber": "WW-914874",
+      "name": "Wireless charger 3in1",
+      "categorySlug": "power-cables",
+      "categoryLabel": "Цэнэглэгч, кабель",
+      "categoryEnLabel": "Power and Cables",
+      "subCategoryLabel": "Цэнэглэгч",
+      "price": 110000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 2,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2026-07-21T11:05:27.985Z",
+      "compatibleDevices": [
+        "other"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/e9a480db645629.webp",
+      "images": [
+        "/images/products/e9a480db645629.webp",
+        "/images/products/eeb870d4b53baa.webp",
+        "/images/products/30342afc9751e7.webp",
+        "/images/products/9f5729b8756f88.webp",
+        "/images/products/45ee1203818c74.webp",
+        "/images/products/e2dfe982cce06d.webp"
+      ],
+      "description": "Material:ABS+PC\n Power: 5W/7.5W/10W/15W\n Gross weight: 320g\n Selling Points:\n 1. With Night lights\n 2. 15W fast wireless charging\n 3. Multi-purpose, wide compatibility\n 4. Safe and faster, double poly magnetic induction\n 5.Place the device on machine can charge immediately",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136581/914874"
+    },
+    {
+      "id": 914868,
+      "sku": "WW-914868",
+      "modelNumber": "WW-914868",
+      "name": "Earphone 3.5mm",
+      "categorySlug": "audio",
+      "categoryLabel": "Аудио",
+      "categoryEnLabel": "Audio",
+      "subCategoryLabel": "Чихэвч",
+      "price": 15000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 2,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2026-07-21T10:58:44.008Z",
+      "compatibleDevices": [
+        "other"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/d4383aaf4a2a61.webp",
+      "images": [
+        "/images/products/d4383aaf4a2a61.webp",
+        "/images/products/088d40fccaf7c1.webp"
+      ],
+      "description": "AUX оролттой чихэвч",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136592/914868"
+    },
+    {
+      "id": 914836,
+      "sku": "WW-914836",
+      "modelNumber": "WW-914836",
+      "name": "Powerbank 27000mAh",
+      "categorySlug": "power-cables",
+      "categoryLabel": "Цэнэглэгч, кабель",
+      "categoryEnLabel": "Power and Cables",
+      "subCategoryLabel": "Powerbank",
+      "price": 250000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 1,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2026-07-21T10:15:47.103Z",
+      "compatibleDevices": [
+        "other"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/ebaf55e5b60c1f.webp",
+      "images": [
+        "/images/products/ebaf55e5b60c1f.webp",
+        "/images/products/fe5217dd511dc2.webp",
+        "/images/products/ced133073e6d3b.webp",
+        "/images/products/d35e651261378d.webp",
+        "/images/products/a8983850d2db2b.webp",
+        "/images/products/469c922b3202bd.webp"
+      ],
+      "description": "Battery Capacity: 27000mAh / 3.6V / 97.2Wh\n Rated Capacity: 16000mAh (at 5V⎓2A)\n Battery Type: Lithium-ion Battery\n Input (USB-C): 5V/9V/12V/15V⎓3A, 20V/28V⎓5A\n Outputs:\n USB-C Port: 5V/9V/12V⎓3A, 20V⎓5A\n USB-C Cable: 5V/9V/12V/15V⎓3A, 20V/28V⎓5A\n USB-A: 5V⎓3A, 9V⎓2A, 10V⎓2.25A, 12V⎓1.5A\n USB-C Cable + USB-C Port: 140W + 100W (240W Max)\n USB-C Cable + USB-A: 140W + 22.5W (162.5W Max)\n USB-C Port + USB-A: 5V⎓3A (15W Max)\n USB-C Cable + USB-C Port + USB-A: 140W + 15W (155W Max)\n Weight: 618g\n Package Size: 169 x 116 x 35 mm\n Features:\n 1. 240W high power, 27000mAh ultra-large capacity, comes with a built-in 140W fast charging cable.\n 2. One cable for two uses, grab and go. TFT multi-function display screen.\n 3. Battery level is clear at a glance, fast charges multiple devices.\n 4. Supports mobile phones/laptops/tablets.\n 5. Can be taken on airplanes/high-speed rail, carry freely, has 3C/CE/ROHS/FCC certifications.",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136581/914836"
+    },
+    {
+      "id": 914833,
+      "sku": "WW-914833",
+      "modelNumber": "WW-914833",
+      "name": "Wireless charger & Speaker",
+      "categorySlug": "power-cables",
+      "categoryLabel": "Цэнэглэгч, кабель",
+      "categoryEnLabel": "Power and Cables",
+      "subCategoryLabel": "Цэнэглэгч",
+      "price": 190000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 1,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2026-07-21T10:11:18.036Z",
+      "compatibleDevices": [
+        "other"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/26550eedd21f13.webp",
+      "images": [
+        "/images/products/26550eedd21f13.webp",
+        "/images/products/2048cf712972b7.webp",
+        "/images/products/dc79095ec4fcd8.webp",
+        "/images/products/6cf4478444f9ed.webp",
+        "/images/products/ab614d5af48a89.webp"
+      ],
+      "description": "Input (USB-C): 9V⎓3A, 12V⎓3A, 15V⎓3A\n Speaker Power: 10W at 4Ω\n Wireless Outputs:\n Phone: Up to 25W Max\n Watch: 2.5W Max\n Earbuds: 3W Max\n Weight: 600g\n Package Size: 13.5 x 13.5 x 17 cm\n Features:\n 1. Ingenious craftsmanship, sound of the conch, wireless charging, Bluetooth speaker, ambient light.\n 2. First to feature the Qi2.2 protocol, opening a new era of 25W wireless fast charging, for endless entertainment, Qi25W wireless fast charge.\n 3. Magnetic snap-on integration, one device for endless entertainment, charge and listen to music, watch movies and charge simultaneously, experience is further upgraded.\n 4. Compatible with all Apple, Huawei watch series.\n 5. Two-part frequency body design, tuned by a master, professional tuning, listen to HiFi-level sound quality.\n 6. Low-frequency diaphragm, deeper bass dive, with more elasticity and layering.\n 7. Gradient lighting, three light modes, breathing dynamic effect, let sound be more than just for listening.\n 8. Meets the needs of various usage scenarios.\n 9. Certifications: CE, quality inspection report, SRC.",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136581/914833"
+    },
+    {
+      "id": 914830,
+      "sku": "WW-914830",
+      "modelNumber": "UA009",
+      "name": "Universal adapter UA009",
+      "categorySlug": "power-cables",
+      "categoryLabel": "Цэнэглэгч, кабель",
+      "categoryEnLabel": "Power and Cables",
+      "subCategoryLabel": "Цэнэглэгч",
+      "price": 150000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 1,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2026-07-21T10:05:44.429Z",
+      "compatibleDevices": [
+        "macbook"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/2a65f5a42cb600.webp",
+      "images": [
+        "/images/products/2a65f5a42cb600.webp",
+        "/images/products/925b3daf7ed3ac.webp",
+        "/images/products/4a95ca568be4cc.webp"
+      ],
+      "description": "Material: PC+Aramid Fiber\n Input: 100-250V 10A Max 2500W Max\n Output: 200-250V 50/60Hz 1.8A\n Multiport Output: C1+C2/A1: 40W+18W ----- C1/1C2+A2: 60W+5W\n C2+A1: 15W C2+A1+A2:15W(C2+A1)+5W ---- C1+C2/A1+A2: 40W+18W+5W\n C1+C2+A1+A2: 40W+15W(C2+A1)+5W\n Single Port Mode Out: Type-C Cable: 5V⎓3A 15W/9V⎓3A 27W/12V⎓3A 36W/15V⎓3A 45W/20V⎓3.5A 70W\n USB-C2: 5V⎓3A 15W/9V⎓3A 27W/12V⎓3A 36W/ 15V⎓3A 45W/20V⎓3A 60W\n USB-A1: 5V⎓3A 15W/9V⎓3A 27W/10V⎓2.25A 22.5W/12V⎓3A 36W/20V⎓3A 60W\n USB-A2: 5V⎓1A 5W\n Net Weight: about 240.5g ---- Product Size: 60*54*82mm ---- Package size: 153*103*60mm\n Standard: GB 17625.1-2022;GB4943.1-2022; GB/T9254.1-2021\n Certification: CE,RoHS, CCC\n\n Feature:\n 1) Dual AC sockets + built-in cables: Global charging made easy, support laptop charging\n 2) Fast charging for multiple devices at once\n 3) Smart AI temperature control for safe, efficient charging\n 4) Interchangeable plugs for 224 countries & regions\n 5) Wide voltage range (100-250V) handles any power standard\n 6) Premium Kevlar build, professional-grade durability\n 7) Sleek, minimalist design — smooth touch, almost like bare metal",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136581/914830"
+    },
+    {
+      "id": 892496,
+      "sku": "WW-892496",
+      "modelNumber": "WW-892496",
+      "name": "Speaker H5",
+      "categorySlug": "audio",
+      "categoryLabel": "Аудио",
+      "categoryEnLabel": "Audio",
+      "subCategoryLabel": "Чанга яригч",
+      "price": 110000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 1,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2026-05-30T06:32:59.355Z",
+      "compatibleDevices": [
+        "other"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/13623ab6c8707c.webp",
+      "images": [
+        "/images/products/13623ab6c8707c.webp",
+        "/images/products/615e1dd0f21b8e.webp"
+      ],
+      "description": "Wireless Standard: 5.3\n Battery Capacity: 1200mAh*2 (2400mAh)\n Playtime: Approx. 6-8H Playtime @Medium volume; 3H charging time\n Transmission Range: ≥10 meters\n Waterproof Rating: IPX6\n Output: 15W; Signal-to-Noise Ratio (SNR): 75dB\n Frequency Response Range: 60Hz ~ 20kHz\n Product Weight: 1.015 kg/ Dimensions: 170*105*100 mm\n 1. Wear-resistant fabric, sturdy shell, long-lasting.\n 2. IPX6 waterproof, versatile use.\n 3. Lanyard for portability, suitable for indoor/outdoor.\n 4. Bluetooth 5.3, one-touch connection, stable transmission.\n 5. RGB lights, customizable modes.",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136592/892496"
+    },
+    {
+      "id": 881143,
+      "sku": "WW-881143",
+      "modelNumber": "UA006",
+      "name": "Universal adapter UA006",
+      "categorySlug": "power-cables",
+      "categoryLabel": "Цэнэглэгч, кабель",
+      "categoryEnLabel": "Power and Cables",
+      "subCategoryLabel": "Цэнэглэгч",
+      "price": 99000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 4,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2026-05-07T11:21:42.789Z",
+      "compatibleDevices": [
+        "macbook"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/1247ef0909ce3a.webp",
+      "images": [
+        "/images/products/1247ef0909ce3a.webp",
+        "/images/products/5db409abf0a649.webp",
+        "/images/products/16104ab9110ebd.webp",
+        "/images/products/0bd46a8482e270.webp",
+        "/images/products/0c3d9b26e5b541.webp",
+        "/images/products/0a05e64c551a1a.webp"
+      ],
+      "description": "Interface: Type-C *3 + USB-A*2\n Power: 2500W Max\n USB-C1 Out: 3.3-16V---2.8A(PPS)\n USB-C1 Out: 5V/9V/12V/15V-3A,20V-2.25A (45W Max)\n USB-C2/C3 Out: 5V-3A,USB-A1/A2 Out: 5V-2.4A\n USB-C1+(C2+C3+A1+A2) Out: 30W+15W\n USB-C2+C3+A1+A2 Out: 5V--3A Max\n Feature:\n 1. Dual fuses, 8 protection features, safe travel with backup protection.\n 2. Wide voltage design (110V-240V) for global compatibility.\n 3. Rotating plug, easy and portable for travel across China.\n 5. 45W Type-C fast charge, 2.5x faster, supports laptop charging, plus 18W QC fast charge.\n 6. GAN PD fast charging socket + charger in one\n 7. Auto-locking mechanism, secure with one push, only one plug pops out for easy switching.",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136581/881143"
+    },
+    {
+      "id": 740792,
+      "sku": "WW-740792",
+      "modelNumber": "CH325",
+      "name": "Car charger CH325",
+      "categorySlug": "in-car",
+      "categoryLabel": "Автомашины хэрэгсэл",
+      "categoryEnLabel": "In Car",
+      "subCategoryLabel": "Автомашины хэрэгсэл",
+      "price": 110000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 5,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2025-11-08T08:50:02.393Z",
+      "compatibleDevices": [
+        "other"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/0505ee6b51d574.webp",
+      "images": [
+        "/images/products/0505ee6b51d574.webp",
+        "/images/products/bab56f19f1da23.webp",
+        "/images/products/f7357d5d3a3076.webp",
+        "/images/products/a542f9e5e87213.webp",
+        "/images/products/91a765d401b92a.webp"
+      ],
+      "description": "Material: PC+ABS+Aramid Fiber\n Input: 5V⎓2A,9V⎓2.2A,12V⎓2A\n Output: 5W/7.5W/10W/15W MAX(MPP)\n Product Size: 66*128*66mm ---- Package size: 123*127*160mm\n Standard: GB 17625.1-2022;GB4943.1-2022; GB/T9254.1-2021\n Net Weight: about 137.5g\n Feature:\n 1) Strong magnetic hold — stable even on bumpy roads\n 2) 15W fast wireless charging with low heat\n 3) 360° rotation — landscape & portrait modes\n 4) Auto-align and snap-on — charge instantly\n 5) Premium Kevlar build, sleek and durable\n 6) Bare-metal feel for an elevated in-car experience",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/168594/740792"
+    },
+    {
+      "id": 735160,
+      "sku": "WW-735160",
+      "modelNumber": "T32",
+      "name": "Earbuds T32 ENC Plus",
+      "categorySlug": "audio",
+      "categoryLabel": "Аудио",
+      "categoryEnLabel": "Audio",
+      "subCategoryLabel": "Чихэвч",
+      "price": 90000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 5,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2025-10-30T00:24:00.443Z",
+      "compatibleDevices": [
+        "other"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/a4fc45e77e9669.webp",
+      "images": [
+        "/images/products/a4fc45e77e9669.webp",
+        "/images/products/29a67114caabaa.webp",
+        "/images/products/f451cfb2a0301a.webp"
+      ],
+      "description": "Цэвэр дуугаралттай 4мик, орчины чимээ дарагч\n 10мин цэнэглээд 2.5цаг хөгжим сонсоно\n Усны хамгаалалт: IPX4\n Bluetooth version: V5.4\n Хөгжим сонсох хугацаа: 8 цаг\n Ярих хугацаа: 7.5 цаг\n Цэнэглэх хугацаа: 1.5цаг оролцойгоор\n Цэнэглэгч: type-c\n 32db ANC active noise reduction, 2-MIC active noise reduction",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136592/735160"
+    },
+    {
+      "id": 729160,
+      "sku": "WW-729160",
+      "modelNumber": "WW-729160",
+      "name": "Alpha Vertical 11\"",
+      "categorySlug": "bag",
+      "categoryLabel": "Цүнх",
+      "categoryEnLabel": "Bag",
+      "subCategoryLabel": "Гар цүнх (Hand bag)",
+      "price": 66000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 1,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2025-10-21T10:56:55.875Z",
+      "compatibleDevices": [
+        "ipad"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/94ec517a57ab75.webp",
+      "images": [
+        "/images/products/94ec517a57ab75.webp",
+        "/images/products/3f00c18e9ae645.webp",
+        "/images/products/7a3c59ec4636c3.webp"
+      ],
+      "description": "Ус доргионы бүрэн хамгаалалттай\n 11\" хэмжээтэй iPad&Tablet хийхэд тохиромжтой\n Ирмэг буландаа зуурагчтай\n Дагалдах хэрэгслээ хийх олон халаастай\n Урт болон богино оосортой",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/265027/729160"
+    },
+    {
+      "id": 659199,
+      "sku": "WW-659199",
+      "modelNumber": "WM005",
+      "name": "Wireless microphone WM005",
+      "categorySlug": "audio",
+      "categoryLabel": "Аудио",
+      "categoryEnLabel": "Audio",
+      "subCategoryLabel": "Микрофон",
+      "price": 120000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 1,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2025-05-19T02:45:14.509Z",
+      "compatibleDevices": [
+        "other"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/3502ca14fa1dbb.webp",
+      "images": [
+        "/images/products/3502ca14fa1dbb.webp",
+        "/images/products/90b9677f85046a.webp",
+        "/images/products/3a2fcbf6719407.webp",
+        "/images/products/fdc47147b9af4a.webp",
+        "/images/products/5ea49d414ec304.webp",
+        "/images/products/42073fdf1d530a.webp"
+      ],
+      "description": "1. Chip solution: JL 6976D\n 2. Cabin battery capacity: 600 mAH, label battery 80 mAH (with lithium battery)\n 3. Charging time: approximately 1 hour\n 4. Working endurance: 6 hours\n 5. Transmission protocol: Bluetooth 5.3\n 6. Transmission distance: approximately 20m - 25m\n 7. Microphone sensitivity: -38dB\n 8. Functions: recording, noise reduction, reverb\n 9. RX receiver: Apple, Type-C interface",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136592/659199"
+    },
+    {
+      "id": 626168,
+      "sku": "WW-626168",
+      "modelNumber": "WM103",
+      "name": "Bluetooth mouse WM103",
+      "categorySlug": "mouse-keyboards",
+      "categoryLabel": "Mouse, Keyboard",
+      "categoryEnLabel": "Mouse and Keyboards",
+      "subCategoryLabel": "Mouse, Keyboard",
+      "price": 77000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 4,
+      "inStock": true,
+      "isBestseller": true,
+      "isFeatured": false,
+      "createdAt": "2025-03-17T13:49:07.205Z",
+      "compatibleDevices": [
+        "other"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/47b51cd4bb9119.webp",
+      "images": [
+        "/images/products/47b51cd4bb9119.webp",
+        "/images/products/580d13f0ef25d0.webp",
+        "/images/products/caa74b5b840564.webp",
+        "/images/products/d224e90b3ced07.webp",
+        "/images/products/a32debc966a717.webp"
+      ],
+      "description": "Bluetooth холбогдоно\n Бүтээгдэхүүний хэмжээ: 113.8 × 57.2 × 21.9 ± 0.2mm\n Жин: 76гр\n Материал: PC, ABS, alluminum alloy\n Ажиллах үйлдлийн систем: Windows/IOS/Android\n Ажиллах хол ойрын хэмжээ: &gt;10m",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136591/626168"
+    },
+    {
+      "id": 598427,
+      "sku": "WW-598427",
+      "modelNumber": "WW-598427",
+      "name": "Warriors Backpack X Pro",
+      "categorySlug": "bag",
+      "categoryLabel": "Цүнх",
+      "categoryEnLabel": "Bag",
+      "subCategoryLabel": "Үүргэвч (Backpack)",
+      "price": 220000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 5,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2025-02-08T06:54:28.645Z",
+      "compatibleDevices": [
+        "macbook"
+      ],
+      "compatibleModels": [
+        "Laptop 15.6\""
+      ],
+      "variants": [],
+      "thumbnail": "/images/products/3f51646e72b6c6.webp",
+      "images": [
+        "/images/products/3f51646e72b6c6.webp",
+        "/images/products/926f945665d09f.webp",
+        "/images/products/04ac4f6b0ba460.webp",
+        "/images/products/3aeed1a6ee18c0.webp",
+        "/images/products/d0b77a7ca4cc1b.webp",
+        "/images/products/717170900811c8.webp"
+      ],
+      "description": "Бүтээгдэхүүний жин: 1680гр\n Хэмжээ: 15.6'' (MacBook) 44х30х16cm\n Материал: Полистр\n YKK цахилгаантай, доргионы бүрэн хамгаалалттай, 15.6\" лаптоп багтах хэмжээтэй, дагалдах хэрэгслийн олон халаатсай тул аялал, зугаалгаар авч явахад тохиромжтой",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136596/598427"
+    },
+    {
+      "id": 598426,
+      "sku": "WW-598426",
+      "modelNumber": "WW-598426",
+      "name": "Airbuds 4 ANC",
+      "categorySlug": "audio",
+      "categoryLabel": "Аудио",
+      "categoryEnLabel": "Audio",
+      "subCategoryLabel": "Чихэвч",
+      "price": 70000,
+      "compareAtPrice": 150000,
+      "discountPercent": 53,
+      "hasInventory": true,
+      "stock": 1,
+      "inStock": true,
+      "isBestseller": true,
+      "isFeatured": false,
+      "createdAt": "2025-02-08T06:53:15.224Z",
+      "compatibleDevices": [
+        "other"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/3f80870ffb994f.webp",
+      "images": [
+        "/images/products/3f80870ffb994f.webp",
+        "/images/products/4612074638e8b3.webp",
+        "/images/products/ba46161b0962c9.webp",
+        "/images/products/c324b07c0430e0.webp",
+        "/images/products/80904db02596ae.webp"
+      ],
+      "description": "Model: Airbuds 4\n Bluetooth: JL 6983D4\n Bluetooth version: V5.4\n Bluetooth effective distance: 10 M\n Чихэвчний баттерей: 30mAh\n Цэнэглэгч гэрнийн баттерей: 250mAh\n Цэнэглэх хугацаа: 1цаг\n Хөгжим сонсох хугацаа (ойролцоогоор) 4.5цаг (80% volume)\n Ярих хугацаа (ойролцоогоор) 3.5цаг (80% volume)\n Асаалттай байх хугацаа: 50цаг",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136592/598426"
+    },
+    {
+      "id": 598421,
+      "sku": "WW-598421",
+      "modelNumber": "FMK05",
+      "name": "Bluetooth Keyboard FMK05",
+      "categorySlug": "mouse-keyboards",
+      "categoryLabel": "Mouse, Keyboard",
+      "categoryEnLabel": "Mouse and Keyboards",
+      "subCategoryLabel": "Mouse, Keyboard",
+      "price": 135000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 4,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2025-02-08T06:48:45.742Z",
+      "compatibleDevices": [
+        "other"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/7e530463deeb8f.webp",
+      "images": [
+        "/images/products/7e530463deeb8f.webp",
+        "/images/products/4f78117aedffe2.webp",
+        "/images/products/a71ac72446e5f8.webp",
+        "/images/products/007e79c4f02516.webp",
+        "/images/products/4ee2e7d7d38617.webp",
+        "/images/products/633e55c2880a16.webp"
+      ],
+      "description": "Материал: ABS + PU + Fiberboard\n Ажиллах хугацаа: 40цаг\n Асаалттай байх хугацаа: 2500цаг\n Цэнэглэх хугацаа: 1.5цаг\n Цэнэглэх төрөл: Type-c\n Тогтоогч болон цүнхтэй\n Bluetooth chip: Hantianxia\n Bluetooth version: V5.2\n Bluetooth distance: ≥10M\n Battery capacity: 200mAh\n Lithium battery model: 302040",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136591/598421"
+    },
+    {
+      "id": 598405,
+      "sku": "WW-598405",
+      "modelNumber": "HB004",
+      "name": "USB C to HDMI HB004",
+      "categorySlug": "power-cables",
+      "categoryLabel": "Цэнэглэгч, кабель",
+      "categoryEnLabel": "Power and Cables",
+      "subCategoryLabel": "Type-C Hub",
+      "price": 39000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 2,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2025-02-08T06:27:02.020Z",
+      "compatibleDevices": [
+        "macbook"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/eaa4b937d675d0.webp",
+      "images": [
+        "/images/products/eaa4b937d675d0.webp",
+        "/images/products/a74b03bf2c9444.webp",
+        "/images/products/3aaf676271ef17.webp",
+        "/images/products/271df7625c41e9.webp",
+        "/images/products/a05ad1e05042da.webp",
+        "/images/products/b070d8c7f2e9f3.webp"
+      ],
+      "description": "Specifications: Type-C/F TO HDMI2.0/M 4K/60HZ\n Material: Aluminum Alloy\n Product Weight (kg): 69g\n Small and strong, durable",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136582/598405"
+    },
+    {
+      "id": 598402,
+      "sku": "WW-598402",
+      "modelNumber": "WW-598402",
+      "name": "Charger in car",
+      "categorySlug": "power-cables",
+      "categoryLabel": "Цэнэглэгч, кабель",
+      "categoryEnLabel": "Power and Cables",
+      "subCategoryLabel": "Цэнэглэгч",
+      "price": 40000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 3,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2025-02-08T06:18:22.583Z",
+      "compatibleDevices": [
+        "other"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/7c1165e12cc5af.webp",
+      "images": [
+        "/images/products/7c1165e12cc5af.webp",
+        "/images/products/c75b210a3326be.webp",
+        "/images/products/63b3beef40c6b4.webp"
+      ],
+      "description": "Material: Aluminum Alloy\n Input: DC 12-24V-5A Max\n Output Type-C:5V-3A,9V-3A,12V-2.5A,15V-2.33A,20V-1.75A (35W)\n PPS: 3.3-11V/3A\n Output USB: 5V-3A,9V-3A,10V-2.25A,12V-2.5A (30W)\n Output Type-C+USB: 5V-3A(15W)\n Total Output:35W Max\n Feature:\n 1) 35W true fast charge — 80% in 30 minutes\n 2) Stable low-temperature aluminum alloy body\n 3) Next-gen dual-port design with hidden pull ring\n 4) Ultra-compact, blends seamlessly in car interior",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/168594/598402"
+    },
+    {
+      "id": 598401,
+      "sku": "WW-598401",
+      "modelNumber": "G-015",
+      "name": "33W charger G-015",
+      "categorySlug": "power-cables",
+      "categoryLabel": "Цэнэглэгч, кабель",
+      "categoryEnLabel": "Power and Cables",
+      "subCategoryLabel": "Цэнэглэгч",
+      "price": 66000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 1,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2025-02-08T06:15:44.731Z",
+      "compatibleDevices": [
+        "iphone"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/075ffdf8a94573.webp",
+      "images": [
+        "/images/products/075ffdf8a94573.webp",
+        "/images/products/cba20f0717d177.webp"
+      ],
+      "description": "Input: AC 100-240V 0.8A\n Material: PC V.0 Flame Retardant\n Type-C Output: 5V/3A, 9V/3A, 12V/2.5A, 15V/2A, 20V/1.5A (30W)\n PPS: 3.3-11V/3A, 3.3-16V/2A (33W)\n Feature:\n 1) Faster & Safer – Optimized 33W fast charging for iPhone.\n 2) High-Efficiency GaN Technology – Double-speed charging with intelligent temperature control.\n 3) Boosted iPhone Fast Charging – Pro Max-level power output.\n 4)Upgraded chip ensures safe: 36,000 times Temperature Checks per Hour\n 5) Compact & Stylish – Smaller size, faster charging, longer lifespan, with premium aesthetics.",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136581/598401"
+    },
+    {
+      "id": 591493,
+      "sku": "WW-591493",
+      "modelNumber": "S801",
+      "name": "Stand S801",
+      "categorySlug": "content-creativity",
+      "categoryLabel": "Бүтээлч хэрэгсэл",
+      "categoryEnLabel": "Content and Creativity",
+      "subCategoryLabel": "Тавиур & тогтоогч",
+      "price": 99000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 5,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2025-01-25T05:11:59.608Z",
+      "compatibleDevices": [
+        "other"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/4b2c008ab4e25b.webp",
+      "images": [
+        "/images/products/4b2c008ab4e25b.webp",
+        "/images/products/f2739061835289.webp",
+        "/images/products/3d79d17ddce21d.webp",
+        "/images/products/ced95e4da959a6.webp",
+        "/images/products/41074f83b64445.webp"
+      ],
+      "description": "Материал: Хөнгөн цагаан, төмөр\n Нийт жин: 1085гр\n Өндөр намаа тохируулна\n Сэнсний агааржуулалтын хэсэгтэй\n Резинэн зуурагчтай\n 360º сууриараа эргэнэ",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136576/591493"
+    },
+    {
+      "id": 558450,
+      "sku": "WW-558450",
+      "modelNumber": "WW-558450",
+      "name": "Dual mouse 101Pro 2.4G&Bluetooth",
+      "categorySlug": "mouse-keyboards",
+      "categoryLabel": "Mouse, Keyboard",
+      "categoryEnLabel": "Mouse and Keyboards",
+      "subCategoryLabel": "Mouse, Keyboard",
+      "price": 55000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 5,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2024-11-20T17:15:23.640Z",
+      "compatibleDevices": [
+        "other"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/6072479112dc2d.webp",
+      "images": [
+        "/images/products/6072479112dc2d.webp",
+        "/images/products/b62bd959d6f894.webp",
+        "/images/products/3cfabdfe1f3767.webp",
+        "/images/products/111b6825797c63.webp"
+      ],
+      "description": "Материал: ABS\n Жин：60гр\n LED Гэрэлтэй\n Холбох төрөл：2.4G болон Bluetooth\n Товчлуурын чимээ багатай\n Дэмжих төхөөрөмж IOS болон Android",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136591/558450"
+    },
+    {
+      "id": 558447,
+      "sku": "WW-558447",
+      "modelNumber": "HB002",
+      "name": "3in1 Hub HB002",
+      "categorySlug": "power-cables",
+      "categoryLabel": "Цэнэглэгч, кабель",
+      "categoryEnLabel": "Power and Cables",
+      "subCategoryLabel": "Type-C Hub",
+      "price": 77000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 1,
+      "inStock": true,
+      "isBestseller": true,
+      "isFeatured": false,
+      "createdAt": "2024-11-20T17:09:08.208Z",
+      "compatibleDevices": [
+        "macbook"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/71585ba4b0a744.webp",
+      "images": [
+        "/images/products/71585ba4b0a744.webp",
+        "/images/products/9f46efcff15f3e.webp",
+        "/images/products/4fcdb4afeec2e1.webp",
+        "/images/products/21a5daa78c318a.webp"
+      ],
+      "description": "3 оролттой хувиргагч\n Материал: Aluminum alloy + braided wire\n Хувиргалт: HDMI (4K/60Hz нэг дэлгэц)*1, TYPE C*1, USB3.0*1\n Ажиллагааг дэмжих системүүд: Windows XP and above/Linux 10.04/Mac OS X V10.2 and above\n Утасны урт 150мм\n Дэлгэц унтраах товчлуур",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136581/558447"
+    },
+    {
+      "id": 530807,
+      "sku": "WW-530807",
+      "modelNumber": "T22",
+      "name": "Earbuds T22",
+      "categorySlug": "audio",
+      "categoryLabel": "Аудио",
+      "categoryEnLabel": "Audio",
+      "subCategoryLabel": "Чихэвч",
+      "price": 80000,
+      "compareAtPrice": 99000,
+      "discountPercent": 19,
+      "hasInventory": true,
+      "stock": 1,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2024-09-14T13:11:41.304Z",
+      "compatibleDevices": [
+        "other"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/03e59c5723a7a7.webp",
+      "images": [
+        "/images/products/03e59c5723a7a7.webp",
+        "/images/products/cd83f5927bc269.webp",
+        "/images/products/c62c51f059b896.webp",
+        "/images/products/8360b7b642f204.webp"
+      ],
+      "description": "Battery: цэнэглэгч гэр 300mAh\n чихэвч 30mAh\n Цэнэглэх хугацаа: 1цаг\n Ажиллах хугацаа: Утасны дуудлага 3цаг\n Хөгжим сонсох 4цаг\n Асаалттай байх 50цаг\n Гэр нь touch дэлгэцтэй\n HIFI music\n Орчны чимээ тусгаарлагчтай ANC\n Bluetooth: V5.4\n Bluetooth solutions：JL7003D8\n Bluetooth range: 10M",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136592/530807"
+    },
+    {
+      "id": 530731,
+      "sku": "WW-530731",
+      "modelNumber": "WW-530731",
+      "name": "Уртасгагч залгуур 100W",
+      "categorySlug": "power-cables",
+      "categoryLabel": "Цэнэглэгч, кабель",
+      "categoryEnLabel": "Power and Cables",
+      "subCategoryLabel": "Цэнэглэгч",
+      "price": 150400,
+      "compareAtPrice": 188000,
+      "discountPercent": 20,
+      "hasInventory": true,
+      "stock": 2,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2024-09-14T08:53:07.506Z",
+      "compatibleDevices": [
+        "other"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/0e29339438cff5.webp",
+      "images": [
+        "/images/products/0e29339438cff5.webp",
+        "/images/products/a0b1b2942096b1.webp",
+        "/images/products/ea47dd3a76801d.webp",
+        "/images/products/988352e2ce1d91.webp"
+      ],
+      "description": "Input USB-C1/C2:5V/3A 9V/3A 12V/3A 15V/3A 20V/5A 100W (Max)\n USB-A1:4.5V/5A 5V/4.5A 9V/3A 12V/2.5A 20V/1.5A 30W (MAX)\n USB-A2:5V/1A 5W\n USB-C1+USB-C2:65W+30W USB-C1+USB-A1:65W+30W\n USB-C1+USB-A2:90W+5W\n USB-C2+USB-A2:90W+5W\n USB-A1+USB-A2:30W+5W\n USB-C2+USB-A1:25W\n USB-C1+(USB-C2+USB-A1):65W+25W USB-C1+USB-C2+USB-A2:65W+30W+5W USB-C1+USB-A1+USB-A2:65W+30W+5W (USB-C2+USB-A1)+USB-A2:25W+25W USB-C1+(USB-C2+USB-A1)+USB A2:65W+25W+5W\n Net weight: 560g",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136581/530731"
+    },
+    {
+      "id": 519985,
+      "sku": "WW-519985",
+      "modelNumber": "A01",
+      "name": "Pencil A01",
+      "categorySlug": "content-creativity",
+      "categoryLabel": "Бүтээлч хэрэгсэл",
+      "categoryEnLabel": "Content and Creativity",
+      "subCategoryLabel": "Stylus үзэг",
+      "price": 180000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 4,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2024-08-17T04:43:47.691Z",
+      "compatibleDevices": [
+        "ipad"
+      ],
+      "compatibleModels": [
+        "iPad Air 11\""
+      ],
+      "variants": [],
+      "thumbnail": "/images/products/b6ce84f6bd1d4b.webp",
+      "images": [
+        "/images/products/b6ce84f6bd1d4b.webp",
+        "/images/products/82cea906cc521d.webp",
+        "/images/products/13b9d5bfe608ef.webp",
+        "/images/products/e920ffd94d4ef8.webp"
+      ],
+      "description": "Type-c Цэнэглэгчтэй\n Palm Rejection& Tilt Function\n Баттерей: 165mAh\n Цэнэглэх хугацаа: 30 минут\n Пад-саа цэнэгээ авна\n Таарах загвар: iPad Air 11\" /2024-2026/, Air 13\" /2024-2026/, Pro 11\" /2024-2026/, Pro 13\" /2024-2026/, Gen11 /A16/",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136576/519985"
+    },
+    {
+      "id": 499958,
+      "sku": "WW-499958",
+      "modelNumber": "WW-499958",
+      "name": "Warriors Techpouch Xpro",
+      "categorySlug": "bag",
+      "categoryLabel": "Цүнх",
+      "categoryEnLabel": "Bag",
+      "subCategoryLabel": "Хэрэгслийн уут (Pouch)",
+      "price": 79000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 2,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2024-06-21T07:54:06.774Z",
+      "compatibleDevices": [
+        "other"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/9916a25df49b06.webp",
+      "images": [
+        "/images/products/9916a25df49b06.webp",
+        "/images/products/d734017acb5a6d.webp",
+        "/images/products/5d540dc5c8f672.webp",
+        "/images/products/535c59234e3946.webp",
+        "/images/products/3345c81506b9e7.webp",
+        "/images/products/b2b6182ecb8f0c.webp"
+      ],
+      "description": "Дагалдах хэрэгсэл хийх жижиг цүнх\n Материал: Ultra durable CORDURA 1000D Nylon\n Японы YKK брэндийн усны хамгаалалттай, эдэлгээ сайтай, зөөлөн цахилгаантай\n Доргионы хамгаалалттай",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136596/499958"
+    },
+    {
+      "id": 499957,
+      "sku": "WW-499957",
+      "modelNumber": "WW-499957",
+      "name": "Warriors Techpouch X",
+      "categorySlug": "bag",
+      "categoryLabel": "Цүнх",
+      "categoryEnLabel": "Bag",
+      "subCategoryLabel": "Хэрэгслийн уут (Pouch)",
+      "price": 69000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 3,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2024-06-21T07:49:08.534Z",
+      "compatibleDevices": [
+        "other"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/7ea71b040520f4.webp",
+      "images": [
+        "/images/products/7ea71b040520f4.webp",
+        "/images/products/d7a9d137e89e96.webp",
+        "/images/products/339ed649ede376.webp",
+        "/images/products/33de801b365a6e.webp",
+        "/images/products/30066c75ae1f59.webp"
+      ],
+      "description": "Дагалдах хэрэгсэл хийх жижиг цүнх\n Материал: Ultra durable CORDURA 1000D Nylon\n Японы YKK брэндийн усны хамгаалалттай, эдэлгээ сайтай, зөөлөн цахилгаантай\n Нийт хэмжээ:: 23x13x6.5cm\n Нийт жин: 259гр",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136596/499957"
+    },
+    {
+      "id": 486269,
+      "sku": "WW-486269",
+      "modelNumber": "WW-486269",
+      "name": "C to L cable 1.2m",
+      "categorySlug": "power-cables",
+      "categoryLabel": "Цэнэглэгч, кабель",
+      "categoryEnLabel": "Power and Cables",
+      "subCategoryLabel": "Кабель",
+      "price": 28000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 10,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2024-05-13T04:33:09.626Z",
+      "compatibleDevices": [
+        "other"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/6c114690c1789b.webp",
+      "images": [
+        "/images/products/6c114690c1789b.webp",
+        "/images/products/4234f45fc93bba.webp"
+      ],
+      "description": "Material: Aluminum alloy+ Nylon braided cable\n Length: 100cm\n USB C to Lightning Fast charging Cable\n Spec. 65*0.1*2C+15*0.08*3C\n 48 nylon cable, ultra durable\n Net weight 34.5g",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136584/486269"
+    },
+    {
+      "id": 486267,
+      "sku": "WW-486267",
+      "modelNumber": "WW-486267",
+      "name": "C to C cable 1m",
+      "categorySlug": "power-cables",
+      "categoryLabel": "Цэнэглэгч, кабель",
+      "categoryEnLabel": "Power and Cables",
+      "subCategoryLabel": "Кабель",
+      "price": 28000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 10,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2024-05-13T04:31:31.605Z",
+      "compatibleDevices": [
+        "other"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/ce5fda25813b14.webp",
+      "images": [
+        "/images/products/ce5fda25813b14.webp",
+        "/images/products/b54fbd852babd5.webp"
+      ],
+      "description": "Material: Aluminum alloy+ Nylon braided cable\n Length: 100cm\n 60W USB C to USB C Cable\n Spec. 65*0.1*2C+15*0.08*3C\n 48 nylon cable, ultra durable\n Net weight 34.5g",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136584/486267"
+    },
+    {
+      "id": 460497,
+      "sku": "WW-460497",
+      "modelNumber": "WW-460497",
+      "name": "Warriors Message bag X",
+      "categorySlug": "bag",
+      "categoryLabel": "Цүнх",
+      "categoryEnLabel": "Bag",
+      "subCategoryLabel": "Хэрэгслийн уут (Pouch)",
+      "price": 99000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 1,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2024-04-16T05:17:05.877Z",
+      "compatibleDevices": [
+        "ipad"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/b400935e89d694.webp",
+      "images": [
+        "/images/products/b400935e89d694.webp",
+        "/images/products/80ae44aceb4f3c.webp",
+        "/images/products/504978f58a7036.webp",
+        "/images/products/1ebd2bec3c3e57.webp",
+        "/images/products/f8c267a284f978.webp",
+        "/images/products/54e1b39c862221.webp"
+      ],
+      "description": "Материал: Маш нимгэн, бат бөх 1000D Nylon\n Зөөлөн, чимээ багатай, ус нэвтрүүлдэггүй YKK цахилгаантай\n Онгойход хялбар соронзон түгжээтэй\n Багтаамж том, олон тасалгаатай\n Нийт хэмжээ: 31.5x21x8cm /10\" хэмжээтэй iPad багтана/\n Нийт хэмжээ: 667гр",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136597/460497"
+    },
+    {
+      "id": 433162,
+      "sku": "WW-433162",
+      "modelNumber": "WW-433162",
+      "name": "Universal Pencil D",
+      "categorySlug": "content-creativity",
+      "categoryLabel": "Бүтээлч хэрэгсэл",
+      "categoryEnLabel": "Content and Creativity",
+      "subCategoryLabel": "Stylus үзэг",
+      "price": 88000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 1,
+      "inStock": true,
+      "isBestseller": true,
+      "isFeatured": false,
+      "createdAt": "2024-02-22T05:42:33.807Z",
+      "compatibleDevices": [
+        "ipad"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/e32f8cb8349f00.webp",
+      "images": [
+        "/images/products/e32f8cb8349f00.webp",
+        "/images/products/b5aede7f5d051a.webp",
+        "/images/products/7a1b27ea778f52.webp",
+        "/images/products/833decaa7e6e3a.webp"
+      ],
+      "description": "Баттерей: 150mAh\n Хэмжээ: 165 х 9мм\n Цэнэглэх хугацаа: 15минут\n Ажиллах хугацаа: 8 цаг\n iPad, Samsung tablet, phone бүх төхөөрөмжид ажиллана\n Palm rejection for iPad",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136579/433162"
+    },
+    {
+      "id": 390795,
+      "sku": "WW-390795",
+      "modelNumber": "WW-390795",
+      "name": "Pencil W pro",
+      "categorySlug": "content-creativity",
+      "categoryLabel": "Бүтээлч хэрэгсэл",
+      "categoryEnLabel": "Content and Creativity",
+      "subCategoryLabel": "Stylus үзэг",
+      "price": 150000,
+      "compareAtPrice": 200000,
+      "discountPercent": 25,
+      "hasInventory": true,
+      "stock": 3,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2023-10-27T11:13:58.541Z",
+      "compatibleDevices": [
+        "ipad"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/1e77c3a1b6d34e.webp",
+      "images": [
+        "/images/products/1e77c3a1b6d34e.webp",
+        "/images/products/dc7b6575a4837d.webp",
+        "/images/products/d833024cee2fa8.webp"
+      ],
+      "description": "Цэнэг зарцуулалт бага\n 10 цаг ажиллана\n Падандаа соронзоор цэнэглэнэ\n Бусад үзэгний хошуу таарна\n Баттерей: 100mАh\n Хэмжээ: 166мм\n Диаметр: 9мм\n Материал: PC\n Bluetooth-р холбогдоод цэнэгийн хувь харагдана\n Таарах загвах: Air4,5 10.9\"/ 11\" Pro / 12.9\" Pro",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136579/390795"
+    },
+    {
+      "id": 372901,
+      "sku": "WW-372901",
+      "modelNumber": "G-014",
+      "name": "20W adapter G-014",
+      "categorySlug": "power-cables",
+      "categoryLabel": "Цэнэглэгч, кабель",
+      "categoryEnLabel": "Power and Cables",
+      "subCategoryLabel": "Цэнэглэгч",
+      "price": 29000,
+      "compareAtPrice": 33000,
+      "discountPercent": 12,
+      "hasInventory": true,
+      "stock": 1,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2023-09-07T07:00:51.014Z",
+      "compatibleDevices": [
+        "iphone"
+      ],
+      "compatibleModels": [],
+      "variants": [
+        {
+          "id": "372901-v0",
+          "name": "Model",
+          "price": 29000,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "thumbnail": "/images/products/3c3301837274ad.webp",
+      "images": [
+        "/images/products/3c3301837274ad.webp",
+        "/images/products/dba12a67ab6202.webp",
+        "/images/products/642edee8b96266.webp",
+        "/images/products/21e16c0ef25cd5.webp"
+      ],
+      "description": "Input: AC 100-240V 0.8A\n Material: PC V.0 Flame Retardant\n Type-C Output: 5V/3A, 9V/2.22A, 12V/1.67A\n PPS: 3.3-5.9V/3A, 3.3-11V/1.8A\n Feature:\n 1) Faster & Safer – Optimized 20W fast charging for iPhone.\n 2) High-Efficiency GaN Technology – Double-speed charging with intelligent temperature control.\n 3) Boosted iPhone Fast Charging – Pro Max-level power output.\n 4) Upgraded chip ensures safe: 36,000 times Temperature Checks per Hour\n 5) Compact & Stylish – Smaller size, faster charging, longer lifespan, with premium aesthetics.",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136585/372901"
+    },
+    {
+      "id": 370855,
+      "sku": "WW-370855",
+      "modelNumber": "WW-370855",
+      "name": "Pencil W",
+      "categorySlug": "content-creativity",
+      "categoryLabel": "Бүтээлч хэрэгсэл",
+      "categoryEnLabel": "Content and Creativity",
+      "subCategoryLabel": "Stylus үзэг",
+      "price": 150000,
+      "compareAtPrice": 180000,
+      "discountPercent": 17,
+      "hasInventory": true,
+      "stock": 5,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2023-08-30T15:00:09.404Z",
+      "compatibleDevices": [
+        "ipad"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/2d985740e2fed4.webp",
+      "images": [
+        "/images/products/2d985740e2fed4.webp",
+        "/images/products/942caf3f35835f.webp",
+        "/images/products/369c4df9e9285e.webp"
+      ],
+      "description": "Bluetooth-р холбогдоно\n Баттерей төхөөрөмжинд харагдана\n Wireless цэнэглэнэ\n Хошууг нь солих боломжтой\n Таарах заргвар: 2018-2022 он хүртэл\n Диаметр: 9.5мм\n Урт: 165мм\n Баттерей:140mAh\n Цэнэглэх хугацаа: 45мин\n Ажиллах хугацаа: 6-8 цаг",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136579/370855"
+    },
+    {
+      "id": 370817,
+      "sku": "WW-370817",
+      "modelNumber": "WW-370817",
+      "name": "Pencil L",
+      "categorySlug": "content-creativity",
+      "categoryLabel": "Бүтээлч хэрэгсэл",
+      "categoryEnLabel": "Content and Creativity",
+      "subCategoryLabel": "Stylus үзэг",
+      "price": 99000,
+      "compareAtPrice": 180000,
+      "discountPercent": 45,
+      "hasInventory": true,
+      "stock": 5,
+      "inStock": true,
+      "isBestseller": true,
+      "isFeatured": false,
+      "createdAt": "2023-08-30T13:56:31.669Z",
+      "compatibleDevices": [
+        "ipad"
+      ],
+      "compatibleModels": [
+        "iPad 5"
+      ],
+      "variants": [],
+      "thumbnail": "/images/products/f127613e684568.webp",
+      "images": [
+        "/images/products/f127613e684568.webp",
+        "/images/products/ddcb78a737eccb.webp"
+      ],
+      "description": "Төгс нөрийвчлалтай- Илүү нарийн зураас татах боломжтой\n Наалт мэдрэх функцтэй- Үзэгний үзүүрийн налууг өөрчилснөөр өөр өөр зураас зурах боломжтой\n iPad дээр гараа тав тухтай байлгаж, бээлий өмсөх шаардлагагүй\n Өөр дээрээ Type-C цэнэглэгч дагалдана\n Төхөөрөмж дээр баттерейг нь заана\n Баттерей: 140mAh\n Цэнэглэх хугацаа: 1цаг\n Цэнэгээ барих хугацаа: 10-12цаг\n Хэмжээ: 8.8х8.16мм\n Диаметр: 9.5мм, Урт: 165мм\n Таарах загвар: iPad 5th-9th загваруудад зориулагдсан",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136579/370817"
+    },
+    {
+      "id": 370154,
+      "sku": "WW-370154",
+      "modelNumber": "EB303",
+      "name": "Headphones Type-C EB303",
+      "categorySlug": "audio",
+      "categoryLabel": "Аудио",
+      "categoryEnLabel": "Audio",
+      "subCategoryLabel": "Чихэвч",
+      "price": 35000,
+      "compareAtPrice": 55000,
+      "discountPercent": 36,
+      "hasInventory": true,
+      "stock": 4,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2023-08-28T13:18:16.531Z",
+      "compatibleDevices": [
+        "other"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/68b48742cb7767.webp",
+      "images": [
+        "/images/products/68b48742cb7767.webp",
+        "/images/products/b104c4e9bf2a2e.webp"
+      ],
+      "description": "Type C оролттой\n Дууны дуугаралт стерео\n Чихэвчээрээ дуугаа ихэсгэж, багасгах боломжтой\n Дуудлага дэмжинэ\n Bluetooth холбогдох шаардлагагүй\n Утасны урт 1.2м",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136595/370154"
+    },
+    {
+      "id": 370151,
+      "sku": "WW-370151",
+      "modelNumber": "EB302",
+      "name": "Headphones Lighting EB302",
+      "categorySlug": "audio",
+      "categoryLabel": "Аудио",
+      "categoryEnLabel": "Audio",
+      "subCategoryLabel": "Чихэвч",
+      "price": 50000,
+      "compareAtPrice": 60000,
+      "discountPercent": 17,
+      "hasInventory": true,
+      "stock": 10,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2023-08-28T12:14:14.585Z",
+      "compatibleDevices": [
+        "other"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/c5986a3057d91a.webp",
+      "images": [
+        "/images/products/c5986a3057d91a.webp",
+        "/images/products/35483a422f1b58.webp",
+        "/images/products/75f5b21d05c3a4.webp"
+      ],
+      "description": "Lighting оролттой\n Дууны дуугаралт өндөр нарийвчлалтай\n Чихэвчээрээ дуугаа ихэсгэж, багасгах боломжтой\n Дуудлага дэмжинэ\n Bluetooth холбогдох шаардлагагүй\n Утасны урт 1.2м",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136595/370151"
+    },
+    {
+      "id": 370148,
+      "sku": "WW-370148",
+      "modelNumber": "WW-370148",
+      "name": "Airbuds Pro 2ANC",
+      "categorySlug": "audio",
+      "categoryLabel": "Аудио",
+      "categoryEnLabel": "Audio",
+      "subCategoryLabel": "Чихэвч",
+      "price": 120000,
+      "compareAtPrice": 220000,
+      "discountPercent": 45,
+      "hasInventory": true,
+      "stock": 5,
+      "inStock": true,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2023-08-28T11:50:26.450Z",
+      "compatibleDevices": [
+        "other"
+      ],
+      "compatibleModels": [],
+      "variants": [],
+      "thumbnail": "/images/products/ecb644d6487e0e.webp",
+      "images": [
+        "/images/products/ecb644d6487e0e.webp",
+        "/images/products/296d5cf875eae0.webp",
+        "/images/products/94265d033ebae9.webp",
+        "/images/products/95cc7a6a865a80.webp",
+        "/images/products/6b99ae4f55b396.webp",
+        "/images/products/5393e266577e33.webp"
+      ],
+      "description": "Баттерей: 250mAh цэнэглэгч гэр\n Цэнэглэх хугацаа: 2цаг\n Цэнэг барилт: 20 цаг /тасралтгүй асаалттай байхад/\n 33mAh чихэвчний баттерей\n Дуугаралт маш сайтай\n IPX5 усны хамгаалалттай\n Хөлсний хамгаалалттай\n Өнгөний сонгол: Цагаан",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136595/370148"
+    },
+    {
+      "id": 1001274,
+      "sku": "WW-1001274",
+      "modelNumber": "WW-1001274",
+      "name": "Mag One Powerbank 10000mAh",
+      "categorySlug": "power-cables",
+      "categoryLabel": "Цэнэглэгч, кабель",
+      "categoryEnLabel": "Power and Cables",
+      "subCategoryLabel": "Powerbank",
+      "price": 150000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2026-11-19T11:41:40.104Z",
+      "compatibleDevices": [
+        "other"
+      ],
+      "compatibleModels": [],
+      "variants": [
+        {
+          "id": "23462",
+          "name": "Өнгө",
+          "price": 150000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/f4709e4a2cb1e5.webp",
+      "images": [
+        "/images/products/f4709e4a2cb1e5.webp",
+        "/images/products/14b4292510023d.webp",
+        "/images/products/afb4b6ef880c22.webp",
+        "/images/products/a15f1f17d28168.webp",
+        "/images/products/88307d1d64a3b4.webp"
+      ],
+      "description": "Rated Capacity: 5300mAh (5V⎓2.4A)\n Battery Energy: 38.5Wh (10000mAh 3.85V)\n Type-C Input: 5V⎓3A, 9V⎓2.77A\n Type-C Output: 5V⎓2.4A, 9V⎓2.77A\n 12V⎓2.08A 15V⎓1.67A 25W(Max)\n Wireless Charging Output: 5W / 7.5W / 10W / 15W / 25W",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136581/1001274"
+    },
+    {
+      "id": 996742,
+      "sku": "WW-996742",
+      "modelNumber": "T39",
+      "name": "T39 ENC Tods",
+      "categorySlug": "audio",
+      "categoryLabel": "Аудио",
+      "categoryEnLabel": "Audio",
+      "subCategoryLabel": "Чихэвч",
+      "price": 66000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2026-11-10T12:30:04.034Z",
+      "compatibleDevices": [
+        "other"
+      ],
+      "compatibleModels": [],
+      "variants": [
+        {
+          "id": "23462",
+          "name": "Өнгө",
+          "price": 66000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/01f26785ae15d8.webp",
+      "images": [
+        "/images/products/01f26785ae15d8.webp",
+        "/images/products/01ea049363b940.webp",
+        "/images/products/e644f61b279a3f.webp",
+        "/images/products/a6a7a22015bbad.webp",
+        "/images/products/2da705f17e11ad.webp",
+        "/images/products/f47a570afbf88c.webp"
+      ],
+      "description": "1. Model: T39 ENC Dots\n 2. Bluetooth Solution: AC7103D4\n 3. Bluetooth Version: V6.0\n 4. Bluetooth Effective Range: ≥10 meters\n 5. Charging Case Battery: Capacity 500mAh\n Earbud Battery Capacity: 40mAh\n 6. Music Playback Time: 7 hours (at 60% volume)\n 7. Talk Time: 6 hours (at 60% volume)\n 8. Charging Time: Charging case approx. 2 hours, earbuds approx. 1 hour\n 9. Charging Interface: Type-C",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136592/996742"
+    },
+    {
+      "id": 996741,
+      "sku": "WW-996741",
+      "modelNumber": "WW-996741",
+      "name": "Sugar Plus mini powerbank 10000mAh",
+      "categorySlug": "power-cables",
+      "categoryLabel": "Цэнэглэгч, кабель",
+      "categoryEnLabel": "Power and Cables",
+      "subCategoryLabel": "Powerbank",
+      "price": 110000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2026-11-10T12:28:06.056Z",
+      "compatibleDevices": [
+        "other"
+      ],
+      "compatibleModels": [],
+      "variants": [
+        {
+          "id": "23462",
+          "name": "Өнгө",
+          "price": 110000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/2e648e8775849c.webp",
+      "images": [
+        "/images/products/2e648e8775849c.webp",
+        "/images/products/24d2db0513138b.webp",
+        "/images/products/b28d921759d20f.webp",
+        "/images/products/2528e3587ca11a.webp"
+      ],
+      "description": "Battery Type: Lithium Polymer\n Rated Energy: 5600mAh\n Total Output: 40W MAX\n Battery Capacity: 10000mAh\n TYPE-C Port & Cable Input: 5V⎓3A, 9V⎓2.22A, 20W (Max)\n TYPE-C Output: 5V⎓3A, 9V⎓3A, 12V⎓3A, 15V⎓2.67A, 20V⎓2A, 40W (Max)\n TYPE-C Cable Output: 5V⎓3A, 9V⎓3A, 12V⎓3A, 15V⎓2.67A, 20V⎓2A, 40W (Max)\n 40W ultra-mini portable cube",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136581/996741"
+    },
+    {
+      "id": 969823,
+      "sku": "WW-969823",
+      "modelNumber": "WW-969823",
+      "name": "Lendguard iPhone 18Pro & ProMax",
+      "categorySlug": "protector",
+      "categoryLabel": "Хамгаалалт",
+      "categoryEnLabel": "Protector",
+      "subCategoryLabel": "iPhone хамгаалалт",
+      "price": 22000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2026-09-30T00:25:19.764Z",
+      "compatibleDevices": [
+        "iphone"
+      ],
+      "compatibleModels": [],
+      "variants": [
+        {
+          "id": "9327d381-3342-4715-a06e-60778a190a72",
+          "name": "Хэмжээ",
+          "price": 22000,
+          "stock": 0,
+          "inStock": false
+        },
+        {
+          "id": "23462",
+          "name": "Өнгө",
+          "price": 22000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/766ff2376fa636.webp",
+      "images": [
+        "/images/products/766ff2376fa636.webp",
+        "/images/products/14dbccdaffc286.webp",
+        "/images/products/b3ffca0a823bd1.webp",
+        "/images/products/d578d7ca9ca27b.webp"
+      ],
+      "description": "Хонг Конгийн WiWU брэндийн албан ёсны iphone хамгаалалт — Lendguard iPhone 18Pro & ProMax. Албан ёсны дистрибьютерийн 6 сарын баталгаатай.",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136570/969823"
+    },
+    {
+      "id": 914892,
+      "sku": "WW-914892",
+      "modelNumber": "WW-914892",
+      "name": "MacBook Sleeve Skin Pro",
+      "categorySlug": "bag",
+      "categoryLabel": "Цүнх",
+      "categoryEnLabel": "Bag",
+      "subCategoryLabel": "Хавтас цүнх (Sleeve)",
+      "price": 89000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2026-07-21T11:48:48.539Z",
+      "compatibleDevices": [
+        "macbook"
+      ],
+      "compatibleModels": [
+        "Laptop 16.2\"",
+        "Laptop 14.2\""
+      ],
+      "variants": [
+        {
+          "id": "a68d5228-f354-4cfd-b931-bf5e020b8fce",
+          "name": "Хэмжээ",
+          "price": 89000,
+          "stock": 0,
+          "inStock": false
+        },
+        {
+          "id": "23462",
+          "name": "Өнгө",
+          "price": 89000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/fa8d55cccc4c15.webp",
+      "images": [
+        "/images/products/fa8d55cccc4c15.webp",
+        "/images/products/89b7e0c4bee311.webp",
+        "/images/products/34e0fd66a22f79.webp",
+        "/images/products/ddc29daeca02d2.webp",
+        "/images/products/9f59fb2edab978.webp",
+        "/images/products/2aee2fb4126a93.webp"
+      ],
+      "description": "Material: Eco-friendly PU leather\n Ultra-slim and smooth design\n 1:1 molded design for Macbook\n Magnetic flap-foil cover\n\n 13.6'' 336*228mm\n 15.4'': 378*254mm\n 16.2 inch, 39.3*27.8*2cm\n 14.2 inch 35*25.5*2cm",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136596/914892"
+    },
+    {
+      "id": 914884,
+      "sku": "WW-914884",
+      "modelNumber": "TD010",
+      "name": "Headphone TD010",
+      "categorySlug": "audio",
+      "categoryLabel": "Аудио",
+      "categoryEnLabel": "Audio",
+      "subCategoryLabel": "Чихэвч",
+      "price": 110000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2026-07-21T11:28:08.571Z",
+      "compatibleDevices": [
+        "other"
+      ],
+      "compatibleModels": [],
+      "variants": [
+        {
+          "id": "23462",
+          "name": "Өнгө",
+          "price": 110000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/5fc570884cfb96.webp",
+      "images": [
+        "/images/products/5fc570884cfb96.webp",
+        "/images/products/308871105f4a5b.webp",
+        "/images/products/e25d41f93b696c.webp",
+        "/images/products/bfb2a73d87ef28.webp",
+        "/images/products/0a539d414d0cad.webp",
+        "/images/products/a5543dc6b88b81.webp"
+      ],
+      "description": "Chipset: JL7018\n Battery Capacity: 400mAh;\n With ANC; Music: 25H/ / Calls: 38H// Charge 2-2.5H\n Bluetooth: V5.3// Transmission Distance: ≥10m (without barrier)\n Frequency Range: 20Hz-20KHz\n Microphone Sensitivity: -38dB±1dB\n Unit Weight: 588g\n 1. Stylish: Foldable, portable design.\n 2. Dual connection modes: Bluetooth & 3.5mm audio cable\n 3. Dual-mic active noise cancellation, blocks surrounding noise.",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136592/914884"
+    },
+    {
+      "id": 914877,
+      "sku": "WW-914877",
+      "modelNumber": "WW-914877",
+      "name": "45W Adapter",
+      "categorySlug": "power-cables",
+      "categoryLabel": "Цэнэглэгч, кабель",
+      "categoryEnLabel": "Power and Cables",
+      "subCategoryLabel": "Цэнэглэгч",
+      "price": 69000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2026-07-21T11:10:01.235Z",
+      "compatibleDevices": [
+        "iphone"
+      ],
+      "compatibleModels": [
+        "iPhone 17"
+      ],
+      "variants": [
+        {
+          "id": "914877-v0",
+          "name": "Model",
+          "price": 69000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/82f5b6c4ba9647.webp",
+      "images": [
+        "/images/products/82f5b6c4ba9647.webp",
+        "/images/products/cc11d4323b9d1a.webp",
+        "/images/products/4f3296524b3aa6.webp",
+        "/images/products/4afc3f905a929b.webp",
+        "/images/products/92a3bc4cffd4c0.webp",
+        "/images/products/e1b56a496c8b9a.webp"
+      ],
+      "description": "Color: White\n Material: PC V.0 Flame Retardant\n Weight: 85g\n Total Output: 45W\n Features:\n 1. Powered by 45W high-power GaN, perfect matching for the iPhone 17 series.\n 2. 45W MAX full-speed charging, with leading low-temperature charging technology.\n 3. National 3C certified for safe charging; fast charge in 30 minutes.\n 4. CN-plug dual-port fast charging is compatible with multiple devices; the foldable prongs are exquisite and compact, won't crowd the power outlet.\n 5. Powerful fast charging, a better match for new iphones; upgraded performance, stunning debut.\n 6. A flash charging partner, a powerful combination. With 10 layers of safety protection for a worry-free overnight charge.",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136581/914877"
+    },
+    {
+      "id": 758519,
+      "sku": "WW-758519",
+      "modelNumber": "WW-758519",
+      "name": "iPhone 17, iPhone 18 case Crystal",
+      "categorySlug": "case",
+      "categoryLabel": "Кейс",
+      "categoryEnLabel": "Case",
+      "subCategoryLabel": "iPhone кейс",
+      "price": 35000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2025-12-05T04:35:37.290Z",
+      "compatibleDevices": [
+        "iphone"
+      ],
+      "compatibleModels": [
+        "iPhone 17"
+      ],
+      "variants": [
+        {
+          "id": "23463",
+          "name": "Хэмжээ",
+          "price": 35000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/fe3fd5916dbfea.webp",
+      "images": [
+        "/images/products/fe3fd5916dbfea.webp",
+        "/images/products/e00c7c894d7c80.webp",
+        "/images/products/62c9496ac774c6.webp"
+      ],
+      "description": "Хонг Конгийн WiWU брэндийн албан ёсны iphone кейс — iPhone 17, iPhone 18 case Crystal. Албан ёсны дистрибьютерийн 6 сарын баталгаатай.",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136586/758519"
+    },
+    {
+      "id": 729158,
+      "sku": "WW-729158",
+      "modelNumber": "WW-729158",
+      "name": "Skin pro sleeve",
+      "categorySlug": "bag",
+      "categoryLabel": "Цүнх",
+      "categoryEnLabel": "Bag",
+      "subCategoryLabel": "Хавтас цүнх (Sleeve)",
+      "price": 33000,
+      "compareAtPrice": 77000,
+      "discountPercent": 57,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2025-10-21T10:48:15.625Z",
+      "compatibleDevices": [
+        "macbook"
+      ],
+      "compatibleModels": [],
+      "variants": [
+        {
+          "id": "a21b15bc-1a71-448a-a082-44f9b764624d",
+          "name": "Өнгө",
+          "price": 33000,
+          "stock": 0,
+          "inStock": false
+        },
+        {
+          "id": "23463",
+          "name": "Хэмжээ",
+          "price": 33000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/4abcbcb2b83910.webp",
+      "images": [
+        "/images/products/4abcbcb2b83910.webp",
+        "/images/products/63c34cf16c5820.webp",
+        "/images/products/21b51af54248a7.webp",
+        "/images/products/65c55552a092ed.webp"
+      ],
+      "description": "Компьютерийн өндөрлөгч болгон ашиглана\n Үүргэвч болон цүнхэнд давхар хийх зориулалттай\n Кейс болон хамгаалалтын хуулгагүй MacBook-д илүү тохиромжтой\n Нимгэн, арьсан материалтай учир гулгаж зуурахгүй",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/265027/729158"
+    },
+    {
+      "id": 659174,
+      "sku": "WW-659174",
+      "modelNumber": "ZM310",
+      "name": "iPad stand ZM310",
+      "categorySlug": "content-creativity",
+      "categoryLabel": "Бүтээлч хэрэгсэл",
+      "categoryEnLabel": "Content and Creativity",
+      "subCategoryLabel": "Тавиур & тогтоогч",
+      "price": 199000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2025-05-19T02:25:27.801Z",
+      "compatibleDevices": [
+        "ipad"
+      ],
+      "compatibleModels": [],
+      "variants": [
+        {
+          "id": "23463",
+          "name": "Хэмжээ",
+          "price": 199000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/c515fee5005da7.webp",
+      "images": [
+        "/images/products/c515fee5005da7.webp",
+        "/images/products/cc7470d503b4e4.webp",
+        "/images/products/ec9405bbd06334.webp",
+        "/images/products/d0808efa0bd05c.webp",
+        "/images/products/d4fcd185e0f097.webp",
+        "/images/products/7052e20c79d211.webp"
+      ],
+      "description": "Материал: Aluminum alloy + magnet + PC + silicone\n Хайрцагтай хэмжээ: (cm): 341*200*56mm\n Бүтээгдэхүүний жин (kg): 0.98kg\n Бүтээгдэхүүний хэмжээ: (mm): 260*44*22\n Соронзоор тогтооно\n Хүссэн байрлалдаа тохируулж болох эргэдэг суурь",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136576/659174"
+    },
+    {
+      "id": 626170,
+      "sku": "WW-626170",
+      "modelNumber": "WW-626170",
+      "name": "6in1 Powerbank 15000mAh",
+      "categorySlug": "power-cables",
+      "categoryLabel": "Цэнэглэгч, кабель",
+      "categoryEnLabel": "Power and Cables",
+      "subCategoryLabel": "Powerbank",
+      "price": 180000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2025-03-17T13:52:16.656Z",
+      "compatibleDevices": [
+        "apple-watch"
+      ],
+      "compatibleModels": [
+        "Apple Watch"
+      ],
+      "variants": [
+        {
+          "id": "23462",
+          "name": "Өнгө",
+          "price": 180000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/d9f23dea787fb4.webp",
+      "images": [
+        "/images/products/d9f23dea787fb4.webp",
+        "/images/products/c05a78a8409878.webp",
+        "/images/products/0156a52f95ccba.webp",
+        "/images/products/27a48a20965d32.webp",
+        "/images/products/8ede7903e13d27.webp",
+        "/images/products/b9ae2772afcccf.webp"
+      ],
+      "description": "Battery Capacity:11.55V/5000mAh*3PCS/57.75Wh\n Rated Capacity:8400mAh\n ACCharge Mode:100-240VAC,50/60HZ,0.3A(Max)\n USB-A OUT:5V⎓2.4A(Max) OUT:Type-C Cable5V⎓3A(Max) OUT:Lightning Cable5V⎓2.4A(Max)\n TotalOUT:5V⎓3A(Max)\n PowerBank Mode:Type-CIN:5V⎓3A(Max)\n IN:Type-C Cable5V⎓3A/9V⎓3A(27W Max)\n USB-AOUT:5V⎓3A/9V⎓2A/10V⎓2.25A(SSCP)/12V⎓1.5A(22.5W Max)\n OUT:Type-CCable5V⎓3A/9V⎓3A/12V⎓3A/15V⎓3A/20V⎓2.25A(45W Max)\n Apple Watch Wireless Charging OUT:5V⎓0.5A(2.5W Max)\n Wireless Charging OUT:5V⎓1A/7.5V⎓1A/9V⎓1.12A/9V⎓1.66A(15W Max)\n OUT:Lightning Cable5V⎓2.4A/9V⎓3A(27W Max)\n TotalOUT:5V⎓3A(Max)\n Energy conversion rate:≥65%\n Comes with dual cables L+C\n Adapts to laptops, mobile phones, headphones, watches\n Equipped with European and British standard adapters, can be used as a Charger\n Digital display of power, hidden bracket",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136581/626170"
+    },
+    {
+      "id": 542293,
+      "sku": "WW-542293",
+      "modelNumber": "WW-542293",
+      "name": "iPhone 16,17 case Stand",
+      "categorySlug": "case",
+      "categoryLabel": "Кейс",
+      "categoryEnLabel": "Case",
+      "subCategoryLabel": "iPhone кейс",
+      "price": 45000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": true,
+      "isFeatured": false,
+      "createdAt": "2024-10-18T04:44:05.729Z",
+      "compatibleDevices": [
+        "iphone"
+      ],
+      "compatibleModels": [
+        "iPhone 16",
+        "iPhone 16Pro"
+      ],
+      "variants": [
+        {
+          "id": "4eaefcb9-0525-45a1-acc9-545c92e2a808",
+          "name": "Хэмжээ",
+          "price": 45000,
+          "stock": 0,
+          "inStock": false
+        },
+        {
+          "id": "23462",
+          "name": "Өнгө",
+          "price": 45000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/3242cf186f1fc5.webp",
+      "images": [
+        "/images/products/3242cf186f1fc5.webp",
+        "/images/products/bfe3883da54ecf.webp",
+        "/images/products/1b099931c7ae4b.webp",
+        "/images/products/4d180d6f2895d7.webp",
+        "/images/products/6f04788eae0e08.webp",
+        "/images/products/dda8c1999dd34f.webp"
+      ],
+      "description": "Mатериал: TPU+PC\n нимгэн нь 2.5мм\n N52 соронзтой /38pcs magnets/\n Хүрээний хамгаалалттай\n Ардаа утас тогтоогчтой\n Нийт жин: 50гр\n Таарах загвар: iPhone 16Pro",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136586/542293"
+    },
+    {
+      "id": 542289,
+      "sku": "WW-542289",
+      "modelNumber": "WW-542289",
+      "name": "iPhone 16 case Crystal",
+      "categorySlug": "case",
+      "categoryLabel": "Кейс",
+      "categoryEnLabel": "Case",
+      "subCategoryLabel": "iPhone кейс",
+      "price": 25000,
+      "compareAtPrice": 33000,
+      "discountPercent": 24,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2024-10-18T04:40:43.666Z",
+      "compatibleDevices": [
+        "iphone"
+      ],
+      "compatibleModels": [
+        "iPhone 16",
+        "iPhone 16Pro"
+      ],
+      "variants": [
+        {
+          "id": "23463",
+          "name": "Хэмжээ",
+          "price": 25000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/ded02850d1633b.webp",
+      "images": [
+        "/images/products/ded02850d1633b.webp",
+        "/images/products/23810cf2140f50.webp",
+        "/images/products/923d4f35915730.webp",
+        "/images/products/ceed1137deb7da.webp"
+      ],
+      "description": "Mатериал: TPU+PC\n нимгэн нь 2.5мм\n N52 соронзтой /38pcs magnets/\n Хүрээний хамгаалалттай\n Нийт жин: 48гр\n Таарах загвар: iPhone 16Pro",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136586/542289"
+    },
+    {
+      "id": 542242,
+      "sku": "WW-542242",
+      "modelNumber": "P036",
+      "name": "Powerbank P036",
+      "categorySlug": "power-cables",
+      "categoryLabel": "Цэнэглэгч, кабель",
+      "categoryEnLabel": "Power and Cables",
+      "subCategoryLabel": "Powerbank",
+      "price": 145000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2024-10-18T03:09:29.901Z",
+      "compatibleDevices": [
+        "other"
+      ],
+      "compatibleModels": [],
+      "variants": [
+        {
+          "id": "bf53ab24-1468-4383-903e-bce0f5335ebc",
+          "name": "Өнгө",
+          "price": 145000,
+          "stock": 0,
+          "inStock": false
+        },
+        {
+          "id": "542242-v1",
+          "name": "Amper",
+          "price": 145000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/b5b4427da148bb.webp",
+      "images": [
+        "/images/products/b5b4427da148bb.webp",
+        "/images/products/021a8dd831d691.webp",
+        "/images/products/ea8667ae3080ef.webp",
+        "/images/products/759f50d3d39a60.webp",
+        "/images/products/8e763244cf3245.webp",
+        "/images/products/ac5e78fc74bb71.webp"
+      ],
+      "description": "Баттерей багтаамж: 20000mAh\n 4-н төхөөрөмж зэрэг цэнэглэх чадалтай\n Нийт жин：320гр\n Хэмжээ: 100 x 71 x 32мм\n Battery Type: Li-Polymer Battery\n Battery Energy: 77Wh(10000mAh 7.7V)\n Energy Conversion Efficiency: ≥65%\n USB OUT: 5V-2.4A/9V-2A/12V-1.5A/10V-2.25A(22.5W Max)\n Total OUT: 5V-2.4A(12WMax)",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136581/542242"
+    },
+    {
+      "id": 531644,
+      "sku": "WW-531644",
+      "modelNumber": "WW-531644",
+      "name": "MacBook case Crystal",
+      "categorySlug": "case",
+      "categoryLabel": "Кейс",
+      "categoryEnLabel": "Case",
+      "subCategoryLabel": "MacBook кейс",
+      "price": 59000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2024-09-17T07:23:55.749Z",
+      "compatibleDevices": [
+        "macbook"
+      ],
+      "compatibleModels": [],
+      "variants": [
+        {
+          "id": "23463",
+          "name": "Хэмжээ",
+          "price": 59000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/eebbd5c94ab962.webp",
+      "images": [
+        "/images/products/eebbd5c94ab962.webp",
+        "/images/products/45465682ea5dcc.webp",
+        "/images/products/1a84719dbbf558.webp"
+      ],
+      "description": "Материал: РС\n Маш бат бөх\n Зурагдаж халцархаас бүрэн хамгаална\n Өнгө үзэмжтэй",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136586/531644"
+    },
+    {
+      "id": 530714,
+      "sku": "WW-530714",
+      "modelNumber": "WW-530714",
+      "name": "Skin Zero sleeve",
+      "categorySlug": "bag",
+      "categoryLabel": "Цүнх",
+      "categoryEnLabel": "Bag",
+      "subCategoryLabel": "Хавтас цүнх (Sleeve)",
+      "price": 25000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": true,
+      "isFeatured": false,
+      "createdAt": "2024-09-14T07:47:39.628Z",
+      "compatibleDevices": [
+        "macbook"
+      ],
+      "compatibleModels": [
+        "Laptop 13\"",
+        "Laptop 14\"",
+        "Laptop 16\""
+      ],
+      "variants": [
+        {
+          "id": "eb99b554-caf2-48a3-9e20-761bcba8cceb",
+          "name": "Хэмжээ",
+          "price": 25000,
+          "stock": 0,
+          "inStock": false
+        },
+        {
+          "id": "23462",
+          "name": "Өнгө",
+          "price": 25000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/b31ce3f387920e.webp",
+      "images": [
+        "/images/products/b31ce3f387920e.webp",
+        "/images/products/88a0c53af8fd99.webp",
+        "/images/products/26304e9e40fad5.webp",
+        "/images/products/582a3dd0dfb291.webp",
+        "/images/products/0f3909e252bb41.webp"
+      ],
+      "description": "13\" 14\" 16\" MacBook таарах хэмжээтэй\n Нимгэн үслэг доторлогоотой шинэ загвар\n Цүнхэн дотор сул хийж зурагдахаас хамгаална\n Standard:QB/T1333-2018",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136596/530714"
+    },
+    {
+      "id": 433152,
+      "sku": "WW-433152",
+      "modelNumber": "WW-433152",
+      "name": "iPhone 15 stand case",
+      "categorySlug": "case",
+      "categoryLabel": "Кейс",
+      "categoryEnLabel": "Case",
+      "subCategoryLabel": "iPhone кейс",
+      "price": 10000,
+      "compareAtPrice": 44000,
+      "discountPercent": 77,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": true,
+      "isFeatured": false,
+      "createdAt": "2024-02-22T05:37:34.084Z",
+      "compatibleDevices": [
+        "iphone"
+      ],
+      "compatibleModels": [
+        "iPhone 15"
+      ],
+      "variants": [
+        {
+          "id": "23463",
+          "name": "Хэмжээ",
+          "price": 10000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/9a27d634c08f64.webp",
+      "images": [
+        "/images/products/9a27d634c08f64.webp",
+        "/images/products/30c3d5d93a261b.webp",
+        "/images/products/016b322e17d369.webp"
+      ],
+      "description": "Материал: Шарлахгүй+ PC+ Metal\n Wireless цэнэглэгч дэмжих нэмэлт соронзтой\n Станд болгон ашиглах боломжтой\n iPhone 15 загварт зориулагдсан",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136588/433152"
+    },
+    {
+      "id": 433147,
+      "sku": "WW-433147",
+      "modelNumber": "MW-01",
+      "name": "Mag Wallet MW-01",
+      "categorySlug": "bag",
+      "categoryLabel": "Цүнх",
+      "categoryEnLabel": "Bag",
+      "subCategoryLabel": "Хэтэвч (Wallet)",
+      "price": 59000,
+      "compareAtPrice": 66000,
+      "discountPercent": 11,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": true,
+      "isFeatured": false,
+      "createdAt": "2024-02-22T05:32:29.854Z",
+      "compatibleDevices": [
+        "other"
+      ],
+      "compatibleModels": [],
+      "variants": [
+        {
+          "id": "23462",
+          "name": "Өнгө",
+          "price": 59000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/1d723ebe11bab0.webp",
+      "images": [
+        "/images/products/1d723ebe11bab0.webp",
+        "/images/products/a7f9497d9b4ab6.webp",
+        "/images/products/a96431bb2927f8.webp",
+        "/images/products/fdc6c77b5725c7.webp"
+      ],
+      "description": "Соронзтой утасны ард тогтоох хэтэвч\n 3ш карт орно\n Материал: PU Leather\n Нийт хэмжээ: 24х14х6см\n Утасны тавиураар ашиглах боломжтой",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/168684/433147"
+    },
+    {
+      "id": 412352,
+      "sku": "WW-412352",
+      "modelNumber": "WW-412352",
+      "name": "AirPod case",
+      "categorySlug": "case",
+      "categoryLabel": "Кейс",
+      "categoryEnLabel": "Case",
+      "subCategoryLabel": "AirPods кейс",
+      "price": 5000,
+      "compareAtPrice": 25000,
+      "discountPercent": 80,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2023-12-15T13:08:53.142Z",
+      "compatibleDevices": [
+        "airpods"
+      ],
+      "compatibleModels": [
+        "AirPod"
+      ],
+      "variants": [
+        {
+          "id": "28d02175-b701-4961-a0e9-e72ef4058b51",
+          "name": "Хэмжээ",
+          "price": 5000,
+          "stock": 0,
+          "inStock": false
+        },
+        {
+          "id": "23462",
+          "name": "Өнгө",
+          "price": 5000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/08c4cfae2c2464.webp",
+      "images": [
+        "/images/products/08c4cfae2c2464.webp",
+        "/images/products/36c04c1baf0650.webp",
+        "/images/products/ee5b3cb2b49141.webp"
+      ],
+      "description": "Хонг Конгийн WiWU брэндийн албан ёсны airpods кейс — AirPod case. Албан ёсны дистрибьютерийн 6 сарын баталгаатай.",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136587/412352"
+    },
+    {
+      "id": 412350,
+      "sku": "WW-412350",
+      "modelNumber": "WW-412350",
+      "name": "Geniune Sleeve",
+      "categorySlug": "bag",
+      "categoryLabel": "Цүнх",
+      "categoryEnLabel": "Bag",
+      "subCategoryLabel": "Хавтас цүнх (Sleeve)",
+      "price": 44000,
+      "compareAtPrice": 88000,
+      "discountPercent": 50,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2023-12-15T13:06:42.496Z",
+      "compatibleDevices": [
+        "macbook"
+      ],
+      "compatibleModels": [],
+      "variants": [
+        {
+          "id": "ccfa0e43-96bb-49e5-a9e3-48556f7ee95b",
+          "name": "Хэмжээ",
+          "price": 44000,
+          "stock": 0,
+          "inStock": false
+        },
+        {
+          "id": "23462",
+          "name": "Өнгө",
+          "price": 44000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/7a21d19a9dc40d.webp",
+      "images": [
+        "/images/products/7a21d19a9dc40d.webp",
+        "/images/products/1ae4cb4d89b6a6.webp",
+        "/images/products/c135924f847d84.webp"
+      ],
+      "description": "Материал: Сайжруулсан арьс\n Соронзон түгжээтэй маш нимгэн хавтсан цүнх",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136599/412350"
+    },
+    {
+      "id": 412331,
+      "sku": "WW-412331",
+      "modelNumber": "WB003",
+      "name": "Watch band WB003",
+      "categorySlug": "smart-watch",
+      "categoryLabel": "Smart Watch",
+      "categoryEnLabel": "Smart Watch and Bands",
+      "subCategoryLabel": "Smart Watch",
+      "price": 49000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2023-12-15T12:34:27.309Z",
+      "compatibleDevices": [
+        "apple-watch"
+      ],
+      "compatibleModels": [
+        "Apple watch"
+      ],
+      "variants": [
+        {
+          "id": "38f7d50e-7a6b-4f5e-b7a6-34626d566d72",
+          "name": "Өнгө",
+          "price": 49000,
+          "stock": 0,
+          "inStock": false
+        },
+        {
+          "id": "23463",
+          "name": "Хэмжээ",
+          "price": 49000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/f83d0a7f310566.webp",
+      "images": [
+        "/images/products/f83d0a7f310566.webp",
+        "/images/products/67521be251463a.webp",
+        "/images/products/321a76b0032598.webp",
+        "/images/products/9fd58919044f11.webp"
+      ],
+      "description": "Эдэлгээ сайтай сайжруулсан арьс\n Apple watch, Smart watch-д таарна\n Чийг татахгүй",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136567/412331"
+    },
+    {
+      "id": 390793,
+      "sku": "WW-390793",
+      "modelNumber": "WM108",
+      "name": "Wireless mouse WM108",
+      "categorySlug": "mouse-keyboards",
+      "categoryLabel": "Mouse, Keyboard",
+      "categoryEnLabel": "Mouse and Keyboards",
+      "subCategoryLabel": "Mouse, Keyboard",
+      "price": 45000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2023-10-27T11:13:10.073Z",
+      "compatibleDevices": [
+        "other"
+      ],
+      "compatibleModels": [],
+      "variants": [
+        {
+          "id": "23462",
+          "name": "Өнгө",
+          "price": 45000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/67a5ead1c5c99c.webp",
+      "images": [
+        "/images/products/67a5ead1c5c99c.webp",
+        "/images/products/3b8f7d153d7063.webp",
+        "/images/products/d9e767a0a2c5c1.webp",
+        "/images/products/cf605e18773977.webp"
+      ],
+      "description": "Материал: ABS\n Нийт хэмжээ: 108х64х36мм\n Нийт жи: 130гр\n Keys:3D4KEY\n DPI 800-1200-1600\n 2.4G+BT5.0",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136591/390793"
+    },
+    {
+      "id": 390787,
+      "sku": "WW-390787",
+      "modelNumber": "WW-390787",
+      "name": "iPhone15 case Anti-Yellow",
+      "categorySlug": "case",
+      "categoryLabel": "Кейс",
+      "categoryEnLabel": "Case",
+      "subCategoryLabel": "iPhone кейс",
+      "price": 33000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": true,
+      "isFeatured": false,
+      "createdAt": "2023-10-27T11:04:39.879Z",
+      "compatibleDevices": [
+        "iphone"
+      ],
+      "compatibleModels": [
+        "iPhone15"
+      ],
+      "variants": [
+        {
+          "id": "23463",
+          "name": "Хэмжээ",
+          "price": 33000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/e6fb738007f120.webp",
+      "images": [
+        "/images/products/e6fb738007f120.webp",
+        "/images/products/2d4f7465a990fb.webp",
+        "/images/products/670b86d4953e5f.webp",
+        "/images/products/96f61d8cb77c8d.webp"
+      ],
+      "description": "Материал: PC+TPU\n Wireless charger дэмжих нэмэлт соронзтой",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136588/390787"
+    },
+    {
+      "id": 390784,
+      "sku": "WW-390784",
+      "modelNumber": "WW-390784",
+      "name": "iPad case Classic III",
+      "categorySlug": "case",
+      "categoryLabel": "Кейс",
+      "categoryEnLabel": "Case",
+      "subCategoryLabel": "iPad кейс",
+      "price": 33000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": true,
+      "isFeatured": false,
+      "createdAt": "2023-10-27T10:59:18.853Z",
+      "compatibleDevices": [
+        "ipad"
+      ],
+      "compatibleModels": [],
+      "variants": [
+        {
+          "id": "390784-v0",
+          "name": "Хэмжээ",
+          "price": 33000,
+          "stock": 0,
+          "inStock": false
+        },
+        {
+          "id": "23462",
+          "name": "Өнгө",
+          "price": 33000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/2ad8ebbe6ada03.webp",
+      "images": [
+        "/images/products/2ad8ebbe6ada03.webp",
+        "/images/products/2abbe8fedf1f03.webp",
+        "/images/products/45bd463e89c0fe.webp"
+      ],
+      "description": "TPU зөөлөн гулсдаггүй материалтай\n 2 төрлөөр стэнд болгон ашиглах боломжтой",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136589/390784"
+    },
+    {
+      "id": 390679,
+      "sku": "WW-390679",
+      "modelNumber": "WW-390679",
+      "name": "Watch band",
+      "categorySlug": "smart-watch",
+      "categoryLabel": "Smart Watch",
+      "categoryEnLabel": "Smart Watch and Bands",
+      "subCategoryLabel": "Smart Watch",
+      "price": 77000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2023-10-27T06:26:58.559Z",
+      "compatibleDevices": [
+        "apple-watch"
+      ],
+      "compatibleModels": [],
+      "variants": [
+        {
+          "id": "59905fd0-67d4-4347-9fe0-d5055df782b6",
+          "name": "Хэмжээ",
+          "price": 77000,
+          "stock": 0,
+          "inStock": false
+        },
+        {
+          "id": "23462",
+          "name": "Өнгө",
+          "price": 77000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/8eb212e154aa72.webp",
+      "images": [
+        "/images/products/8eb212e154aa72.webp",
+        "/images/products/71edf6856d92b1.webp"
+      ],
+      "description": "Материал:Зэвэрдэггүй ган\n Соронзон түгжээтэй зүүхэд хялбар",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136567/390679"
+    },
+    {
+      "id": 379814,
+      "sku": "WW-379814",
+      "modelNumber": "WW-379814",
+      "name": "Watch band Magnetic",
+      "categorySlug": "smart-watch",
+      "categoryLabel": "Smart Watch",
+      "categoryEnLabel": "Smart Watch and Bands",
+      "subCategoryLabel": "Smart Watch",
+      "price": 44000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2023-10-02T14:53:56.261Z",
+      "compatibleDevices": [
+        "apple-watch"
+      ],
+      "compatibleModels": [],
+      "variants": [
+        {
+          "id": "ea5314c4-c9bc-466d-a2a5-a371997bf4df",
+          "name": "Хэмжээ",
+          "price": 44000,
+          "stock": 0,
+          "inStock": false
+        },
+        {
+          "id": "23462",
+          "name": "Өнгө",
+          "price": 44000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/4c8e25dc3c5e16.webp",
+      "images": [
+        "/images/products/4c8e25dc3c5e16.webp",
+        "/images/products/fba32a1f8d54cf.webp"
+      ],
+      "description": "Material: Magnetic+ Silicon\n Easy to install\n Strong magnetic\n Sweatproof& Waterproof",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136567/379814"
+    },
+    {
+      "id": 376773,
+      "sku": "WW-376773",
+      "modelNumber": "WW-376773",
+      "name": "Keyboard protector",
+      "categorySlug": "protector",
+      "categoryLabel": "Хамгаалалт",
+      "categoryEnLabel": "Protector",
+      "subCategoryLabel": "MacBook хамгаалалт",
+      "price": 10000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2023-09-21T06:51:41.606Z",
+      "compatibleDevices": [
+        "macbook"
+      ],
+      "compatibleModels": [
+        "Laptop 13.3\""
+      ],
+      "variants": [
+        {
+          "id": "0573badf-1618-43ad-bcbd-81ddb5922970",
+          "name": "Өнгө",
+          "price": 10000,
+          "stock": 0,
+          "inStock": false
+        },
+        {
+          "id": "23463",
+          "name": "Хэмжээ",
+          "price": 10000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/d195df2238f344.webp",
+      "images": [
+        "/images/products/d195df2238f344.webp",
+        "/images/products/4d70e9264966a6.webp",
+        "/images/products/2441c244dac85e.webp",
+        "/images/products/d9769e7826f095.webp"
+      ],
+      "description": "Материал: TPU\n MacBook-д зориулсан keyboard хамгаалалт\n Таарах загвар:\n -13.3\"Air 2017-2020\n -13.3\"Pro 2016-2022",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136575/376773"
+    },
+    {
+      "id": 376725,
+      "sku": "WW-376725",
+      "modelNumber": "WW-376725",
+      "name": "Backpack",
+      "categorySlug": "bag",
+      "categoryLabel": "Цүнх",
+      "categoryEnLabel": "Bag",
+      "subCategoryLabel": "Үүргэвч (Backpack)",
+      "price": 155000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2023-09-21T05:18:37.980Z",
+      "compatibleDevices": [
+        "other"
+      ],
+      "compatibleModels": [],
+      "variants": [
+        {
+          "id": "23462",
+          "name": "Өнгө",
+          "price": 155000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/f11e62a7f1480e.webp",
+      "images": [
+        "/images/products/f11e62a7f1480e.webp",
+        "/images/products/38f1d49954a655.webp"
+      ],
+      "description": "Хэмжээ: 15.6инч\n 360° компьютерийг хамгаалах зөөлөвчтэй\n Бат бөх цахилгаан\n хиймэл үслэг доторлогооны хамгаалалт\n Усны хамгаалалттай\n Дагалдах хэрэгслийн олон тасалгаатай",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136598/376725"
+    },
+    {
+      "id": 376724,
+      "sku": "WW-376724",
+      "modelNumber": "WW-376724",
+      "name": "iPad stand",
+      "categorySlug": "content-creativity",
+      "categoryLabel": "Бүтээлч хэрэгсэл",
+      "categoryEnLabel": "Content and Creativity",
+      "subCategoryLabel": "Тавиур & тогтоогч",
+      "price": 155000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2023-09-21T05:16:48.537Z",
+      "compatibleDevices": [
+        "ipad"
+      ],
+      "compatibleModels": [],
+      "variants": [
+        {
+          "id": "23463",
+          "name": "Хэмжээ",
+          "price": 155000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/f1a5efe36efa45.webp",
+      "images": [
+        "/images/products/f1a5efe36efa45.webp",
+        "/images/products/697c1cff43329f.webp",
+        "/images/products/6b8b6c42159a70.webp",
+        "/images/products/3510648f1eb1cf.webp"
+      ],
+      "description": "Материал: Хөнгөн цагаан\n Ipad-нд зориулсан соронзтой",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136580/376724"
+    },
+    {
+      "id": 376696,
+      "sku": "WW-376696",
+      "modelNumber": "WW-376696",
+      "name": "iPad screen protector Ivista",
+      "categorySlug": "protector",
+      "categoryLabel": "Хамгаалалт",
+      "categoryEnLabel": "Protector",
+      "subCategoryLabel": "iPad хамгаалалт",
+      "price": 30000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": true,
+      "isFeatured": false,
+      "createdAt": "2023-09-21T03:25:14.736Z",
+      "compatibleDevices": [
+        "ipad"
+      ],
+      "compatibleModels": [],
+      "variants": [
+        {
+          "id": "23463",
+          "name": "Хэмжээ",
+          "price": 30000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/171b3dc22f486c.webp",
+      "images": [
+        "/images/products/171b3dc22f486c.webp",
+        "/images/products/b56b0ccf1f936f.webp",
+        "/images/products/0c01a1b7028245.webp"
+      ],
+      "description": "iPad дэлгэцийн хамгаалалтын наалт\n Гэрэл дамжуулалт 92%",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136571/376696"
+    },
+    {
+      "id": 375639,
+      "sku": "WW-375639",
+      "modelNumber": "WW-375639",
+      "name": "MacBook case Leather shield",
+      "categorySlug": "case",
+      "categoryLabel": "Кейс",
+      "categoryEnLabel": "Case",
+      "subCategoryLabel": "MacBook кейс",
+      "price": 39000,
+      "compareAtPrice": 69000,
+      "discountPercent": 43,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2023-09-17T03:23:48.347Z",
+      "compatibleDevices": [
+        "macbook"
+      ],
+      "compatibleModels": [
+        "Laptop 13.6\"",
+        "Laptop 14.2\"",
+        "Laptop 16.2\""
+      ],
+      "variants": [
+        {
+          "id": "23463",
+          "name": "Хэмжээ",
+          "price": 39000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/de702702632aa1.webp",
+      "images": [
+        "/images/products/de702702632aa1.webp",
+        "/images/products/641f92922c7a40.webp",
+        "/images/products/1b3f751e1ede15.webp",
+        "/images/products/970f2f0866d137.webp",
+        "/images/products/e0010c949832e2.webp",
+        "/images/products/a4bbd9dd071aa1.webp"
+      ],
+      "description": "Материал: PC+PU\n Дорилтын хамгаалалттай\n Зурагдахаас хамгаална\n Өнгөлөг харагдуулна\n Таарах загвар: 13.6\" 14.2\" 16.2\"",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136590/375639"
+    },
+    {
+      "id": 372920,
+      "sku": "WW-372920",
+      "modelNumber": "WW-372920",
+      "name": "MacBook screen protector",
+      "categorySlug": "protector",
+      "categoryLabel": "Хамгаалалт",
+      "categoryEnLabel": "Protector",
+      "subCategoryLabel": "MacBook хамгаалалт",
+      "price": 30000,
+      "compareAtPrice": 35000,
+      "discountPercent": 14,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": true,
+      "isFeatured": false,
+      "createdAt": "2023-09-07T07:34:41.422Z",
+      "compatibleDevices": [
+        "macbook"
+      ],
+      "compatibleModels": [],
+      "variants": [
+        {
+          "id": "23463",
+          "name": "Хэмжээ",
+          "price": 30000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/b7542b679e7bd4.webp",
+      "images": [
+        "/images/products/b7542b679e7bd4.webp",
+        "/images/products/5f63e524922300.webp"
+      ],
+      "description": "Материал: РС\n Хурц гэрлийн хамгаалалт\n Дэлгэц хагарч, товчлуурын хээ тогтхоос хамгаална",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136575/372920"
+    },
+    {
+      "id": 372917,
+      "sku": "WW-372917",
+      "modelNumber": "WW-372917",
+      "name": "iPad Screen Protector",
+      "categorySlug": "protector",
+      "categoryLabel": "Хамгаалалт",
+      "categoryEnLabel": "Protector",
+      "subCategoryLabel": "iPad хамгаалалт",
+      "price": 35000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": true,
+      "isFeatured": false,
+      "createdAt": "2023-09-07T07:30:07.809Z",
+      "compatibleDevices": [
+        "ipad"
+      ],
+      "compatibleModels": [],
+      "variants": [
+        {
+          "id": "23463",
+          "name": "Хэмжээ",
+          "price": 35000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/aff456096e9268.webp",
+      "images": [
+        "/images/products/aff456096e9268.webp",
+        "/images/products/c69433efc54839.webp",
+        "/images/products/eb640cc17535b5.webp",
+        "/images/products/64d3a865ffda30.webp"
+      ],
+      "description": "Ipad дэлгэцийн хамгаалалтын наалт\n Хатуулга: 3Н\n Гэрэл дамжуулалт 80% ердийн дэлгэц хамгаалалгчаас өндөр\n Үзэг ашиглахад зориулсан\n Материал: Япон-с импортолсон РЕТ",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136571/372917"
+    },
+    {
+      "id": 372884,
+      "sku": "WW-372884",
+      "modelNumber": "WM105",
+      "name": "Wireless mouse WM105",
+      "categorySlug": "mouse-keyboards",
+      "categoryLabel": "Mouse, Keyboard",
+      "categoryEnLabel": "Mouse and Keyboards",
+      "subCategoryLabel": "Mouse, Keyboard",
+      "price": 60000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": true,
+      "isFeatured": false,
+      "createdAt": "2023-09-07T06:48:41.375Z",
+      "compatibleDevices": [
+        "other"
+      ],
+      "compatibleModels": [],
+      "variants": [
+        {
+          "id": "23462",
+          "name": "Өнгө",
+          "price": 60000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/3b945fbac5351d.webp",
+      "images": [
+        "/images/products/3b945fbac5351d.webp",
+        "/images/products/7779e903bd63d1.webp",
+        "/images/products/521a5cb5586865.webp",
+        "/images/products/1162653c731a7c.webp"
+      ],
+      "description": "Өвөрмөц тунгалаг загвар\n Товчлуурын чимээ гарахгүй\n Баттерей: 400mAh\n Бүрэн цэнэглээд 500 хүртэл цаг ажиллана\n Хэрэглээгүй 5мин болоход автоматаар унтарч, дурын товч дээр дарахад асна\n USB C цэнэглэнэ\n Bluetooth, Wireless дэмжинэ\n BT5.1 + BT5.1 болон USB 2.4GHz холболтууд нь 3 хүртэлх төхөөрөмжийг холбох боломжтой",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136591/372884"
+    },
+    {
+      "id": 372878,
+      "sku": "WW-372878",
+      "modelNumber": "WW-372878",
+      "name": "iPad case Magtouch",
+      "categorySlug": "case",
+      "categoryLabel": "Кейс",
+      "categoryEnLabel": "Case",
+      "subCategoryLabel": "iPad кейс",
+      "price": 240000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2023-09-07T06:44:11.861Z",
+      "compatibleDevices": [
+        "ipad"
+      ],
+      "compatibleModels": [],
+      "variants": [
+        {
+          "id": "23463",
+          "name": "Хэмжээ",
+          "price": 240000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/23bd7169c19821.webp",
+      "images": [
+        "/images/products/23bd7169c19821.webp",
+        "/images/products/d72ea06e1ed131.webp",
+        "/images/products/a86e2d46b4d1e9.webp",
+        "/images/products/8d48f68c3a1a81.webp"
+      ],
+      "description": "Bluetooth-р холбогдоно\n Үзэг тогтоогчтой\n Товчлуурын гэрэл асна\n Товчлуур 3 сая даралттай\n Баттерей: 500mAh\n 10M хүртэл зайд холбогдоно",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136589/372878"
+    },
+    {
+      "id": 372741,
+      "sku": "WW-372741",
+      "modelNumber": "WW-372741",
+      "name": "Travel bag Minimal tech pouch",
+      "categorySlug": "bag",
+      "categoryLabel": "Цүнх",
+      "categoryEnLabel": "Bag",
+      "subCategoryLabel": "Хэрэгслийн уут (Pouch)",
+      "price": 30000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2023-09-07T03:09:15.306Z",
+      "compatibleDevices": [
+        "other"
+      ],
+      "compatibleModels": [],
+      "variants": [
+        {
+          "id": "23462",
+          "name": "Өнгө",
+          "price": 30000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/7cb7cd189fa722.webp",
+      "images": [
+        "/images/products/7cb7cd189fa722.webp",
+        "/images/products/6192bc54d5f666.webp",
+        "/images/products/df002a37d8593b.webp",
+        "/images/products/660728172ff00f.webp"
+      ],
+      "description": "2тасалгаатай дагалдах хэрэгслийн цүнх\n Материал: Ус нэвтэрдэггүй полистр\n Оосор нь лидрин материал\n Үслэг доторлогоотой",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136597/372741"
+    },
+    {
+      "id": 372649,
+      "sku": "WW-372649",
+      "modelNumber": "WW-372649",
+      "name": "Macbook case Ikavlar",
+      "categorySlug": "case",
+      "categoryLabel": "Кейс",
+      "categoryEnLabel": "Case",
+      "subCategoryLabel": "MacBook кейс",
+      "price": 20000,
+      "compareAtPrice": 39000,
+      "discountPercent": 49,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": true,
+      "isFeatured": false,
+      "createdAt": "2023-09-06T07:19:43.625Z",
+      "compatibleDevices": [
+        "macbook"
+      ],
+      "compatibleModels": [],
+      "variants": [
+        {
+          "id": "de52963f-a73c-4855-ac79-1628981c56ad",
+          "name": "Хэмжээ",
+          "price": 20000,
+          "stock": 0,
+          "inStock": false
+        },
+        {
+          "id": "23462",
+          "name": "Өнгө",
+          "price": 20000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/2b9d3812ce016a.webp",
+      "images": [
+        "/images/products/2b9d3812ce016a.webp",
+        "/images/products/2417573958906c.webp",
+        "/images/products/083142f3024f71.webp",
+        "/images/products/f8fae962556fcf.webp",
+        "/images/products/3fb353ccf69304.webp",
+        "/images/products/5fa8695c087b3c.webp"
+      ],
+      "description": "Материал: PP + carbon texture\n Нимгэн: 1mm\n Нийт жин: 138гр\n 13.3 air: A1932/A2179/A2337\n 13.3 pro: A1706/A1708/A2289/A2338\n 14.2 2021:A2442\n 16.2 2021:A2485",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136590/372649"
+    },
+    {
+      "id": 371591,
+      "sku": "WW-371591",
+      "modelNumber": "WW-371591",
+      "name": "iPhone case",
+      "categorySlug": "case",
+      "categoryLabel": "Кейс",
+      "categoryEnLabel": "Case",
+      "subCategoryLabel": "iPhone кейс",
+      "price": 5000,
+      "compareAtPrice": 44000,
+      "discountPercent": 89,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": true,
+      "isFeatured": false,
+      "createdAt": "2023-09-02T15:58:53.500Z",
+      "compatibleDevices": [
+        "iphone"
+      ],
+      "compatibleModels": [],
+      "variants": [
+        {
+          "id": "dfd1230d-a21d-4078-8a61-1e23ecadcc5c",
+          "name": "Хэмжээ",
+          "price": 5000,
+          "stock": 0,
+          "inStock": false
+        },
+        {
+          "id": "23462",
+          "name": "Өнгө",
+          "price": 5000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/aba5939b5b501d.webp",
+      "images": [
+        "/images/products/aba5939b5b501d.webp",
+        "/images/products/1d3d4281bcde60.webp",
+        "/images/products/452a27ac55aa8b.webp",
+        "/images/products/d8ea6579d7eb57.webp"
+      ],
+      "description": "Материал: TPU+PC\n Ардаа утас тогтоогчтой\n Догионы хамгаалалттай\n Матт өнгөтэй, хурууны хээ гарахгүй",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136588/371591"
+    },
+    {
+      "id": 371575,
+      "sku": "WW-371575",
+      "modelNumber": "WW-371575",
+      "name": "Backpack Pilot",
+      "categorySlug": "bag",
+      "categoryLabel": "Цүнх",
+      "categoryEnLabel": "Bag",
+      "subCategoryLabel": "Үүргэвч (Backpack)",
+      "price": 99000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2023-09-02T14:06:20.225Z",
+      "compatibleDevices": [
+        "macbook"
+      ],
+      "compatibleModels": [
+        "Laptop 15.6\""
+      ],
+      "variants": [
+        {
+          "id": "23462",
+          "name": "Өнгө",
+          "price": 99000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/e82e0ccff4ca91.webp",
+      "images": [
+        "/images/products/e82e0ccff4ca91.webp",
+        "/images/products/fc77a3da79583b.webp",
+        "/images/products/0b760cc60a01d6.webp",
+        "/images/products/2660f47da235f1.webp"
+      ],
+      "description": "Усны хамгаалалттай\n 15.6\" хэмжээтэй\n Бат бөх цахилгаантай\n 360 Бүтэн хамгаалалттай\n Дотор талдаа олон тасалгаатай /laptop, mouse, usb г.м/\n Хиймэл үслэг доторлогоотой",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136598/371575"
+    },
+    {
+      "id": 371574,
+      "sku": "WW-371574",
+      "modelNumber": "WW-371574",
+      "name": "Backpack Minimalist",
+      "categorySlug": "bag",
+      "categoryLabel": "Цүнх",
+      "categoryEnLabel": "Bag",
+      "subCategoryLabel": "Үүргэвч (Backpack)",
+      "price": 69000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": true,
+      "isFeatured": false,
+      "createdAt": "2023-09-02T14:04:09.800Z",
+      "compatibleDevices": [
+        "macbook"
+      ],
+      "compatibleModels": [
+        "Laptop 15.6\""
+      ],
+      "variants": [
+        {
+          "id": "23462",
+          "name": "Өнгө",
+          "price": 69000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/e5a6db55da9956.webp",
+      "images": [
+        "/images/products/e5a6db55da9956.webp",
+        "/images/products/b925dcaa23eef3.webp",
+        "/images/products/cc023727f41d83.webp",
+        "/images/products/e70ea2bf2cc5e1.webp"
+      ],
+      "description": "Усны хамгаалалттай\n 15.6\" хэмжээтэй\n Бат бөх цахилгаантай\n 360 Бүтэн хамгаалалттай\n Дотор талдаа олон тасалгаатай /laptop, mouse, usb г.м/\n Хиймэл үслэг доторлогоотой",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136598/371574"
+    },
+    {
+      "id": 371568,
+      "sku": "WW-371568",
+      "modelNumber": "WW-371568",
+      "name": "iPad keyboard case Protective",
+      "categorySlug": "case",
+      "categoryLabel": "Кейс",
+      "categoryEnLabel": "Case",
+      "subCategoryLabel": "iPad кейс",
+      "price": 88000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2023-09-02T13:53:46.983Z",
+      "compatibleDevices": [
+        "ipad"
+      ],
+      "compatibleModels": [],
+      "variants": [
+        {
+          "id": "0e3d5347-463c-4d9b-ba52-921bf171cb54",
+          "name": "Хэмжээ",
+          "price": 88000,
+          "stock": 0,
+          "inStock": false
+        },
+        {
+          "id": "23462",
+          "name": "Өнгө",
+          "price": 88000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/903a7b5e01ba21.webp",
+      "images": [
+        "/images/products/903a7b5e01ba21.webp",
+        "/images/products/17912f1f50133e.webp",
+        "/images/products/18e33211f635c5.webp"
+      ],
+      "description": "Материал: ABC PC\n Баттерей: 180mAh\n Цэнэглэх хугацаа: 2-3 цаг\n Цэнэг барилт: 150цаг /ойролцоогоор/\n Цэнэглэгч: USB C\n 10м хүртэл зайд барина\n Таарах загвар: 10.2\"/10.5\"",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136589/371568"
+    },
+    {
+      "id": 371566,
+      "sku": "WW-371566",
+      "modelNumber": "WW-371566",
+      "name": "iPad case Magic keyboard case",
+      "categorySlug": "case",
+      "categoryLabel": "Кейс",
+      "categoryEnLabel": "Case",
+      "subCategoryLabel": "iPad кейс",
+      "price": 330000,
+      "compareAtPrice": 440000,
+      "discountPercent": 25,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": true,
+      "isFeatured": false,
+      "createdAt": "2023-09-02T13:42:18.869Z",
+      "compatibleDevices": [
+        "ipad"
+      ],
+      "compatibleModels": [],
+      "variants": [
+        {
+          "id": "23463",
+          "name": "Хэмжээ",
+          "price": 330000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/eeebef5d34bb44.webp",
+      "images": [
+        "/images/products/eeebef5d34bb44.webp",
+        "/images/products/94d7874a47ccc1.webp",
+        "/images/products/3f01c30c536146.webp",
+        "/images/products/e75406c5717cf6.webp"
+      ],
+      "description": "Материал: PU сайжруулсан арьс\n Bluetooth-р холбогдоно\n Keyboard гэрэл 7-н өнгөөр асна\n Соронзон наалт нь маш сайн\n Цэнэглэх хугацаа: 3-4цаг\n Цэнэг барилт: 2000цаг\n Баттерей: 580mAh\n Цэнэглэгч: Type-c\n Нарийн мэдрэгчтэй touch\n Таарах загвар: 10.9\"air4,5/11\"pro",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136589/371566"
+    },
+    {
+      "id": 371535,
+      "sku": "WW-371535",
+      "modelNumber": "WW-371535",
+      "name": "iPad case Combo Touch Keyboard",
+      "categorySlug": "case",
+      "categoryLabel": "Кейс",
+      "categoryEnLabel": "Case",
+      "subCategoryLabel": "iPad кейс",
+      "price": 250000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2023-09-02T12:03:04.692Z",
+      "compatibleDevices": [
+        "ipad"
+      ],
+      "compatibleModels": [],
+      "variants": [
+        {
+          "id": "23463",
+          "name": "Хэмжээ",
+          "price": 250000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/0df149cc69c203.webp",
+      "images": [
+        "/images/products/0df149cc69c203.webp",
+        "/images/products/ba77e4a3370218.webp",
+        "/images/products/cf72a650e54cdc.webp",
+        "/images/products/f581d447f18825.webp",
+        "/images/products/66f5848c7f825b.webp",
+        "/images/products/621708898160d7.webp"
+      ],
+      "description": "Материал: PU\n Bluetooth-р холбогдоно\n Keyboard гэрэл 7-н өнгөөр асна\n Keyboard дангаараа сална\n Үзэг wireless цэнэглэнэ\n Ардаа үзэг тогтоогчтой\n Баттерей: 500mAh\n Ажиллах хүчин чадал: 3.0-4.0V\n Ажиллах хугацаа:\n 5 цаг (keyboard-н гэрэлтэй),\n 55 цаг (keyboard-н гэрэлгүй)\n USB C цэнэглэгчний оролттой\n Цэнэглэх хугацаа: 2-3 цаг",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136589/371535"
+    },
+    {
+      "id": 370839,
+      "sku": "WW-370839",
+      "modelNumber": "WW-370839",
+      "name": "Handbag Parallel",
+      "categorySlug": "bag",
+      "categoryLabel": "Цүнх",
+      "categoryEnLabel": "Bag",
+      "subCategoryLabel": "Гар цүнх (Hand bag)",
+      "price": 79000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2023-08-30T14:37:54.098Z",
+      "compatibleDevices": [
+        "ipad"
+      ],
+      "compatibleModels": [],
+      "variants": [
+        {
+          "id": "a4f46106-5865-4c59-9d24-372cc22cddab",
+          "name": "Хэмжээ",
+          "price": 79000,
+          "stock": 0,
+          "inStock": false
+        },
+        {
+          "id": "23462",
+          "name": "Өнгө",
+          "price": 79000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/7cf9d9eb7aa9fc.webp",
+      "images": [
+        "/images/products/7cf9d9eb7aa9fc.webp",
+        "/images/products/d04a3c31abc8d8.webp",
+        "/images/products/c8d20631195fe3.webp",
+        "/images/products/d211bcfa7742f0.webp",
+        "/images/products/96afb0fb290d3e.webp"
+      ],
+      "description": "iPad-нд зориулагдсан\n Дээд түвшний доргионы хамгаалалт\n Усны хамгаалалттай\n Урт богино оосортой\n Цэвэр жин: 590гр\n 2 тасалгаатай\n Дагалдах хэрэгсэл цэгцлэх хэсэгтэй",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136600/370839"
+    },
+    {
+      "id": 370831,
+      "sku": "WW-370831",
+      "modelNumber": "WW-370831",
+      "name": "Handbag Minimalist",
+      "categorySlug": "bag",
+      "categoryLabel": "Цүнх",
+      "categoryEnLabel": "Bag",
+      "subCategoryLabel": "Гар цүнх (Hand bag)",
+      "price": 49000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2023-08-30T14:15:26.718Z",
+      "compatibleDevices": [
+        "other"
+      ],
+      "compatibleModels": [],
+      "variants": [
+        {
+          "id": "1a8377bd-7689-4c99-b32c-8cd1ce1d7916",
+          "name": "Хэмжээ",
+          "price": 49000,
+          "stock": 0,
+          "inStock": false
+        },
+        {
+          "id": "23462",
+          "name": "Өнгө",
+          "price": 49000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/bb97f7b91fb06b.webp",
+      "images": [
+        "/images/products/bb97f7b91fb06b.webp",
+        "/images/products/045438affb8c3c.webp",
+        "/images/products/2b48f0f8bedfeb.webp"
+      ],
+      "description": "Усны хамгаалалттай\n Урт болон богино бариултай\n Компьютер, таблет хийх 2 тасалгаатай\n Багтаамж ихтэй\n Өдөр тутамд хэрэглэхэд тохиромжтой",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136600/370831"
+    },
+    {
+      "id": 370829,
+      "sku": "WW-370829",
+      "modelNumber": "WW-370829",
+      "name": "Handbag Ora tote",
+      "categorySlug": "bag",
+      "categoryLabel": "Цүнх",
+      "categoryEnLabel": "Bag",
+      "subCategoryLabel": "Гар цүнх (Hand bag)",
+      "price": 88000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2023-08-30T14:12:44.909Z",
+      "compatibleDevices": [
+        "macbook"
+      ],
+      "compatibleModels": [],
+      "variants": [
+        {
+          "id": "4ee3e8a2-97ac-4f71-9731-58cc6302fd76",
+          "name": "Хэмжээ",
+          "price": 88000,
+          "stock": 0,
+          "inStock": false
+        },
+        {
+          "id": "23462",
+          "name": "Өнгө",
+          "price": 88000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/1c3bd7233649c7.webp",
+      "images": [
+        "/images/products/1c3bd7233649c7.webp",
+        "/images/products/ed8205b7da3592.webp",
+        "/images/products/1f8078342fb142.webp",
+        "/images/products/9edcfd692d2f2e.webp",
+        "/images/products/898db419a166fe.webp",
+        "/images/products/bf186040464b23.webp"
+      ],
+      "description": "Эмэгтэйчүүдэд зориулсан тусгай загвар\n Усны хамгаалалттай материал\n Laptop хийх тасалгаатай\n Багтаамж ихтэй\n Булангийн хамгаалалттай\n Түлхүүрийн оосоротой",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136600/370829"
+    },
+    {
+      "id": 370823,
+      "sku": "WW-370823",
+      "modelNumber": "WW-370823",
+      "name": "Laptop sleeve bag Alpha Double Layer",
+      "categorySlug": "bag",
+      "categoryLabel": "Цүнх",
+      "categoryEnLabel": "Bag",
+      "subCategoryLabel": "Хавтас цүнх (Sleeve)",
+      "price": 99000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2023-08-30T14:04:39.516Z",
+      "compatibleDevices": [
+        "macbook"
+      ],
+      "compatibleModels": [],
+      "variants": [
+        {
+          "id": "eb3e343d-eb9b-473b-a932-425491cc658f",
+          "name": "Өнгө",
+          "price": 99000,
+          "stock": 0,
+          "inStock": false
+        },
+        {
+          "id": "23463",
+          "name": "Хэмжээ",
+          "price": 99000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/6584ea5800c5db.webp",
+      "images": [
+        "/images/products/6584ea5800c5db.webp",
+        "/images/products/ad3594950e8c54.webp",
+        "/images/products/223fc0ac316b01.webp",
+        "/images/products/ea0d20668639d6.webp",
+        "/images/products/1b624a13f7c624.webp",
+        "/images/products/5950676cebfd91.webp"
+      ],
+      "description": "Булангийн бүрэн хамгаалалттай\n Доргио шингээгчтэй\n Усны хамгаалалттай\n Хөөс болон хиймэл үслэг доторлогооны хамгаалалттай\n 2 тасалгаатай, дагалдах хэрэгслийн хэсэгтэй\n Урд халаас нь зөөлөн материалтай\n Түлхүүрийн оосортой\n Цэвэр жин: 500, 540, 605, 615гр",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136599/370823"
+    },
+    {
+      "id": 370822,
+      "sku": "WW-370822",
+      "modelNumber": "WW-370822",
+      "name": "Laptop sleeve bag Alpha slim",
+      "categorySlug": "bag",
+      "categoryLabel": "Цүнх",
+      "categoryEnLabel": "Bag",
+      "subCategoryLabel": "Хавтас цүнх (Sleeve)",
+      "price": 69000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2023-08-30T14:01:51.681Z",
+      "compatibleDevices": [
+        "macbook"
+      ],
+      "compatibleModels": [],
+      "variants": [
+        {
+          "id": "160e88f6-3923-4f6b-a590-d8e6cb990eb3",
+          "name": "Өнгө",
+          "price": 69000,
+          "stock": 0,
+          "inStock": false
+        },
+        {
+          "id": "23463",
+          "name": "Хэмжээ",
+          "price": 69000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/5f8420c2be8694.webp",
+      "images": [
+        "/images/products/5f8420c2be8694.webp",
+        "/images/products/2af0b902eeca7c.webp",
+        "/images/products/42c8b72827a299.webp"
+      ],
+      "description": "Булангийн бүрэн хамгаалалттай\n Доргио шингээгчтэй\n Усны хамгаалалттай\n Бат бөх цахилгаан, бариултай\n Хиймэл үслэг доторлогоо\n Цэвэр жин: 270, 310, 343, 373гр",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136599/370822"
+    },
+    {
+      "id": 370479,
+      "sku": "WW-370479",
+      "modelNumber": "WW-370479",
+      "name": "MacBook case iShield",
+      "categorySlug": "case",
+      "categoryLabel": "Кейс",
+      "categoryEnLabel": "Case",
+      "subCategoryLabel": "MacBook кейс",
+      "price": 39000,
+      "compareAtPrice": 49000,
+      "discountPercent": 20,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2023-08-29T13:30:14.798Z",
+      "compatibleDevices": [
+        "macbook"
+      ],
+      "compatibleModels": [],
+      "variants": [
+        {
+          "id": "4153ec45-d41f-46ae-bc3e-393ce4490b57",
+          "name": "Хэмжээ",
+          "price": 39000,
+          "stock": 0,
+          "inStock": false
+        },
+        {
+          "id": "23462",
+          "name": "Өнгө",
+          "price": 39000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/b09ce16ed96c4d.webp",
+      "images": [
+        "/images/products/b09ce16ed96c4d.webp",
+        "/images/products/a14f68be9ba0a7.webp",
+        "/images/products/fa694aa04f6072.webp",
+        "/images/products/9c99e7867b817d.webp"
+      ],
+      "description": "Материал: РС\n MacBook-н ирмэг булан бүрийг хамгаална\n Матт өнгөтэй\n Маш бат бөх\n Зураас гарахгүй\n Маш нимгэн\n Хурууны хээ гарахгүй",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136590/370479"
+    },
+    {
+      "id": 370463,
+      "sku": "WW-370463",
+      "modelNumber": "WW-370463",
+      "name": "iPhone screen protector",
+      "categorySlug": "protector",
+      "categoryLabel": "Хамгаалалт",
+      "categoryEnLabel": "Protector",
+      "subCategoryLabel": "iPhone хамгаалалт",
+      "price": 22000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": true,
+      "isFeatured": true,
+      "createdAt": "2023-08-29T12:41:32.272Z",
+      "compatibleDevices": [
+        "iphone"
+      ],
+      "compatibleModels": [],
+      "variants": [
+        {
+          "id": "ebccda9d-ff96-48af-b860-e48fe45328f4",
+          "name": "Хэмжээ",
+          "price": 22000,
+          "stock": 0,
+          "inStock": false
+        },
+        {
+          "id": "23462",
+          "name": "Өнгө",
+          "price": 22000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/986cbf7bac958b.webp",
+      "images": [
+        "/images/products/986cbf7bac958b.webp",
+        "/images/products/be2c89487900a8.webp",
+        "/images/products/9a4ad6e5b4dc7f.webp",
+        "/images/products/af112209fc40be.webp",
+        "/images/products/1502888374b2be.webp",
+        "/images/products/6d30310d1576a8.webp"
+      ],
+      "description": "28° градуст харагдахгүй нууцлалтай\n Хатуулгын чанар: 9Н\n 25кг даах чадвартай\n 2.5D Дэлгэцийн бүтэн хамгаалалт\n Хурууны хээ үлдэхгүй\n Дэлгэцийн мэдрэгчид нөлөөлөхгүй\n Савалгаанд: 1ш наалт, 1ш хуурай алчуур, 1ш нойтон алчуур, стикер, сертификат",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136573/370463"
+    },
+    {
+      "id": 370145,
+      "sku": "WW-370145",
+      "modelNumber": "WW-370145",
+      "name": "Watch band Attelage",
+      "categorySlug": "smart-watch",
+      "categoryLabel": "Smart Watch",
+      "categoryEnLabel": "Smart Watch and Bands",
+      "subCategoryLabel": "Smart Watch",
+      "price": 49000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "hasInventory": true,
+      "stock": 0,
+      "inStock": false,
+      "isBestseller": false,
+      "isFeatured": false,
+      "createdAt": "2023-08-28T11:43:28.192Z",
+      "compatibleDevices": [
+        "apple-watch"
+      ],
+      "compatibleModels": [
+        "Apple watch"
+      ],
+      "variants": [
+        {
+          "id": "423e732b-d2f3-4349-8ded-a6c3fdaf9571",
+          "name": "Өнгө",
+          "price": 49000,
+          "stock": 0,
+          "inStock": false
+        },
+        {
+          "id": "23463",
+          "name": "Хэмжээ",
+          "price": 49000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "thumbnail": "/images/products/b7dbf0e4cdcb01.webp",
+      "images": [
+        "/images/products/b7dbf0e4cdcb01.webp",
+        "/images/products/a11655d1a44f66.webp",
+        "/images/products/39c0c1be2eb4ab.webp"
+      ],
+      "description": "Материал: Сайжруулсан арьс\n Apple watch, Smart Watch оосор сольдог загваруудад таарна.\n Хэмжээ: 22см",
+      "warranty": "Албан ёсны дистрибьютерийн 6 сарын баталгаа",
+      "sourceUrl": "https://wiwu.mn/products/136567/370145"
+    }
+  ]
+}
