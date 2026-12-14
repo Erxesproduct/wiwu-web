@@ -1,0 +1,32 @@
+{
+  "name": "wiwu-web",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "next typegen && tsc --noEmit",
+    "catalog:import": "node scripts/import-catalog.mjs",
+    "test:e2e": "node scripts/verify-e2e.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.544.0",
+    "next": "16.5.0",
+    "react": "19.2.7",
+    "react-dom": "19.2.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.18.6",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "eslint": "^9.36.0",
+    "eslint-config-next": "16.5.0",
+    "sharp": "^0.34.5",
+    "typescript": "5.9.2"
+  }
+}
