@@ -509,6 +509,32 @@ async function runBrowserTests(cdp, catalog) {
   }
   console.log(`[PASS] TEST 7: All ${routes.length} routes passed at 375, 390, 768, 1366, 1440px (0 horizontal overflow, 0 broken images).`);
 
+  // Verify scroll-collapsing header behavior
+  await cdp.navigate(`${BASE_URL}/`);
+  const scrollCheck = await cdp.evalJs(`(async () => {
+    const h = document.querySelector('header.ww-header');
+    const waitFrame = () => new Promise(r => setTimeout(r, 120));
+    window.scrollTo(0, 0);
+    await waitFrame();
+    const atTop = { scrolled: h.dataset.scrolled, hidden: h.dataset.hidden };
+    window.scrollTo(0, 320);
+    await waitFrame();
+    const afterDown = { scrolled: h.dataset.scrolled, hidden: h.dataset.hidden };
+    window.scrollTo(0, 180);
+    await waitFrame();
+    const afterUp = { scrolled: h.dataset.scrolled, hidden: h.dataset.hidden };
+    return { atTop, afterDown, afterUp };
+  })()`);
+  if (
+    scrollCheck.atTop.scrolled !== "false" ||
+    scrollCheck.afterDown.scrolled !== "true" ||
+    scrollCheck.afterDown.hidden !== "true" ||
+    scrollCheck.afterUp.hidden !== "false"
+  ) {
+    throw new Error(`Header scroll-collapse check failed: ${JSON.stringify(scrollCheck)}`);
+  }
+  console.log("[PASS] Header scroll-collapse verified: top(expanded) -> scrollDown(hidden/compact) -> scrollUp(revealed).");
+
   const errs = cdp.getPageErrors();
   if (errs.length > 0) {
     throw new Error(`Browser runtime exceptions detected: ${errs.join(" | ")}`);

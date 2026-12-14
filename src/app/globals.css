@@ -91,6 +91,17 @@ textarea {
   backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--border-dark);
   color: var(--soft-white);
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.22s ease, box-shadow 0.22s ease;
+  will-change: transform;
+}
+
+.ww-header[data-scrolled="true"] {
+  background: rgba(14, 16, 20, 0.96);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.24);
+}
+
+.ww-header[data-hidden="true"] {
+  transform: translateY(-100%);
 }
 
 .ww-header-inner {
@@ -99,6 +110,11 @@ textarea {
   justify-content: space-between;
   gap: 14px;
   height: 68px;
+  transition: height 0.24s ease;
+}
+
+.ww-header[data-scrolled="true"] .ww-header-inner {
+  height: 54px;
 }
 
 .ww-logo {
@@ -181,6 +197,17 @@ textarea {
 .ww-cat-bar {
   background: var(--obsidian);
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  max-height: 44px;
+  opacity: 1;
+  overflow: hidden;
+  transition: max-height 0.24s ease, opacity 0.2s ease, border-color 0.2s ease;
+}
+
+.ww-header[data-scrolled="true"] .ww-cat-bar {
+  max-height: 0;
+  opacity: 0;
+  border-bottom-color: transparent;
+  pointer-events: none;
 }
 
 .ww-cat-bar-inner {
@@ -684,6 +711,9 @@ textarea {
   .ww-header-inner {
     height: 58px;
     gap: 8px;
+  }
+  .ww-header[data-scrolled="true"] .ww-header-inner {
+    height: 50px;
   }
   .ww-logo-tag {
     display: none;

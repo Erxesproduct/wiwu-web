@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { ArrowRight, Heart, Menu, Search, ShoppingBag, User, X } from "lucide-react";
@@ -23,10 +23,48 @@ export function Header() {
   const pathname = usePathname();
   const { cartCount, wishlist, openCart, openSearch } = useStore();
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [isScrolled, setIsScrolled] = useState(false);
+  const [isHidden, setIsHidden] = useState(false);
+  const lastScrollY = useRef(0);
+
+  useEffect(() => {
+    let ticking = false;
+    const onScroll = () => {
+      if (ticking) return;
+      ticking = true;
+      window.requestAnimationFrame(() => {
+        const y = Math.max(0, window.scrollY || 0);
+        const delta = y - lastScrollY.current;
+
+        setIsScrolled(y > 36);
+
+        if (y <= 110) {
+          setIsHidden(false);
+        } else if (delta > 8) {
+          setIsHidden(true);
+        } else if (delta < -8) {
+          setIsHidden(false);
+        }
+
+        lastScrollY.current = y;
+        ticking = false;
+      });
+    };
+
+    lastScrollY.current = Math.max(0, window.scrollY || 0);
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
+  const headerHidden = isHidden && !mobileOpen;
 
   return (
     <>
-      <header className="ww-header">
+      <header
+        className="ww-header"
+        data-scrolled={isScrolled ? "true" : "false"}
+        data-hidden={headerHidden ? "true" : "false"}
+      >
         <div className="ww-container ww-header-inner">
           <Link href="/" className="ww-logo" onClick={() => setMobileOpen(false)}>
             <span className="ww-logo-main">WiWU</span>
@@ -130,7 +168,7 @@ export function Header() {
           style={{
             position: "fixed",
             inset: 0,
-            top: 58,
+            top: isScrolled ? 50 : 58,
             zIndex: 59,
             background: "var(--graphite)",
             color: "#ffffff",
